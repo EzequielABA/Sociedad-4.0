@@ -404,7 +404,7 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
 .site-footer__motto { margin: 9px 0 0; font: clamp(22px, 3vw, 34px)/1.1 var(--serif); }
 .site-footer__motto strong { color: var(--mint); font-weight: 400; }
 .site-footer__top nav { display: grid; grid-template-columns: repeat(2, minmax(110px, 1fr)); gap: 9px 28px; align-content: start; }
-.site-footer__top nav a { color: var(--muted); font: 12px var(--mono); text-decoration: none; }
+.site-footer__top nav a { color: var(--muted); font: 16px/1.4 var(--mono); text-decoration: none; }
 .site-footer__top nav a:hover { color: var(--mint); }
 .site-footer__bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--quiet); font: 12px var(--mono); }
 
