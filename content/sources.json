@@ -158,7 +158,7 @@
       "institution": "UIT, 2026",
       "title": "Uso de internet en zonas urbanas y rurales",
       "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use-in-urban-and-rural-areas/",
-      "linkStatus": "localizado_en_fuente_oficial",
+      "linkStatus": "opened",
       "verificationStatus": "opened",
       "verificationDate": "2026-12-04",
       "verificationNote": "82 % urbano y 63 % rural en 2026."
@@ -203,11 +203,11 @@
       "id": "src-023",
       "institution": "UNCTAD",
       "title": "Proyecciones del mercado mundial de IA",
-      "url": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology?source=email",
-      "linkStatus": "localizado_en_fuente_oficial",
-      "verificationStatus": "official_search_excerpt_only",
+      "url": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology",
+      "linkStatus": "opened",
+      "verificationStatus": "Revisado en fuente UNCTAD; proyección basada en investigaciones externas de mercado",
       "verificationDate": "2026-12-04",
-      "verificationNote": "189 mil millones en 2023 y proyección de 4.8 billones en 2033."
+      "verificationNote": "La página oficial y el informe/overview consultados respaldan $189 mil millones en 2023 y alrededor de $4,8 billones para 2033. El informe define tamaño de mercado como ingresos de ventas de productos y servicios y atribuye la estimación a varios estudios de mercado; es proyección, no resultado observado. El navegador de consulta no permitió abrir la página HTML directamente, aunque el GET registró HTTP 200 y la portada y el capítulo oficiales corroboran la afirmación."
     },
     {
       "id": "src-024",
@@ -549,9 +549,9 @@
       "title": "Inteligencia artificial inclusiva para el desarrollo",
       "url": "https://unctad.org/publication/technology-and-innovation-report-2025",
       "linkStatus": "localizado_en_fuente_oficial",
-      "verificationStatus": "official_search_excerpt_only",
+      "verificationStatus": "Página oficial verificada; revisión del informe completo pendiente",
       "verificationDate": "2026-12-04",
-      "verificationNote": "El informe lleva exactamente el subtítulo Inclusive artificial intelligence for development."
+      "verificationNote": "GET HTTP 200; el H1 de UNCTAD coincide con Technology and Innovation Report 2025: Inclusive artificial intelligence for development. No se revisó el PDF completo en esta auditoría."
     },
     {
       "id": "src-062",
@@ -583,11 +583,13 @@
     {
       "id": "src-065",
       "institution": "Banco Interamericano de Desarrollo",
-      "title": "La inteligencia artificial podría impulsar la economía latinoamericana un 5.1 %",
+      "title": "Una amplia adopción de la IA puede aumentar el PIB de América Latina y el Caribe un 5,1% en una década",
       "url": "https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada",
-      "linkStatus": "recuperado_del_markdown",
-      "verificationStatus": "no_reverificado_en_esta_integracion",
-      "urlLabel": "Potencial económico de la IA en América Latina"
+      "linkStatus": "opened",
+      "verificationStatus": "Fuente primaria contrastada",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "El BID publica la estimación al 16/11/2026: 5,1% después de una década con adopción amplia y fuertes ganancias de productividad; 0,3% con adopción limitada y efectos modestos. Proyección condicional.",
+      "urlLabel": "BID — adopción de IA y PIB regional"
     },
     {
       "id": "src-066",
@@ -601,28 +603,34 @@
     {
       "id": "src-067",
       "institution": "Ministerio de la Presidencia",
-      "title": "República Dominicana busca capacitar a un millón de personas en inteligencia artificial",
+      "title": "Gobierno lanza programa “RD Inteligente” para capacitar a un millón de dominicanos en inteligencia artificial",
       "url": "https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/",
-      "linkStatus": "recuperado_del_markdown",
-      "verificationStatus": "no_reverificado_en_esta_integracion",
-      "urlLabel": "Programa RD Inteligente"
+      "linkStatus": "opened",
+      "verificationStatus": "Fuente primaria contrastada",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "Publicación del 11/09/2026 sobre presentación del 10/09/2026. El millón es objetivo del programa, no un total de personas ya capacitadas.",
+      "urlLabel": "Ministerio de la Presidencia — programa RD Inteligente"
     },
     {
       "id": "src-068",
       "institution": "CEPAL",
-      "title": "La CEPAL reclama una protección social más sostenible para América Latina",
+      "title": "Resumen ejecutivo del Panorama Social de América Latina y el Caribe 2026",
       "url": "https://dds.cepal.org/redesoc/publicacion?id=6457",
-      "linkStatus": "recuperado_del_markdown",
-      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "linkStatus": "opened",
+      "verificationStatus": "Fuente primaria contrastada",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "La publicación del 18/11/2026 examina la sostenibilidad de los sistemas de pensiones y destaca el envejecimiento poblacional; el titular y cuerpo de news-07 se ajustaron al resumen oficial.",
       "urlLabel": "Panorama Social 2026"
     },
     {
       "id": "src-069",
       "institution": "Presidencia de la República",
-      "title": "República Dominicana prepara una regulación general de inteligencia artificial",
+      "title": "Ministerio de Administración Pública elaborará Reglamento General de Inteligencia Artificial en 2027",
       "url": "https://www.presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia",
-      "linkStatus": "recuperado_del_markdown",
-      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "linkStatus": "opened",
+      "verificationStatus": "Fuente primaria contrastada",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "El MAP anunció un borrador regulatorio para el sector público durante 2027, que se someterá al Poder Ejecutivo para aprobación por decreto. Todavía no está promulgado.",
       "urlLabel": "Reglamento General de Inteligencia Artificial"
     },
     {
@@ -682,7 +690,7 @@
     {
       "id": "src-076",
       "institution": "Tribunal Constitucional de República Dominicana",
-      "title": null,
+      "title": "TC conmemora 77 aniversario del sufragio de la mujer dominicana",
       "url": "https://www.tribunalconstitucional.gob.do/sala-de-prensa/noticias/tc-conmemora-77-aniversario-del-sufragio-de-la-mujer-dominicana/",
       "linkStatus": "recuperado_del_markdown",
       "verificationStatus": "no_reverificado_en_esta_integracion",
@@ -700,7 +708,7 @@
     {
       "id": "src-078",
       "institution": "Biblioteca del Congreso de Estados Unidos",
-      "title": null,
+      "title": "The Gutenberg Bible — Library of Congress Bible Collection",
       "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
       "linkStatus": "recuperado_del_markdown",
       "verificationStatus": "no_reverificado_en_esta_integracion",

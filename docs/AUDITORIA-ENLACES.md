@@ -28,3 +28,31 @@ Los enlaces provienen del Markdown aportado por el usuario. Se retiró únicamen
 
 ## Actualización V3 (4 de diciembre de 2026)
 Los cinco enlaces antes pendientes se localizaron. Los registros src-018, src-029 y src-081 se abrieron y se contrastaron; src-023 y src-061 se identificaron por extractos oficiales de UNCTAD, sin acceso directo en el entorno. 81/81 registros tienen URL; no equivale a verificación exhaustiva de los 81 enlaces. Las listas de pendientes de V2 son históricas.
+
+## Actualización V4 (4 de diciembre de 2026)
+
+### Disponibilidad de las 81 referencias
+
+Se realizó una comprobación GET de las 81 filas bibliográficas, agrupadas por URL exacta para evitar llamadas duplicadas: 72 URL únicas. El informe local por URL está en `assets-review/source-link-audit.json` (excluido de Git). El método sigue redirecciones y captura el código HTTP y, para HTML, `<title>` y `<h1>`; no comprueba que cada publicación respalde todas las afirmaciones de los artículos.
+
+- 55 respuestas satisfactorias (HTTP 2xx, incluida una respuesta 202 de EU-Lex).
+- 16 respuestas HTTP 403, compatibles con bloqueo automatizado o protección anti-bot; no se interpretan como enlaces rotos.
+- 1 fallo de solicitud/DNS para src-044 (marco UNESCO de competencias para docentes).
+- No hubo respuestas 404 en esta pasada.
+
+El resultado actualiza la comprobación de disponibilidad, no transforma los 81 registros en fuentes validadas ni certifica cada afirmación. Los registros que no se contrastaron en su contenido conservan el estado de verificación pendiente. Los bloqueos 403 y el fallo DNS requieren comprobación manual desde una conexión normal.
+
+### Contrastes editoriales y datos
+
+- **BID, src-065 / news-04:** la fecha de publicación del comunicado es 16/11/2026, no 01/12. El 5,1 % corresponde a un escenario de adopción amplia y fuertes ganancias de productividad al cabo de una década; el escenario de adopción limitada y ganancias modestas es 0,3 %. No es un resultado observado ni garantizado. El cuerpo y titular de news-04 reflejan ahora los dos escenarios y el estado condicional. [Comunicado del BID](https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada) · [índice oficial con fecha](https://www.iadb.org/es/noticias/buscador-de-noticias?page=2).
+- **República Dominicana, src-069 / news-08:** el anuncio del MAP trata del sector público; la propuesta se elaboraría en 2027 y se sometería al Poder Ejecutivo para aprobación por decreto. El título/cuerpo ya no sugieren una regulación nacional general vigente. [Presidencia de la República Dominicana](https://presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia).
+- **RD Inteligente, src-067 / news-06:** el Ministerio publicó la noticia el 11/09/2026 sobre un acto celebrado el 10/09/2026. El millón es la meta del programa. La ficha usa fecha de publicación y conserva la fecha del evento en el cuerpo. [Ministerio de la Presidencia](https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/).
+- **CEPAL, src-068 / news-07:** el enlace corresponde al resumen ejecutivo del Panorama Social 2026, publicado el 18/11/2026. Su resumen enfatiza la sostenibilidad de las pensiones y el envejecimiento poblacional. El título y cuerpo de la noticia se ajustaron a ese contenido. [Resumen ejecutivo CEPAL](https://dds.cepal.org/redesoc/publicacion?id=6457).
+- **UNCTAD, src-023 / stat-07:** ambos enlaces UNCTAD responden HTTP 200 en la comprobación GET y sus títulos oficiales coinciden con el informe/publicación. El navegador de consulta no pudo abrir directamente las páginas HTML de UNCTAD, pero la búsqueda oficial y el capítulo oficial corroboran la proyección. El informe define el tamaño como ingresos por ventas de productos y servicios, calcula ambas cifras con base en estudios externos de mercado y califica 2033 como estimación; no es una observación de ingresos. Se ajustó el texto del artículo y la visualización para distinguir estimación 2023 de proyección 2033. [Artículo oficial de UNCTAD](https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology) · [Capítulo oficial](https://unctad.org/system/files/official-document/tir2025ch1_en.pdf).
+- **UNCTAD, src-061:** la página de la publicación responde HTTP 200 y su título confirma “Inclusive artificial intelligence for development”; no se hizo una lectura integral del informe.
+
+También se completó el título bibliográfico de src-076 y src-078 desde los encabezados/títulos de sus páginas. El nombre de src-068 se corrigió para que corresponda a la publicación enlazada.
+
+### Lo que sigue pendiente
+
+La comprobación de los 72 URL es de disponibilidad y metadatos. Aún se debe revisar la relación entre el contenido y las afirmaciones para los registros no incluidos en los contrastes anteriores, y reintentar manualmente los 16 sitios con HTTP 403 y src-044.

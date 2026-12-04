@@ -43,10 +43,10 @@
   },
   {
     "id": "stat-07",
-    "claim": "Mercado de IA proyectado en 4.8 billones de dólares para 2033",
+    "claim": "UNCTAD recoge la proyección de que el mercado mundial de IA alcanzaría unos 4,8 billones de dólares en 2033",
     "sourceLabel": "UNCTAD 2025",
     "priorAuditStatus": "Confirmado como proyección",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "verificationStatus": "Proyección contrastada: tamaño de mercado entendido como ingresos por venta de productos y servicios; estimación basada en estudios externos, no resultado observado."
   },
   {
     "id": "stat-08",

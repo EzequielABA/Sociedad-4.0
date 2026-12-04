@@ -389,7 +389,7 @@
       {
         "label": "2023",
         "value": 189,
-        "status": "observed"
+        "status": "estimate"
       },
       {
         "label": "2033",
@@ -399,8 +399,8 @@
     ],
     "unit": "miles de millones de USD",
     "period": "2023–2033",
-    "note": "4.8 billones de USD = 4800 miles de millones. Aproximadamente 25 veces; proyección, no crecimiento confirmado.",
-    "verificationStatus": "values_checked_against_official_search_excerpt_only",
+    "note": "Ambas cifras son estimaciones de tamaño de mercado basadas en diversos informes de investigación. El tamaño se refiere a ingresos por ventas de productos y servicios. 4,8 billones de USD = 4800 miles de millones; unas 25 veces el valor estimado para 2023. El dato de 2033 es una proyección, no un resultado observado.",
+    "verificationStatus": "Proyección revisada contra el capítulo oficial; cifra basada en estudios externos de mercado.",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
     "sourceLinksPending": []
   },

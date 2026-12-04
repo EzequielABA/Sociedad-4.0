@@ -14,7 +14,7 @@
         "article-06"
       ],
       "selectionStatus": "aprobado_por_usuario",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-02",
@@ -28,7 +28,7 @@
         "article-04"
       ],
       "selectionStatus": "aprobado_por_usuario",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "bloqueada_por_derechos_en_insercion"
     },
     {
       "id": "video-03",
@@ -41,7 +41,7 @@
         "article-08"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-04",
@@ -53,7 +53,7 @@
         "article-02"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-05",
@@ -65,7 +65,7 @@
         "article-08"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-06",
@@ -77,7 +77,7 @@
         "article-09"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-07",
@@ -90,7 +90,7 @@
         "article-11"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproductor_cargado_reproduccion_no_confirmada"
     },
     {
       "id": "video-08",
@@ -102,7 +102,7 @@
         "article-07"
       ],
       "selectionStatus": "pendiente_confirmacion",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     },
     {
       "id": "video-09",
@@ -115,7 +115,7 @@
         "article-11"
       ],
       "selectionStatus": "aprobado_por_usuario",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
     }
   ],
   "podcasts": [

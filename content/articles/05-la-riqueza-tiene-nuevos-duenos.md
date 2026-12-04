@@ -53,7 +53,7 @@ Esta concentración de recursos puede dificultar la participación de pequeñas 
 La inteligencia artificial como generadora de riqueza
 La inteligencia artificial ofrece posibilidades para aumentar la productividad, reducir costos y desarrollar nuevos productos y servicios.
 
-La UNCTAD proyecta que el mercado mundial de inteligencia artificial podría alcanzar los 4.8 billones de dólares estadounidenses en 2033, frente a los 189 mil millones registrados en 2023. UN Trade and Development (UNCTAD)+1
+La UNCTAD estima el tamaño del mercado mundial de inteligencia artificial en unos 189 mil millones de dólares estadounidenses para 2023 y proyecta alrededor de 4,8 billones para 2033. La cifra expresa ingresos estimados por ventas de productos y servicios y se basa en varios informes de investigación de mercado; no es un recuento de ventas observado directamente. UN Trade and Development (UNCTAD)+1
 
 EL VALOR ECONÓMICO DE LA IA
 Un mercado en expansión

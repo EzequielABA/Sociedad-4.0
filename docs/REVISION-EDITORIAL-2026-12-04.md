@@ -1,0 +1,46 @@
+# Revisión editorial y audiovisual — 4 de diciembre de 2026
+
+## Fuentes y datos
+
+Se revisaron 81 registros bibliográficos agrupados en 72 URL distintas mediante GET, redirecciones y lectura de títulos y encabezados HTML. Hubo 55 respuestas HTTP 2xx, 16 respuestas 403 compatibles con protección anti-bot y un fallo de resolución DNS en src-044; no hubo 404. Esta pasada mide disponibilidad y metadatos, no valida de forma exhaustiva que cada texto respalde cada afirmación. El detalle y los casos no comprobados están en [Auditoría de enlaces](AUDITORIA-ENLACES.md).
+
+- **BID, news-04 / src-065:** el comunicado se publicó el 16 de noviembre de 2026. La estimación de 5,1 % del PIB requiere adopción amplia y fuertes aumentos de productividad en una década; el escenario de adopción limitada estima 0,3 %. Se dejó claro que son escenarios, no resultados garantizados. [Comunicado del BID](https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada).
+- **Reglamento dominicano, news-08 / src-069:** el anuncio trata del sector público. El MAP prepararía una propuesta durante 2027 para someterla a aprobación por decreto; la noticia ya no la presenta como una norma nacional vigente. [Presidencia de la República Dominicana](https://presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia).
+- **RD Inteligente, news-06 / src-067:** el millón de personas es una meta de formación, no un resultado alcanzado. Se separaron la fecha del acto (10 de septiembre) y la publicación de la noticia (11 de septiembre de 2026). [Ministerio de la Presidencia](https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/).
+- **CEPAL, news-07 / src-068:** se corrigió el título y cuerpo para corresponder al resumen ejecutivo del Panorama Social 2026, que cubre sostenibilidad de las pensiones y envejecimiento. [Resumen ejecutivo](https://dds.cepal.org/redesoc/publicacion?id=6457).
+- **UNCTAD, src-023 / src-061:** sus páginas respondieron HTTP 200 y se confirmaron títulos oficiales. La consulta de navegador no permitió leer directamente las dos páginas HTML; la proyección de mercado se contrastó con el artículo y capítulo oficiales. El tamaño de mercado representa ingresos estimados por ventas de productos y servicios, usa investigación externa de mercado y distingue la estimación 2023 de la proyección 2033. La lectura integral de ambos informes sigue pendiente. [Artículo](https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology) · [Capítulo del informe](https://unctad.org/system/files/official-document/tir2025ch1_en.pdf).
+
+## Audiovisual
+
+Se consultaron los nueve metadatos oEmbed (HTTP 200) y se intentó reproducir cada iframe en el navegador de la revista. Los siete videos con reproducción confirmada son 01, 03, 04, 05, 06, 08 y 09; en el 03–06 y 08–09 se vieron subtítulos o controles de reproducción activos. El video 01 también registró estado de reproducción activo, avance a 1,2 s y cuadro de 360 × 640 en la prueba automatizada.
+
+| Video | Resultado observado |
+| --- | --- |
+| 01 | Reproducción verificada en navegador. |
+| 02 | Inserción bloqueada por LatinAutor - UMPG; YouTube muestra “Video no disponible”. El enlace a la página oficial sigue activo. |
+| 03 | Reproducción verificada en navegador. |
+| 04 | Reproducción verificada en navegador. |
+| 05 | Reproducción verificada en navegador. |
+| 06 | Reproducción verificada en navegador. |
+| 07 | El reproductor carga sin error, pero no se confirmó avance de imagen o tiempo; sigue pendiente. |
+| 08 | Reproducción verificada en navegador. |
+| 09 | Reproducción verificada en navegador. |
+
+La respuesta oEmbed confirma metadatos públicos, no una licencia adicional. La reproducción técnica tampoco sustituye la revisión de permisos editoriales o de derechos de cada titular.
+
+## Imágenes documentales
+
+Las 20 fichas (8 noticias y 12 curiosidades) tienen un WebP en su destino correspondiente dentro de `public/images`. El descargador registró seis descargas nuevas, catorce archivos ya existentes y cero fallos; los 20 WebP publicados son idénticos a sus copias de revisión. Las 20 fichas conservan autor, licencia, enlace a la página original, URL de descarga y revisión visual que limita explícitamente su uso a contexto o archivo. Su estado de derechos permanece `integrated_local_not_approved_for_publication`; no se sustituuyó ninguna URL porque no hubo fallos.
+
+## Marca, legibilidad y revisión académica
+
+- Se revisaron los seis recursos gráficos y se aprobaron **para la vista previa local**. La aprobación final de marca por parte del grupo queda pendiente.
+- Se aumentó el cuerpo base a 18 px, se elevaron etiquetas pequeñas a 12 px y los avisos de reproducción a 14 px. La comprobación visual y de desbordamientos a tamaños de laptop y móvil forma parte de E2E.
+- La documentación académica ya incluye presentación, introducción, objetivos, índice, metodología y conclusión. La asignación no contiene datos del equipo. El registro sigue con `authors: []`; faltan nombres reales, fotos, contribuciones y consentimiento. No se inventó ninguno. Por eso la aprobación editorial del grupo no se declara terminada.
+- En `content/academic.md` queda la línea “Organización de las páginas web” al final, sin encabezado. Se conserva hasta que el grupo confirme si es contenido que debe incorporarse o un apunte de trabajo.
+
+## Pruebas
+
+Pendientes de registrar al terminar las ejecuciones de validación, lint, tipos, pruebas unitarias, build y navegador.
+
+La página de preview permanece en `http://localhost:3000/videos`. No se publicó ni desplegó el proyecto.

@@ -79,10 +79,12 @@ test("tema persistente y navegación de menú por teclado", async ({ page }) => 
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
 
-test("videos mantienen enlace de fuente y aviso de prueba pendiente", async ({ page }) => {
+test("videos muestran la reproducción y restricción de inserción comprobadas", async ({ page }) => {
   await visit(page, "/videos");
   await expect(page.locator(".video-entry")).toHaveCount(13);
-  await expect(page.getByText(/reproducción incrustada está pendiente/).first()).toBeVisible();
+  await expect(page.locator("#video-01").getByText(/Reproducción verificada en este navegador/)).toBeVisible();
+  await expect(page.locator("#video-02").getByText(/bloquea la inserción.*LatinAutor - UMPG/i)).toBeVisible();
+  await expect(page.locator("#video-07").getByText(/no se confirmó que el video avanzara/i)).toBeVisible();
   await expect(page.getByRole("link", { name: /Ver fuente original/ }).first()).toHaveAttribute("href", /youtube\.com\/watch/);
 });
 

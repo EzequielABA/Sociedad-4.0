@@ -27,4 +27,4 @@ Datos estructurados a partir de los doce artículos originales de V2, sin nueva 
 - article-12: 3 visualizaciones
 
 
-Actualización: se localizaron los cinco enlaces bibliográficos faltantes. Cuatro visualizaciones tienen verificación puntual actualizada; las otras conservan su estado de extracción.
+Actualización: se localizaron los cinco enlaces bibliográficos faltantes. Cinco visualizaciones tienen verificación puntual actualizada; las otras conservan su estado de extracción. La visualización `viz-05-04` mantiene la proyección de UNCTAD, ahora explicita que representa ingresos de ventas y se basa en estudios externos de mercado.

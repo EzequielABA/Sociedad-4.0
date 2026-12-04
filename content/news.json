@@ -58,23 +58,23 @@
   },
   {
     "id": "news-04",
-    "title": "La inteligencia artificial podría impulsar la economía latinoamericana un 5.1 %",
+    "title": "El BID estima que una adopción amplia de la IA podría elevar el PIB regional un 5,1 % en una década",
     "slug": "la-inteligencia-artificial-podria-impulsar-la-economia-latinoamericana-un-5-1",
     "category": "ECONOMÍA",
-    "date": "2026-12-01",
+    "date": "2026-11-16",
     "body": [
-      "El Banco Interamericano de Desarrollo (BID) estima que una adopción generalizada de la inteligencia artificial podría aumentar el PIB de América Latina y el Caribe un 5.1 % en una década respecto al escenario de referencia.",
-      "Para alcanzar este resultado, la región necesitaría mejorar sus capacidades digitales, fortalecer sus instituciones y aumentar la productividad."
+      "El Banco Interamericano de Desarrollo (BID) estima que, con una adopción generalizada de la inteligencia artificial y fuertes ganancias de productividad, el PIB de América Latina y el Caribe podría ser un 5,1 % mayor al cabo de una década. Con adopción limitada y efectos modestos sobre la productividad, aumentaría apenas un 0,3 %.",
+      "Es una proyección condicionada, no un resultado observado ni garantizado. El BID señala que aprovechar ese potencial requiere instituciones sólidas, competencias digitales, datos, infraestructura y reformas que permitan difundir la tecnología."
     ],
-    "whyItMatters": "La inteligencia artificial representa una oportunidad de crecimiento económico, aunque sus beneficios dependerán de las políticas públicas y las condiciones de acceso. Inter-American Development Bank+1",
+    "whyItMatters": "La inteligencia artificial representa una oportunidad de crecimiento económico, aunque sus beneficios dependerán de las políticas públicas y las condiciones de acceso.",
     "sourceIds": [
       "src-065"
     ],
     "image": "/images/news/news-04.webp",
     "authorIds": [],
     "sourceUrl": "https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada",
-    "sourceLinkStatus": "recuperado_no_reverificado",
-    "editorialReviewNote": "El Markdown indica posible discrepancia de fecha (16/11/2026 frente a 01/12/2026). Verificar publicación y fecha del evento antes de cambiar la fecha original."
+    "sourceLinkStatus": "fuente_primaria_revisada",
+    "editorialReviewNote": "La nota del BID se publicó el 16/11/2026, según el índice oficial de noticias. Se precisó que 5,1 % es el escenario de adopción amplia y fuertes ganancias de productividad; el escenario de adopción/ganancias bajas es 0,3 % tras una década."
   },
   {
     "id": "news-05",
@@ -100,56 +100,59 @@
     "title": "República Dominicana busca capacitar a un millón de personas en inteligencia artificial",
     "slug": "republica-dominicana-busca-capacitar-a-un-millon-de-personas-en-inteligencia-artificial",
     "category": "EDUCACIÓN",
-    "date": "2026-09-10",
+    "date": "2026-09-11",
     "body": [
-      "El Gobierno dominicano presentó el programa nacional de alfabetización en inteligencia artificial «RD Inteligente», cuyo objetivo es capacitar a un millón de dominicanos.",
+      "El 10 de septiembre de 2026, el Gobierno dominicano presentó el programa nacional de alfabetización en inteligencia artificial «RD Inteligente», cuyo objetivo es capacitar a un millón de dominicanos.",
       "La iniciativa busca fortalecer las competencias digitales de la población y promover una economía basada en el conocimiento."
     ],
-    "whyItMatters": "La formación tecnológica puede facilitar el acceso a nuevas oportunidades académicas y profesionales. La cifra de un millón corresponde a la meta del programa, no a personas ya capacitadas. minpre.gob.do",
+    "whyItMatters": "La formación tecnológica puede facilitar el acceso a nuevas oportunidades académicas y profesionales. La cifra de un millón corresponde a la meta del programa, no a personas ya capacitadas.",
     "sourceIds": [
       "src-067"
     ],
     "image": "/images/news/news-06.webp",
     "authorIds": [],
     "sourceUrl": "https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/",
-    "sourceLinkStatus": "recuperado_no_reverificado"
+    "sourceLinkStatus": "fuente_primaria_revisada",
+    "editorialReviewNote": "La página del Ministerio de la Presidencia se publicó el 11/09/2026; el acto de presentación fue el 10/09/2026. El millón es una meta del programa, no un resultado alcanzado."
   },
   {
     "id": "news-07",
-    "title": "La CEPAL reclama una protección social más sostenible para América Latina",
+    "title": "La CEPAL analiza la sostenibilidad de las pensiones en su Panorama Social 2026",
     "slug": "la-cepal-reclama-una-proteccion-social-mas-sostenible-para-america-latina",
     "category": "DESIGUALDAD SOCIAL",
     "date": "2026-11-18",
     "body": [
-      "La CEPAL presentó su Panorama Social de América Latina y el Caribe 2026, centrado en los desafíos de los sistemas de pensiones y la protección social.",
-      "El informe analiza problemas como la informalidad laboral, el envejecimiento de la población y la persistencia de las desigualdades económicas."
+      "El resumen ejecutivo del Panorama Social de América Latina y el Caribe 2026 examina los desafíos de sostenibilidad de los sistemas de pensiones para avanzar hacia el desarrollo social inclusivo.",
+      "La CEPAL destaca que la población mayor de 65 años crece con rapidez y que invertir en los sistemas de pensiones y resguardar su sostenibilidad es esencial para el bienestar durante la vejez."
     ],
-    "whyItMatters": "El crecimiento económico necesita estar acompañado de mecanismos que protejan a las poblaciones más vulnerables. dds.cepal.org+1",
+    "whyItMatters": "El crecimiento económico necesita estar acompañado de mecanismos que protejan a las poblaciones más vulnerables.",
     "sourceIds": [
       "src-068"
     ],
     "image": "/images/news/news-07.webp",
     "authorIds": [],
     "sourceUrl": "https://dds.cepal.org/redesoc/publicacion?id=6457",
-    "sourceLinkStatus": "recuperado_no_reverificado"
+    "sourceLinkStatus": "fuente_primaria_revisada",
+    "editorialReviewNote": "El enlace oficial corresponde al resumen ejecutivo del Panorama Social 2026, publicado el 18/11/2026. Se reemplazó el titular no localizado por uno que refleja el foco documentado en pensiones y se acotó el cuerpo al resumen oficial."
   },
   {
     "id": "news-08",
-    "title": "República Dominicana prepara una regulación general de inteligencia artificial",
+    "title": "El MAP elaborará en 2027 un reglamento de IA para el sector público",
     "slug": "republica-dominicana-prepara-una-regulacion-general-de-inteligencia-artificial",
     "category": "GOBERNANZA",
     "date": "2026-11-06",
     "body": [
-      "El Ministerio de Administración Pública anunció que elaborará un Reglamento General de Inteligencia Artificial durante 2027.",
-      "La iniciativa busca continuar fortaleciendo el marco regulatorio nacional y promover una utilización responsable de las tecnologías en la administración pública."
+      "El Ministerio de Administración Pública (MAP) anunció que elaborará durante 2027 un Reglamento General de Inteligencia Artificial para el Sector Público y lo someterá al Poder Ejecutivo para aprobación mediante decreto.",
+      "La norma prevista abarcaría la adopción y el uso de IA en instituciones públicas. La noticia describe un reglamento futuro pendiente de aprobación, no una regulación ya promulgada para todos los sectores."
     ],
-    "whyItMatters": "La regulación puede contribuir a garantizar que la transformación digital respete los derechos de los ciudadanos. Presidencia de la República Dominicana",
+    "whyItMatters": "La regulación puede contribuir a garantizar que la transformación digital respete los derechos de los ciudadanos.",
     "sourceIds": [
       "src-069"
     ],
     "image": "/images/news/news-08.webp",
     "authorIds": [],
     "sourceUrl": "https://www.presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia",
-    "sourceLinkStatus": "recuperado_no_reverificado"
+    "sourceLinkStatus": "fuente_primaria_revisada",
+    "editorialReviewNote": "Fuente oficial consultada el 04/12/2026: el alcance anunciado es el sector público y la aprobación por decreto queda pendiente; no es una regulación general vigente."
   }
 ]
