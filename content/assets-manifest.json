@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "El futuro no será igual para todos",
+    "coverImage": "/images/articles/01-el-futuro.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 2,
+    "title": "De la máquina de vapor a la inteligencia artificial",
+    "coverImage": "/images/articles/02-revolucion-industrial.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 3,
+    "title": "Tu trabajo frente a un algoritmo",
+    "coverImage": "/images/articles/03-trabajo-algoritmo.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 4,
+    "title": "El precio de estar desconectado",
+    "coverImage": "/images/articles/04-brecha-digital.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 5,
+    "title": "La riqueza tiene nuevos dueños",
+    "coverImage": "/images/articles/05-desigualdad-riqueza.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 6,
+    "title": "El negocio de controlar el futuro",
+    "coverImage": "/images/articles/06-poder-tecnologico.webp",
+    "width": 1671,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 7,
+    "title": "Democracia en manos de algoritmos",
+    "coverImage": "/images/articles/07-democracia-algoritmos.webp",
+    "width": 1671,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 8,
+    "title": "Capitalismo y socialismo: la batalla por la igualdad",
+    "coverImage": "/images/articles/08-capitalismo-socialismo.webp",
+    "width": 1672,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 9,
+    "title": "El privilegio de aprender con inteligencia artificial",
+    "coverImage": "/images/articles/09-educacion-ia.webp",
+    "width": 1671,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 10,
+    "title": "República Dominicana ante la revolución digital",
+    "coverImage": "/images/articles/10-republica-dominicana.webp",
+    "width": 1671,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 11,
+    "title": "América Latina: ¿participante o espectadora del futuro?",
+    "coverImage": "/images/articles/11-america-latina.webp",
+    "width": 1670,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  },
+  {
+    "id": 12,
+    "title": "La tecnología no garantiza la igualdad",
+    "coverImage": "/images/articles/12-tecnologia-igualdad.webp",
+    "width": 1670,
+    "height": 941,
+    "imageCredit": "Sociedad 4.0 — ilustración generada con IA",
+    "imagePosition": "center",
+    "type": "editorial-illustration"
+  }
+]

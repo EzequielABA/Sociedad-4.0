@@ -1,0 +1,121 @@
+[
+  {
+    "id": "stat-01",
+    "claim": "6,300 millones de usuarios de internet",
+    "sourceLabel": "UIT 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-02",
+    "claim": "2,000 millones de personas desconectadas",
+    "sourceLabel": "UIT 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-03",
+    "claim": "Conectividad urbana del 82 % y rural del 63 %",
+    "sourceLabel": "UIT 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-04",
+    "claim": "Conectividad del 93 % en países ricos frente al 32 % en países de ingresos bajos",
+    "sourceLabel": "UIT 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-05",
+    "claim": "Uno de cada cuatro trabajadores expuesto a la IA generativa",
+    "sourceLabel": "OIT 2025",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-06",
+    "claim": "Entre el 26 % y el 38 % de los empleos latinoamericanos expuestos a IA generativa",
+    "sourceLabel": "Banco Mundial 2024",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-07",
+    "claim": "Mercado de IA proyectado en 4.8 billones de dólares para 2033",
+    "sourceLabel": "UNCTAD 2025",
+    "priorAuditStatus": "Confirmado como proyección",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-08",
+    "claim": "100 empresas concentran el 40 % de la inversión empresarial mundial en I+D",
+    "sourceLabel": "UNCTAD 2025",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-09",
+    "claim": "Inversión privada estadounidense en IA de 285,880 millones de dólares",
+    "sourceLabel": "Stanford 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-10",
+    "claim": "Menos del 10 % de las instituciones educativas encuestadas tenía políticas de IA en 2023",
+    "sourceLabel": "UNESCO 2023",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-11",
+    "claim": "Experimento educativo de IA: +48 %, +127 % y −17 %",
+    "sourceLabel": "PNAS 2025",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-12",
+    "claim": "El 10 % más rico posee el 75 % de la riqueza mundial",
+    "sourceLabel": "World Inequality Report 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-13",
+    "claim": "El 50 % más pobre posee el 2 % de la riqueza mundial",
+    "sourceLabel": "World Inequality Report 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-14",
+    "claim": "Pobreza relativa del 27 % antes de impuestos y transferencias frente al 11 % después",
+    "sourceLabel": "OCDE 2025",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-15",
+    "claim": "3,800 millones de personas sin protección social",
+    "sourceLabel": "OIT",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-16",
+    "claim": "República Dominicana ocupa la décima posición en el ILIA 2026, con 45.1 puntos",
+    "sourceLabel": "CEPAL 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  },
+  {
+    "id": "stat-17",
+    "claim": "Adopción empresarial de IA: 27.6 % grandes, 12.8 % medianas y 6.8 % pequeñas empresas",
+    "sourceLabel": "CEPAL 2026",
+    "priorAuditStatus": "Confirmado",
+    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+  }
+]

@@ -1,0 +1,800 @@
+{
+  "publications": [
+    {
+      "id": "src-001",
+      "institution": "UIT",
+      "title": "Facts and Figures 2026",
+      "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UIT — Facts and Figures 2026"
+    },
+    {
+      "id": "src-002",
+      "institution": "OIT",
+      "title": "Generative AI and Jobs: A 2025 Update",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OIT — Generative AI and Jobs 2025"
+    },
+    {
+      "id": "src-003",
+      "institution": "World Inequality Lab",
+      "title": "World Inequality Report 2026",
+      "url": "https://wir2026.wid.world/download/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "World Inequality Report 2026"
+    },
+    {
+      "id": "src-004",
+      "institution": "PNUD",
+      "title": "Human Development Report 2025",
+      "url": "https://hdr.undp.org/content/human-development-report-2025",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "PNUD — Informe sobre Desarrollo Humano 2025"
+    },
+    {
+      "id": "src-005",
+      "institution": "OpenStax",
+      "title": "Capitalismo y Primera Revolución Industrial",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/6-3-capitalism-and-the-first-industrial-revolution",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OpenStax — Primera Revolución Industrial"
+    },
+    {
+      "id": "src-006",
+      "institution": "OpenStax",
+      "title": "Segunda Revolución Industrial",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/9-1-the-second-industrial-revolution",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OpenStax — Segunda Revolución Industrial"
+    },
+    {
+      "id": "src-007",
+      "institution": "OpenStax",
+      "title": "Reformas e ideologías revolucionarias",
+      "url": "https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OpenStax — Reformas e ideologías revolucionarias"
+    },
+    {
+      "id": "src-008",
+      "institution": "Dartmouth",
+      "title": "Nacimiento de la inteligencia artificial",
+      "url": "https://home.dartmouth.edu/news/2026/06/birth-artificial-intelligence",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Dartmouth — Nacimiento de la inteligencia artificial"
+    },
+    {
+      "id": "src-009",
+      "institution": "CERN",
+      "title": "Nacimiento de la Web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Nacimiento de la web"
+    },
+    {
+      "id": "src-010",
+      "institution": "Computer History Museum",
+      "title": "Historia de la informática",
+      "url": "https://www.computerhistory.org/timeline/1971/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Computer History Museum — Historia de la informática"
+    },
+    {
+      "id": "src-011",
+      "institution": "Foro Económico Mundial",
+      "title": "Cuarta Revolución Industrial",
+      "url": "https://www.weforum.org/stories/technological-innovation/the-fourth-industrial-revolution-what-it-means-and-how-to-respond",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Foro Económico Mundial — Cuarta Revolución Industrial"
+    },
+    {
+      "id": "src-012",
+      "institution": "OpenAI",
+      "title": "Presentación de ChatGPT",
+      "url": "https://openai.com/index/chatgpt/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OpenAI — Presentación de ChatGPT"
+    },
+    {
+      "id": "src-013",
+      "institution": "OIT, 2025",
+      "title": "Inteligencia artificial generativa y empleo",
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OIT — Generative AI and Jobs 2025"
+    },
+    {
+      "id": "src-014",
+      "institution": "FMI, 2024",
+      "title": "Inteligencia artificial y futuro del trabajo",
+      "url": "https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "FMI — Artificial Intelligence and the Future of Work"
+    },
+    {
+      "id": "src-015",
+      "institution": "Banco Mundial y OIT, 2024",
+      "title": "IA generativa y empleo en América Latina",
+      "url": "https://www.worldbank.org/en/topic/poverty/publication/generative-ai-and-jobs-in-lac",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Banco Mundial y OIT — Empleo en América Latina"
+    },
+    {
+      "id": "src-016",
+      "institution": "OIT, 2026",
+      "title": "Impacto de la IA generativa en el empleo y la productividad",
+      "url": "https://www.ilo.org/publications/impact-genai-jobs-productivity-and-work-organization-review-empirical",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OIT — Impacto de la IA en empleo y productividad"
+    },
+    {
+      "id": "src-017",
+      "institution": "UIT, 2026",
+      "title": "Facts and Figures 2026",
+      "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UIT — Facts and Figures 2026"
+    },
+    {
+      "id": "src-018",
+      "institution": "UIT, 2026",
+      "title": "Uso de internet en zonas urbanas y rurales",
+      "url": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use-in-urban-and-rural-areas/",
+      "linkStatus": "localizado_en_fuente_oficial",
+      "verificationStatus": "opened",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "82 % urbano y 63 % rural en 2026."
+    },
+    {
+      "id": "src-019",
+      "institution": "UIT, 2026",
+      "title": "Informe de conectividad mundial en español",
+      "url": "https://www.itu.int/es/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Conectividad mundial 2026"
+    },
+    {
+      "id": "src-020",
+      "institution": "Banco Mundial y OIT, 2024",
+      "title": "Inteligencia artificial, empleo y brecha digital en América Latina",
+      "url": "https://www.worldbank.org/en/topic/poverty/publication/generative-ai-and-jobs-in-lac",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Banco Mundial y OIT — Empleo en América Latina"
+    },
+    {
+      "id": "src-021",
+      "institution": "World Inequality Lab",
+      "title": "Global Economic Inequality",
+      "url": "https://wir2026.wid.world/insight/global-economic-inequity/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "World Inequality Lab — Global Economic Inequality"
+    },
+    {
+      "id": "src-022",
+      "institution": "UNCTAD",
+      "title": "Informe sobre Tecnología e Innovación 2025",
+      "url": "https://unctad.org/publication/technology-and-innovation-report-2025",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNCTAD — Technology and Innovation Report 2025"
+    },
+    {
+      "id": "src-023",
+      "institution": "UNCTAD",
+      "title": "Proyecciones del mercado mundial de IA",
+      "url": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology?source=email",
+      "linkStatus": "localizado_en_fuente_oficial",
+      "verificationStatus": "official_search_excerpt_only",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "189 mil millones en 2023 y proyección de 4.8 billones en 2033."
+    },
+    {
+      "id": "src-024",
+      "institution": "OCDE",
+      "title": "Artificial Intelligence Markets, 2026",
+      "url": "https://www.oecd.org/en/publications/artificial-intelligence-markets_d531d73f-en.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — Artificial Intelligence Markets 2026"
+    },
+    {
+      "id": "src-025",
+      "institution": "Universidad de Stanford",
+      "title": "AI Index Report 2026",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Stanford — AI Index Report 2026"
+    },
+    {
+      "id": "src-026",
+      "institution": "Stanford HAI",
+      "title": "Economía e inversión en inteligencia artificial",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Consultar gráficas"
+    },
+    {
+      "id": "src-027",
+      "institution": "OCDE",
+      "title": "Competition in Artificial Intelligence Infrastructure, 2025",
+      "url": "https://www.oecd.org/en/publications/competition-in-artificial-intelligence-infrastructure_623d1874-en/full-report.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — Competencia en infraestructura de IA"
+    },
+    {
+      "id": "src-028",
+      "institution": "OCDE",
+      "title": "Powering AI Progress: The Future of Compute, 2026",
+      "url": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report/powering-ai-progress-the-future-of-compute_b4007d1b.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — The Future of Compute"
+    },
+    {
+      "id": "src-029",
+      "institution": "UNESCO e Ipsos, 2023",
+      "title": "Elecciones, redes sociales y desinformación",
+      "url": "https://www.ipsos.com/es-mx/elecciones-y-redes-sociales-la-batalla-contra-la-desinformacion-y-los-problemas-de-confianza",
+      "linkStatus": "localizado_en_fuente_oficial",
+      "verificationStatus": "opened",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "Encuesta de 2023 en 16 países, 56 %, 44 % y 85 %."
+    },
+    {
+      "id": "src-030",
+      "institution": "Naciones Unidas, 2024",
+      "title": "Principios Globales para la Integridad de la Información",
+      "url": "https://www.un.org/en/information-integrity/global-principles",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "ONU — Principios para la integridad de la información"
+    },
+    {
+      "id": "src-031",
+      "institution": "UNESCO, 2023",
+      "title": "Directrices para la gobernanza de las plataformas digitales",
+      "url": "https://www.unesco.org/en/internet-trust/guidelines",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Gobernanza de plataformas digitales"
+    },
+    {
+      "id": "src-032",
+      "institution": "OCDE, 2024",
+      "title": "Desinformación y transparencia de las plataformas digitales",
+      "url": "https://www.oecd.org/en/publications/2024/03/facts-not-fakes-tackling-disinformation-strengthening-information-integrity_ff96d19f/full-report.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — Facts not Fakes"
+    },
+    {
+      "id": "src-033",
+      "institution": "Unión Europea, 2022",
+      "title": "Reglamento de Servicios Digitales",
+      "url": "https://eur-lex.europa.eu/eli/reg/2022/2065",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Unión Europea — Reglamento de Servicios Digitales"
+    },
+    {
+      "id": "src-034",
+      "institution": "International IDEA, 2025",
+      "title": "Democracia, integridad informativa e inteligencia artificial",
+      "url": "https://www.idea.int/publications/catalogue/html/artificial-intelligence-and-information-integrity-latin-american",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "International IDEA — IA e integridad informativa"
+    },
+    {
+      "id": "src-035",
+      "institution": "Fondo Monetario Internacional",
+      "title": "¿Qué es el capitalismo?",
+      "url": "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/capitalism",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "FMI — ¿Qué es el capitalismo?"
+    },
+    {
+      "id": "src-036",
+      "institution": "Universidad de Stanford",
+      "title": "Stanford Encyclopedia of Philosophy: Socialism",
+      "url": "https://plato.stanford.edu/entries/socialism/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Stanford — Socialismo"
+    },
+    {
+      "id": "src-037",
+      "institution": "OCDE",
+      "title": "Government at a Glance 2025: Poverty and Inequality",
+      "url": "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/poverty-and-inequality_5f7b56a0.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — Pobreza y desigualdad"
+    },
+    {
+      "id": "src-038",
+      "institution": "OIT",
+      "title": "Informe Mundial sobre la Protección Social 2024-2026",
+      "url": "https://www.ilo.org/resource/article/world-social-protection-report-2024-26-figures",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OIT — Informe Mundial sobre la Protección Social"
+    },
+    {
+      "id": "src-039",
+      "institution": "Naciones Unidas",
+      "title": "Democracia",
+      "url": "https://www.un.org/en/global-issues/democracy",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "ONU — Democracia"
+    },
+    {
+      "id": "src-040",
+      "institution": "UNESCO, 2023",
+      "title": "Informe mundial sobre tecnología en la educación",
+      "url": "https://www.unesco.org/gem-report/en/publication/technology",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Informe mundial sobre tecnología en la educación"
+    },
+    {
+      "id": "src-041",
+      "institution": "UNESCO, 2023",
+      "title": "Guía para el uso de IA generativa en educación e investigación",
+      "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Guía de IA generativa en educación"
+    },
+    {
+      "id": "src-042",
+      "institution": "UNESCO, 2023",
+      "title": "Encuesta sobre políticas educativas de IA",
+      "url": "https://www.unesco.org/en/articles/unesco-survey-less-10-schools-and-universities-have-formal-guidance-ai",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Encuesta sobre políticas educativas de IA"
+    },
+    {
+      "id": "src-043",
+      "institution": "UNESCO, 2024",
+      "title": "Marco de competencias en IA para estudiantes",
+      "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Competencias en IA para estudiantes"
+    },
+    {
+      "id": "src-044",
+      "institution": "UNESCO, 2024",
+      "title": "Marco de competencias en IA para docentes",
+      "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Competencias en IA para docentes"
+    },
+    {
+      "id": "src-045",
+      "institution": "PNAS, 2025",
+      "title": "Generative AI without guardrails can harm learning",
+      "url": "https://doi.org/10.1073/pnas.2422633122",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "PNAS — Experimento sobre IA y aprendizaje"
+    },
+    {
+      "id": "src-046",
+      "institution": "OCDE, 2026",
+      "title": "Digital Education Outlook 2026",
+      "url": "https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "OCDE — Digital Education Outlook 2026"
+    },
+    {
+      "id": "src-047",
+      "institution": "ONE",
+      "title": "Encuesta Nacional de Hogares 2024",
+      "url": "https://www.one.gob.do/publicaciones/2025/encuesta-nacional-de-hogares-de-propositos-multiples-enhogar-2024/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "ONE — ENHOGAR 2024"
+    },
+    {
+      "id": "src-048",
+      "institution": "ONE",
+      "title": "ENHOGAR-MICS 2025, publicado en 2026",
+      "url": "https://www.one.gob.do/publicaciones/2026/enhogar-mics-2025-informe-basico-de-resultados/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "ONE — ENHOGAR-MICS 2025"
+    },
+    {
+      "id": "src-049",
+      "institution": "Presidencia de la República",
+      "title": "Lanzamiento de la Estrategia Nacional de Inteligencia Artificial",
+      "url": "https://www.presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-lanzamiento-de-estrategia-nacional-de-inteligencia",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Presidencia — Estrategia Nacional de IA"
+    },
+    {
+      "id": "src-050",
+      "institution": "Gobierno dominicano",
+      "title": "Agenda Digital 2030",
+      "url": "https://agendadigital.gob.do/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Gobierno dominicano — Agenda Digital 2030"
+    },
+    {
+      "id": "src-051",
+      "institution": "CEPAL y CENIA",
+      "title": "Índice Latinoamericano de Inteligencia Artificial 2026",
+      "url": "https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "CEPAL y CENIA — ILIA 2026"
+    },
+    {
+      "id": "src-052",
+      "institution": "CENIA",
+      "title": "Portal oficial del ILIA",
+      "url": "https://indicelatam.cl/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "portal oficial del ILIA"
+    },
+    {
+      "id": "src-053",
+      "institution": "CEPAL y CENIA, 2026",
+      "title": "Índice Latinoamericano de Inteligencia Artificial",
+      "url": "https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "CEPAL y CENIA — ILIA 2026"
+    },
+    {
+      "id": "src-054",
+      "institution": "CEPAL, 2026",
+      "title": "Inteligencia artificial y generación de valor económico y social",
+      "url": "https://www.cepal.org/es/comunicados/ilia-2026-america-latina-caribe-debe-apropiarse-la-inteligencia-artificial-generar-valor",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "CEPAL — IA y generación de valor económico y social"
+    },
+    {
+      "id": "src-055",
+      "institution": "CENIA, 2026",
+      "title": "Colaboración regional en inteligencia artificial",
+      "url": "https://cenia.cl/2026/10/20/ilia-2026-4ta-edicion-revela-que-america-latina-y-el-caribe-se-juegan-su-futuro-en-ia-en-la-colaboracion-regional-para-datos-talento-y-computo/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "CENIA — Colaboración regional en IA"
+    },
+    {
+      "id": "src-056",
+      "institution": "Bloomberg Línea, 2026",
+      "title": "Clasificación de países latinoamericanos según el ILIA",
+      "url": "https://bloomberglinea-bloomberglinea-prod.cdn.arcpublishing.com/tecnologia/los-paises-de-america-latina-mas-preparados-para-la-inteligencia-artificial-segun-ranking-de-cepal/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Bloomberg Línea — Clasificación ILIA 2026"
+    },
+    {
+      "id": "src-057",
+      "institution": "OIT y Banco Mundial, 2024",
+      "title": "IA generativa, empleo y brecha digital",
+      "url": "https://www.worldbank.org/en/topic/poverty/publication/generative-ai-and-jobs-in-lac",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Banco Mundial y OIT — Empleo en América Latina"
+    },
+    {
+      "id": "src-058",
+      "institution": "Banco Mundial, 2025",
+      "title": "El potencial de la IA para el empleo en América Latina",
+      "url": "https://www.worldbank.org/en/results/2025/04/15/quantifying-the-jobs-potential-of-ai-in-latin-america-and-the-caribbean",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Banco Mundial — Potencial de la IA para el empleo"
+    },
+    {
+      "id": "src-059",
+      "institution": "PNUD, 2025",
+      "title": "Informe sobre Desarrollo Humano",
+      "url": "https://hdr.undp.org/content/human-development-report-2025",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "PNUD — Informe sobre Desarrollo Humano 2025"
+    },
+    {
+      "id": "src-060",
+      "institution": "UNESCO, 2021",
+      "title": "Recomendación sobre la Ética de la Inteligencia Artificial",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "UNESCO — Recomendación sobre la ética de la IA"
+    },
+    {
+      "id": "src-061",
+      "institution": "UNCTAD, 2025",
+      "title": "Inteligencia artificial inclusiva para el desarrollo",
+      "url": "https://unctad.org/publication/technology-and-innovation-report-2025",
+      "linkStatus": "localizado_en_fuente_oficial",
+      "verificationStatus": "official_search_excerpt_only",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "El informe lleva exactamente el subtítulo Inclusive artificial intelligence for development."
+    },
+    {
+      "id": "src-062",
+      "institution": "Unión Internacional de Telecomunicaciones",
+      "title": "Dos mil millones de personas siguen sin acceso a internet",
+      "url": "https://www.itu.int/es/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Conectividad mundial 2026"
+    },
+    {
+      "id": "src-063",
+      "institution": "Presidencia de la República",
+      "title": "República Dominicana establece límites éticos al uso de inteligencia artificial",
+      "url": "https://www.presidencia.gob.do/noticias/el-gobierno-aprueba-el-codigo-de-etica-de-la-inteligencia-artificial-para-garantizar-un",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Código de Ética de la Inteligencia Artificial"
+    },
+    {
+      "id": "src-064",
+      "institution": "UNESCO",
+      "title": "UNESCO impulsa nuevas medidas para el uso responsable de IA en los medios",
+      "url": "https://www.unesco.org/en/articles/unesco-and-wan-ifra-partner-global-blueprint-responsible-ai-media",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Uso responsable de IA en los medios"
+    },
+    {
+      "id": "src-065",
+      "institution": "Banco Interamericano de Desarrollo",
+      "title": "La inteligencia artificial podría impulsar la economía latinoamericana un 5.1 %",
+      "url": "https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Potencial económico de la IA en América Latina"
+    },
+    {
+      "id": "src-066",
+      "institution": "Organización Internacional del Trabajo",
+      "title": "La OIT advierte sobre los riesgos de una transformación tecnológica desigual",
+      "url": "https://www.ilo.org/publications/ai-and-developing-economies-promoting-decent-work-time-rapid-technological",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "IA y economías en desarrollo"
+    },
+    {
+      "id": "src-067",
+      "institution": "Ministerio de la Presidencia",
+      "title": "República Dominicana busca capacitar a un millón de personas en inteligencia artificial",
+      "url": "https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Programa RD Inteligente"
+    },
+    {
+      "id": "src-068",
+      "institution": "CEPAL",
+      "title": "La CEPAL reclama una protección social más sostenible para América Latina",
+      "url": "https://dds.cepal.org/redesoc/publicacion?id=6457",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Panorama Social 2026"
+    },
+    {
+      "id": "src-069",
+      "institution": "Presidencia de la República",
+      "title": "República Dominicana prepara una regulación general de inteligencia artificial",
+      "url": "https://www.presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Reglamento General de Inteligencia Artificial"
+    },
+    {
+      "id": "src-070",
+      "institution": "Universidad de Stanford",
+      "title": "A Short History of AI",
+      "url": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Nacimiento de la IA"
+    },
+    {
+      "id": "src-071",
+      "institution": "Computer History Museum",
+      "title": "Chatbots Decoded",
+      "url": "https://computerhistory.org/stories/chatbots-decoded/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "ELIZA"
+    },
+    {
+      "id": "src-072",
+      "institution": "CERN",
+      "title": "Historia de la web",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Nacimiento de la web"
+    },
+    {
+      "id": "src-073",
+      "institution": "OIT",
+      "title": "Convention No. 1",
+      "url": "https://www.ilo.org/resource/article/convention-no-1-landmark-workers-rights",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Jornada laboral de ocho horas"
+    },
+    {
+      "id": "src-074",
+      "institution": "Computer History Museum",
+      "title": "Ada Lovelace",
+      "url": "https://www.computerhistory.org/babbage/adalovelace",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Ada Lovelace"
+    },
+    {
+      "id": "src-075",
+      "institution": "Parlamento británico",
+      "title": "Historia del sufragio femenino",
+      "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Sufragio femenino"
+    },
+    {
+      "id": "src-076",
+      "institution": "Tribunal Constitucional de República Dominicana",
+      "title": null,
+      "url": "https://www.tribunalconstitucional.gob.do/sala-de-prensa/noticias/tc-conmemora-77-aniversario-del-sufragio-de-la-mujer-dominicana/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Voto femenino dominicano"
+    },
+    {
+      "id": "src-077",
+      "institution": "Computer History Museum",
+      "title": "Timeline of Computer History",
+      "url": "https://www.computerhistory.org/timeline/1997/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Deep Blue"
+    },
+    {
+      "id": "src-078",
+      "institution": "Biblioteca del Congreso de Estados Unidos",
+      "title": null,
+      "url": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Biblia de Gutenberg"
+    },
+    {
+      "id": "src-079",
+      "institution": "Alianza Cooperativa Internacional",
+      "title": "Los pioneros de Rochdale",
+      "url": "https://ica.coop/en/rochdale-pioneers",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Pioneros de Rochdale"
+    },
+    {
+      "id": "src-080",
+      "institution": "Naciones Unidas",
+      "title": "Declaración Universal de los Derechos Humanos",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "linkStatus": "recuperado_del_markdown",
+      "verificationStatus": "no_reverificado_en_esta_integracion",
+      "urlLabel": "Declaración Universal de los Derechos Humanos"
+    },
+    {
+      "id": "src-081",
+      "institution": "Gobierno de Alaska",
+      "title": "Cronología del Permanent Fund Dividend",
+      "url": "https://pfd.alaska.gov/Division-Info/historical-timeline",
+      "linkStatus": "localizado_en_fuente_oficial",
+      "verificationStatus": "opened",
+      "verificationDate": "2026-12-04",
+      "verificationNote": "Primeros dividendos distribuidos el 14 de junio de 1982."
+    }
+  ],
+  "institutions": [
+    {
+      "name": "Naciones Unidas",
+      "topic": "Democracia y derechos humanos",
+      "portal": "un.org"
+    },
+    {
+      "name": "UNESCO",
+      "topic": "Educación y ética tecnológica",
+      "portal": "unesco.org"
+    },
+    {
+      "name": "OIT",
+      "topic": "Empleo y protección social",
+      "portal": "ilo.org"
+    },
+    {
+      "name": "UIT",
+      "topic": "Conectividad y brecha digital",
+      "portal": "itu.int"
+    },
+    {
+      "name": "CEPAL",
+      "topic": "Desarrollo latinoamericano",
+      "portal": "cepal.org"
+    },
+    {
+      "name": "Banco Mundial",
+      "topic": "Economía y desarrollo",
+      "portal": "bancomundial.org"
+    },
+    {
+      "name": "World Inequality Lab",
+      "topic": "Desigualdad económica",
+      "portal": "wid.world"
+    },
+    {
+      "name": "Universidad de Stanford",
+      "topic": "Inteligencia artificial",
+      "portal": "hai.stanford.edu"
+    },
+    {
+      "name": "UNCTAD",
+      "topic": "Tecnología y economía mundial",
+      "portal": "unctad.org"
+    },
+    {
+      "name": "OCDE",
+      "topic": "Economía y políticas públicas",
+      "portal": "oecd.org"
+    },
+    {
+      "name": "ONE",
+      "topic": "Estadísticas dominicanas",
+      "portal": "one.gob.do"
+    },
+    {
+      "name": "CENIA",
+      "topic": "Inteligencia artificial en América Latina",
+      "portal": "cenia.cl"
+    }
+  ]
+}

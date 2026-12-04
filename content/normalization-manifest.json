@@ -1,0 +1,1320 @@
+{
+  "generatedAt": "2026-12-04T18:54:33.518Z",
+  "policy": "At render time remove only repeated article title/kicker, exact chart headings, and structured chart rows already represented in charts.json; preserve source references, notes, editorial prose and original Markdown files.",
+  "articles": [
+    {
+      "articleId": "article-01",
+      "sourceFile": "articles/01-el-futuro-no-sera-igual-para-todos.md",
+      "sourceSha256": "571813f3383bf12eed11370e61a3aa9d591132efbec690753361a330621fa217",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# El futuro no será igual para todos."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "SOCIEDAD / INTELIGENCIA ARTIFICIAL / REPORTAJE ESPECIAL"
+        },
+        {
+          "line": 19,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ACCESO MUNDIAL A INTERNET · 20266,300 M"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Personas conectadas"
+        },
+        {
+          "line": 21,
+          "reason": "chart_data_rendered_in_component",
+          "text": "2,000 M"
+        },
+        {
+          "line": 22,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Personas desconectadas"
+        },
+        {
+          "line": 23,
+          "reason": "chart_data_rendered_in_component",
+          "text": "76 % conectado24 % desconectado"
+        },
+        {
+          "line": 31,
+          "reason": "chart_title_rendered_in_component",
+          "text": "1 de cada 4"
+        },
+        {
+          "line": 32,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Trabajadores expuestos a la IA generativa."
+        },
+        {
+          "line": 42,
+          "reason": "chart_title_rendered_in_component",
+          "text": "Distribución de la riqueza mundial en 2025"
+        },
+        {
+          "line": 43,
+          "reason": "chart_data_rendered_in_component",
+          "text": "10 % más rico"
+        },
+        {
+          "line": 44,
+          "reason": "chart_data_rendered_in_component",
+          "text": "75%"
+        },
+        {
+          "line": 45,
+          "reason": "chart_data_rendered_in_component",
+          "text": "40 % intermedio"
+        },
+        {
+          "line": 46,
+          "reason": "chart_data_rendered_in_component",
+          "text": "23%"
+        },
+        {
+          "line": 47,
+          "reason": "chart_data_rendered_in_component",
+          "text": "50 % más pobre"
+        },
+        {
+          "line": 48,
+          "reason": "chart_data_rendered_in_component",
+          "text": "2%"
+        }
+      ],
+      "placedCharts": [
+        "viz-01-01",
+        "viz-01-02",
+        "viz-01-03"
+      ],
+      "preservedMarkdownCharacters": 5071
+    },
+    {
+      "articleId": "article-02",
+      "sourceFile": "articles/02-de-la-maquina-de-vapor-a-la-inteligencia-artificial.md",
+      "sourceSha256": "b853e1abdb7cc09e21aa1ef1e83f9b5a0bd6260a5942e1c76877de41d8606093",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# De la máquina de vapor a la inteligencia artificial"
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "HISTORIA / TECNOLOGÍA / EVOLUCIÓN HUMANA"
+        },
+        {
+          "line": 46,
+          "reason": "chart_title_rendered_in_component",
+          "text": "Línea de tiempo para la página web"
+        },
+        {
+          "line": 47,
+          "reason": "chart_data_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / ARCHIVO HISTÓRICO"
+        },
+        {
+          "line": 48,
+          "reason": "chart_data_rendered_in_component",
+          "text": "La evolución de la revolución."
+        },
+        {
+          "line": 49,
+          "reason": "chart_data_rendered_in_component",
+          "text": "1. 1760–1840 · Aproximadamente"
+        },
+        {
+          "line": 50,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   La era del vapor"
+        },
+        {
+          "line": 51,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Mecanización, fábricas y transformación del trabajo."
+        },
+        {
+          "line": 52,
+          "reason": "chart_data_rendered_in_component",
+          "text": "2. 1870–1914 · Aproximadamente"
+        },
+        {
+          "line": 53,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   La era de la electricidad"
+        },
+        {
+          "line": 54,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Producción masiva, petróleo y expansión industrial."
+        },
+        {
+          "line": 55,
+          "reason": "chart_data_rendered_in_component",
+          "text": "3. 1956"
+        },
+        {
+          "line": 56,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Nace la IA como disciplina"
+        },
+        {
+          "line": 57,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Conferencia de Dartmouth."
+        },
+        {
+          "line": 58,
+          "reason": "chart_data_rendered_in_component",
+          "text": "4. 1971"
+        },
+        {
+          "line": 59,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   La revolución del microchip"
+        },
+        {
+          "line": 60,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Comercialización del Intel 4004."
+        },
+        {
+          "line": 61,
+          "reason": "chart_data_rendered_in_component",
+          "text": "5. 1989"
+        },
+        {
+          "line": 62,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Un planeta conectado"
+        },
+        {
+          "line": 63,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Invención de la World Wide Web."
+        },
+        {
+          "line": 64,
+          "reason": "chart_data_rendered_in_component",
+          "text": "6. 2016"
+        },
+        {
+          "line": 65,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Industria 4.0"
+        },
+        {
+          "line": 66,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   El concepto de Cuarta Revolución Industrial adquiere protagonismo internacional en el Foro Económico Mundial."
+        },
+        {
+          "line": 67,
+          "reason": "chart_data_rendered_in_component",
+          "text": "7. 2022"
+        },
+        {
+          "line": 68,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   La IA generativa llega al público masivo"
+        },
+        {
+          "line": 69,
+          "reason": "chart_data_rendered_in_component",
+          "text": "   Lanzamiento público de ChatGPT."
+        }
+      ],
+      "placedCharts": [
+        "viz-02-01"
+      ],
+      "preservedMarkdownCharacters": 4616
+    },
+    {
+      "articleId": "article-03",
+      "sourceFile": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
+      "sourceSha256": "5335679ea3bc9c71f6a9d474387ebf9560c98fe84472bf86447b5496bc389299",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# Tu trabajo frente a un algoritmo"
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "INTELIGENCIA ARTIFICIAL / EMPLEO / ECONOMÍA"
+        },
+        {
+          "line": 15,
+          "reason": "chart_title_rendered_in_component",
+          "text": "EXPOSICIÓN LABORAL A LA IA GENERATIVA1 de cada 4"
+        },
+        {
+          "line": 24,
+          "reason": "chart_title_rendered_in_component",
+          "text": "Exposición del empleo a la inteligencia artificial"
+        },
+        {
+          "line": 25,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Economías avanzadas"
+        },
+        {
+          "line": 26,
+          "reason": "chart_data_rendered_in_component",
+          "text": "60%"
+        },
+        {
+          "line": 27,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Economías emergentes"
+        },
+        {
+          "line": 28,
+          "reason": "chart_data_rendered_in_component",
+          "text": "40%"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Países de bajos ingresos"
+        },
+        {
+          "line": 30,
+          "reason": "chart_data_rendered_in_component",
+          "text": "26%"
+        }
+      ],
+      "placedCharts": [
+        "viz-03-01",
+        "viz-03-02"
+      ],
+      "preservedMarkdownCharacters": 4572
+    },
+    {
+      "articleId": "article-04",
+      "sourceFile": "articles/04-el-precio-de-estar-desconectado.md",
+      "sourceSha256": "669a0691ac8da538e4d181925f944045a12ad40a24ee6acf688fe46c7a877b43",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# El precio de estar desconectado."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "SOCIEDAD / DESIGUALDAD / CONECTIVIDAD"
+        },
+        {
+          "line": 15,
+          "reason": "chart_title_rendered_in_component",
+          "text": "CONECTIVIDAD MUNDIAL / 20266,300 M"
+        },
+        {
+          "line": 16,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Personas conectadas"
+        },
+        {
+          "line": 17,
+          "reason": "chart_data_rendered_in_component",
+          "text": "2,000 M"
+        },
+        {
+          "line": 18,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Personas desconectadas"
+        },
+        {
+          "line": 19,
+          "reason": "chart_data_rendered_in_component",
+          "text": "76 % conectado"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "24 % desconectado"
+        },
+        {
+          "line": 27,
+          "reason": "chart_title_rendered_in_component",
+          "text": "Uso de internet según zona de residencia"
+        },
+        {
+          "line": 28,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Zonas urbanas"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "82%"
+        },
+        {
+          "line": 30,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Zonas rurales"
+        },
+        {
+          "line": 31,
+          "reason": "chart_data_rendered_in_component",
+          "text": "63%"
+        },
+        {
+          "line": 39,
+          "reason": "chart_title_rendered_in_component",
+          "text": "Uso de internet según nivel de ingresos de los países"
+        },
+        {
+          "line": 40,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Países de ingresos altos"
+        },
+        {
+          "line": 41,
+          "reason": "chart_data_rendered_in_component",
+          "text": "93%"
+        },
+        {
+          "line": 42,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Países de ingresos bajos"
+        },
+        {
+          "line": 43,
+          "reason": "chart_data_rendered_in_component",
+          "text": "32%"
+        }
+      ],
+      "placedCharts": [
+        "viz-04-01",
+        "viz-04-02",
+        "viz-04-03"
+      ],
+      "preservedMarkdownCharacters": 4640
+    },
+    {
+      "articleId": "article-05",
+      "sourceFile": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+      "sourceSha256": "55b0ee43a08928b0f6869474277b5055a1b9ce38fe0001204e461ed96d28e309",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# La riqueza tiene nuevos dueños."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "ECONOMÍA / RIQUEZA / DESIGUALDAD SOCIAL"
+        },
+        {
+          "line": 13,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / ECONOMÍA EN CIFRAS"
+        },
+        {
+          "line": 14,
+          "reason": "chart_data_rendered_in_component",
+          "text": "¿Quién posee la riqueza mundial?"
+        },
+        {
+          "line": 15,
+          "reason": "chart_data_rendered_in_component",
+          "text": "75%"
+        },
+        {
+          "line": 16,
+          "reason": "chart_data_rendered_in_component",
+          "text": "10 % más rico"
+        },
+        {
+          "line": 17,
+          "reason": "chart_data_rendered_in_component",
+          "text": "23%"
+        },
+        {
+          "line": 18,
+          "reason": "chart_data_rendered_in_component",
+          "text": "40 % intermedio"
+        },
+        {
+          "line": 19,
+          "reason": "chart_data_rendered_in_component",
+          "text": "2%"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "50 % más pobre"
+        },
+        {
+          "line": 27,
+          "reason": "chart_title_rendered_in_component",
+          "text": "DISTRIBUCIÓN ECONÓMICA / 2025"
+        },
+        {
+          "line": 28,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Ingresos frente a riqueza"
+        },
+        {
+          "line": 47,
+          "reason": "chart_title_rendered_in_component",
+          "text": "CONCENTRACIÓN ECONÓMICA"
+        },
+        {
+          "line": 48,
+          "reason": "chart_data_rendered_in_component",
+          "text": "100 empresas."
+        },
+        {
+          "line": 49,
+          "reason": "chart_data_rendered_in_component",
+          "text": "40 %"
+        },
+        {
+          "line": 58,
+          "reason": "chart_title_rendered_in_component",
+          "text": "EL VALOR ECONÓMICO DE LA IA"
+        },
+        {
+          "line": 59,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Un mercado en expansión"
+        }
+      ],
+      "placedCharts": [
+        "viz-05-01",
+        "viz-05-02",
+        "viz-05-03",
+        "viz-05-04"
+      ],
+      "preservedMarkdownCharacters": 5285
+    },
+    {
+      "articleId": "article-06",
+      "sourceFile": "articles/06-el-negocio-de-controlar-el-futuro.md",
+      "sourceSha256": "891907c299cd18d458ac0e1db311c897e16e6e668e78ce8d64733f6b39f310ed",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# El negocio de controlar el futuro."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "TECNOLOGÍA / ECONOMÍA / PODER GLOBAL"
+        },
+        {
+          "line": 19,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / PODER TECNOLÓGICO"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Más del 90 %"
+        },
+        {
+          "line": 28,
+          "reason": "chart_title_rendered_in_component",
+          "text": "LA CARRERA POR LA IA / 2025"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Inversión privada en inteligencia artificial"
+        },
+        {
+          "line": 42,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ANATOMÍA DEL PODER TECNOLÓGICO"
+        },
+        {
+          "line": 43,
+          "reason": "chart_data_rendered_in_component",
+          "text": "¿Quién controla la IA?"
+        },
+        {
+          "line": 44,
+          "reason": "chart_data_rendered_in_component",
+          "text": "NIVEL 01"
+        },
+        {
+          "line": 79,
+          "reason": "chart_title_rendered_in_component",
+          "text": "DESIGUALDAD TECNOLÓGICA"
+        },
+        {
+          "line": 80,
+          "reason": "chart_data_rendered_in_component",
+          "text": "17 %"
+        }
+      ],
+      "placedCharts": [
+        "viz-06-01",
+        "viz-06-02",
+        "viz-06-03",
+        "viz-06-04"
+      ],
+      "preservedMarkdownCharacters": 6061
+    },
+    {
+      "articleId": "article-07",
+      "sourceFile": "articles/07-democracia-en-manos-de-algoritmos.md",
+      "sourceSha256": "180206a07b40dd32e915278f7d4d6da279287fc3ff60e723d520753b878df9da",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# Democracia en manos de algoritmos."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "DEMOCRACIA / INTELIGENCIA ARTIFICIAL / POLÍTICA"
+        },
+        {
+          "line": 19,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / CONSUMO INFORMATIVO"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "¿Dónde nos informamos?"
+        },
+        {
+          "line": 21,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Redes sociales"
+        },
+        {
+          "line": 22,
+          "reason": "chart_data_rendered_in_component",
+          "text": "56%"
+        },
+        {
+          "line": 23,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Televisión"
+        },
+        {
+          "line": 24,
+          "reason": "chart_data_rendered_in_component",
+          "text": "44%"
+        },
+        {
+          "line": 28,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ANATOMÍA DE UN ALGORITMO"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Detrás de tu pantalla."
+        },
+        {
+          "line": 30,
+          "reason": "chart_data_rendered_in_component",
+          "text": "FASE 01"
+        },
+        {
+          "line": 65,
+          "reason": "chart_title_rendered_in_component",
+          "text": "DESINFORMACIÓN Y DEMOCRACIA"
+        },
+        {
+          "line": 66,
+          "reason": "chart_data_rendered_in_component",
+          "text": "85 %"
+        },
+        {
+          "line": 86,
+          "reason": "chart_title_rendered_in_component",
+          "text": "EL FUTURO DE LA DEMOCRACIA DIGITAL"
+        },
+        {
+          "line": 87,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Transparencia"
+        }
+      ],
+      "placedCharts": [
+        "viz-07-01",
+        "viz-07-02",
+        "viz-07-03",
+        "viz-07-04"
+      ],
+      "preservedMarkdownCharacters": 6397
+    },
+    {
+      "articleId": "article-08",
+      "sourceFile": "articles/08-capitalismo-y-socialismo.md",
+      "sourceSha256": "56bd65e677aec2fc3f626323ee7273e1ab16ec92e4c836be7495c9a00f984309",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# Capitalismo y socialismo: la batalla por la igualdad."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "HISTORIA / ECONOMÍA / CAPITALISMO / SOCIALISMO"
+        },
+        {
+          "line": 19,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / ARCHIVO HISTÓRICO"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Siglos de transformación económica."
+        },
+        {
+          "line": 21,
+          "reason": "chart_data_rendered_in_component",
+          "text": "1. 1776"
+        },
+        {
+          "line": 54,
+          "reason": "chart_title_rendered_in_component",
+          "text": "COMPARACIÓN DE SISTEMAS ECONÓMICOS"
+        },
+        {
+          "line": 93,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ECONOMÍA EN CIFRAS / OCDE"
+        },
+        {
+          "line": 94,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Pobreza relativa antes y después de la redistribución"
+        },
+        {
+          "line": 95,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Antes de impuestos y transferencias"
+        },
+        {
+          "line": 96,
+          "reason": "chart_data_rendered_in_component",
+          "text": "27%"
+        },
+        {
+          "line": 97,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Después de impuestos y transferencias"
+        },
+        {
+          "line": 98,
+          "reason": "chart_data_rendered_in_component",
+          "text": "11%"
+        },
+        {
+          "line": 106,
+          "reason": "chart_title_rendered_in_component",
+          "text": "PROTECCIÓN SOCIAL MUNDIAL"
+        },
+        {
+          "line": 107,
+          "reason": "chart_data_rendered_in_component",
+          "text": "52.4 %"
+        }
+      ],
+      "placedCharts": [
+        "viz-08-01",
+        "viz-08-02",
+        "viz-08-03",
+        "viz-08-04"
+      ],
+      "preservedMarkdownCharacters": 7221
+    },
+    {
+      "articleId": "article-09",
+      "sourceFile": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+      "sourceSha256": "554a591eb78c159c32fce8544f417876d6b44c1d5a5bc6e9de2a484ff38c952c",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# El privilegio de aprender con inteligencia artificial."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "EDUCACIÓN / INTELIGENCIA ARTIFICIAL / DESIGUALDAD"
+        },
+        {
+          "line": 19,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / EL AULA DEL FUTURO"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Una nueva manera de acceder al conocimiento."
+        },
+        {
+          "line": 21,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Aprendizaje personalizado"
+        },
+        {
+          "line": 39,
+          "reason": "chart_title_rendered_in_component",
+          "text": "CONECTIVIDAD EDUCATIVA MUNDIAL"
+        },
+        {
+          "line": 40,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Escuelas con acceso a internet"
+        },
+        {
+          "line": 41,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Educación primaria"
+        },
+        {
+          "line": 42,
+          "reason": "chart_data_rendered_in_component",
+          "text": "40%"
+        },
+        {
+          "line": 43,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Educación secundaria inferior"
+        },
+        {
+          "line": 44,
+          "reason": "chart_data_rendered_in_component",
+          "text": "50%"
+        },
+        {
+          "line": 45,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Educación secundaria superior"
+        },
+        {
+          "line": 46,
+          "reason": "chart_data_rendered_in_component",
+          "text": "65%"
+        },
+        {
+          "line": 58,
+          "reason": "chart_title_rendered_in_component",
+          "text": "INTELIGENCIA ARTIFICIAL Y RENDIMIENTO ACADÉMICO"
+        },
+        {
+          "line": 59,
+          "reason": "chart_data_rendered_in_component",
+          "text": "El impacto de aprender con IA"
+        },
+        {
+          "line": 60,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Prácticas con GPT-4 convencional"
+        },
+        {
+          "line": 61,
+          "reason": "chart_data_rendered_in_component",
+          "text": "+48%"
+        },
+        {
+          "line": 62,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Prácticas con tutor de IA educativo"
+        },
+        {
+          "line": 63,
+          "reason": "chart_data_rendered_in_component",
+          "text": "+127%"
+        },
+        {
+          "line": 64,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Evaluación sin IA tras utilizar GPT-4 convencional"
+        },
+        {
+          "line": 65,
+          "reason": "chart_data_rendered_in_component",
+          "text": "−17%"
+        },
+        {
+          "line": 73,
+          "reason": "chart_title_rendered_in_component",
+          "text": "PREPARACIÓN DE LAS INSTITUCIONES EDUCATIVAS"
+        },
+        {
+          "line": 74,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Menos del 10 %"
+        },
+        {
+          "line": 83,
+          "reason": "chart_title_rendered_in_component",
+          "text": "HACIA UNA EDUCACIÓN MÁS EQUITATIVA"
+        },
+        {
+          "line": 84,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Acceso universal"
+        }
+      ],
+      "placedCharts": [
+        "viz-09-01",
+        "viz-09-02",
+        "viz-09-03",
+        "viz-09-04",
+        "viz-09-05"
+      ],
+      "preservedMarkdownCharacters": 6461
+    },
+    {
+      "articleId": "article-10",
+      "sourceFile": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+      "sourceSha256": "73be9986d0d27e95433b911e92534c135cebf82cc876a07ce1f275ccd5a50e0c",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# República Dominicana ante la revolución digital."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "REPÚBLICA DOMINICANA / TECNOLOGÍA / INTELIGENCIA ARTIFICIAL"
+        },
+        {
+          "line": 15,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / REPÚBLICA DOMINICANA"
+        },
+        {
+          "line": 16,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Un país conectado."
+        },
+        {
+          "line": 17,
+          "reason": "chart_data_rendered_in_component",
+          "text": "91 %"
+        },
+        {
+          "line": 18,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Utilizó internet."
+        },
+        {
+          "line": 19,
+          "reason": "chart_data_rendered_in_component",
+          "text": "9 %"
+        },
+        {
+          "line": 20,
+          "reason": "chart_data_rendered_in_component",
+          "text": "No utilizó internet."
+        },
+        {
+          "line": 25,
+          "reason": "chart_title_rendered_in_component",
+          "text": "BRECHA DIGITAL DOMINICANA / 2024"
+        },
+        {
+          "line": 26,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Uso de internet por zona geográfica"
+        },
+        {
+          "line": 27,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Ciudad de Santo Domingo"
+        },
+        {
+          "line": 28,
+          "reason": "chart_data_rendered_in_component",
+          "text": "93.7%"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Grandes ciudades"
+        },
+        {
+          "line": 30,
+          "reason": "chart_data_rendered_in_component",
+          "text": "92.8%"
+        },
+        {
+          "line": 31,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Resto urbano"
+        },
+        {
+          "line": 32,
+          "reason": "chart_data_rendered_in_component",
+          "text": "89.7%"
+        },
+        {
+          "line": 33,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Zonas rurales"
+        },
+        {
+          "line": 34,
+          "reason": "chart_data_rendered_in_component",
+          "text": "85.1%"
+        },
+        {
+          "line": 43,
+          "reason": "chart_title_rendered_in_component",
+          "text": "USO DE TECNOLOGÍA EN REPÚBLICA DOMINICANA"
+        },
+        {
+          "line": 44,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Teléfono celular"
+        },
+        {
+          "line": 45,
+          "reason": "chart_data_rendered_in_component",
+          "text": "91.8%"
+        },
+        {
+          "line": 46,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Internet"
+        },
+        {
+          "line": 47,
+          "reason": "chart_data_rendered_in_component",
+          "text": "91%"
+        },
+        {
+          "line": 48,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Computadora o tableta"
+        },
+        {
+          "line": 49,
+          "reason": "chart_data_rendered_in_component",
+          "text": "34.8%"
+        },
+        {
+          "line": 59,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ESTRATEGIA NACIONAL DE INTELIGENCIA ARTIFICIAL"
+        },
+        {
+          "line": 60,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Una apuesta por el futuro."
+        },
+        {
+          "line": 61,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Gobierno inteligente"
+        },
+        {
+          "line": 79,
+          "reason": "chart_title_rendered_in_component",
+          "text": "REPÚBLICA DOMINICANA / ILIA 2026"
+        },
+        {
+          "line": 102,
+          "reason": "chart_title_rendered_in_component",
+          "text": "EL CAMINO HACIA 2030"
+        },
+        {
+          "line": 103,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Los grandes desafíos del país."
+        },
+        {
+          "line": 104,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Reducir la brecha digital"
+        }
+      ],
+      "placedCharts": [
+        "viz-10-01",
+        "viz-10-02",
+        "viz-10-03",
+        "viz-10-04",
+        "viz-10-05",
+        "viz-10-06"
+      ],
+      "preservedMarkdownCharacters": 6982
+    },
+    {
+      "articleId": "article-11",
+      "sourceFile": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+      "sourceSha256": "c608b8950ca3e1658500522ecdce4b05ac0e385f774f8ab6e2e8719f81e824f6",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# América Latina: ¿participante o espectadora del futuro?"
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "AMÉRICA LATINA / INTELIGENCIA ARTIFICIAL / DESARROLLO ECONÓMICO"
+        },
+        {
+          "line": 17,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / ILIA 2026"
+        },
+        {
+          "line": 18,
+          "reason": "chart_data_rendered_in_component",
+          "text": "La carrera tecnológica latinoamericana."
+        },
+        {
+          "line": 113,
+          "reason": "chart_title_rendered_in_component",
+          "text": "CONCENTRACIÓN TECNOLÓGICA / 2026"
+        },
+        {
+          "line": 114,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Brasil frente al resto de la región."
+        },
+        {
+          "line": 115,
+          "reason": "chart_data_rendered_in_component",
+          "text": "GPU identificadas"
+        },
+        {
+          "line": 116,
+          "reason": "chart_data_rendered_in_component",
+          "text": "87.7% Brasil"
+        },
+        {
+          "line": 117,
+          "reason": "chart_data_rendered_in_component",
+          "text": "12.3% Resto"
+        },
+        {
+          "line": 118,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Capacidad de procesamiento identificada"
+        },
+        {
+          "line": 119,
+          "reason": "chart_data_rendered_in_component",
+          "text": "92% Brasil"
+        },
+        {
+          "line": 127,
+          "reason": "chart_title_rendered_in_component",
+          "text": "ADOPCIÓN EMPRESARIAL DE IA / 2026"
+        },
+        {
+          "line": 128,
+          "reason": "chart_data_rendered_in_component",
+          "text": "El tamaño de una empresa importa."
+        },
+        {
+          "line": 129,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Grandes empresas"
+        },
+        {
+          "line": 130,
+          "reason": "chart_data_rendered_in_component",
+          "text": "27.6%"
+        },
+        {
+          "line": 131,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Medianas empresas"
+        },
+        {
+          "line": 132,
+          "reason": "chart_data_rendered_in_component",
+          "text": "12.8%"
+        },
+        {
+          "line": 133,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Pequeñas empresas"
+        },
+        {
+          "line": 134,
+          "reason": "chart_data_rendered_in_component",
+          "text": "6.8%"
+        },
+        {
+          "line": 142,
+          "reason": "chart_title_rendered_in_component",
+          "text": "EL FUTURO LABORAL LATINOAMERICANO"
+        },
+        {
+          "line": 143,
+          "reason": "chart_data_rendered_in_component",
+          "text": "26–38 %"
+        },
+        {
+          "line": 144,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Empleos potencialmente expuestos."
+        },
+        {
+          "line": 145,
+          "reason": "chart_data_rendered_in_component",
+          "text": "8–14 %"
+        },
+        {
+          "line": 158,
+          "reason": "chart_title_rendered_in_component",
+          "text": "AMÉRICA LATINA / AGENDA DEL FUTURO"
+        },
+        {
+          "line": 159,
+          "reason": "chart_data_rendered_in_component",
+          "text": "De consumidores a creadores."
+        },
+        {
+          "line": 160,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Infraestructura compartida"
+        }
+      ],
+      "placedCharts": [
+        "viz-11-01",
+        "viz-11-02",
+        "viz-11-03",
+        "viz-11-04",
+        "viz-11-05"
+      ],
+      "preservedMarkdownCharacters": 7462
+    },
+    {
+      "articleId": "article-12",
+      "sourceFile": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
+      "sourceSha256": "7f16a8193380884ca67cdafd907e0f499f8f7231defa4f0235ba193b38927fe4",
+      "transformations": [
+        {
+          "line": 1,
+          "reason": "duplicate_article_title",
+          "text": "# La tecnología no garantiza la igualdad."
+        },
+        {
+          "line": 3,
+          "reason": "duplicate_article_kicker",
+          "text": "OPINIÓN / SOCIEDAD / FUTURO / IGUALDAD"
+        },
+        {
+          "line": 26,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / DOS REALIDADES"
+        },
+        {
+          "line": 27,
+          "reason": "chart_data_rendered_in_component",
+          "text": "El mismo talento. Diferentes oportunidades."
+        },
+        {
+          "line": 28,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Con acceso"
+        },
+        {
+          "line": 29,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Internet de calidad"
+        },
+        {
+          "line": 30,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Computadora personal"
+        },
+        {
+          "line": 31,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Herramientas de IA"
+        },
+        {
+          "line": 32,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Formación especializada"
+        },
+        {
+          "line": 33,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Oportunidades laborales"
+        },
+        {
+          "line": 34,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Acceso limitado"
+        },
+        {
+          "line": 35,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Conexión inestable"
+        },
+        {
+          "line": 36,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Equipos insuficientes"
+        },
+        {
+          "line": 37,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Recursos restringidos"
+        },
+        {
+          "line": 38,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Menor acceso a formación"
+        },
+        {
+          "line": 39,
+          "reason": "chart_data_rendered_in_component",
+          "text": "Barreras laborales"
+        },
+        {
+          "line": 61,
+          "reason": "chart_title_rendered_in_component",
+          "text": "SOCIEDAD 4.0 / MANIFIESTO EDITORIAL"
+        },
+        {
+          "line": 62,
+          "reason": "chart_data_rendered_in_component",
+          "text": "El futuro que debemos construir."
+        },
+        {
+          "line": 94,
+          "reason": "chart_title_rendered_in_component",
+          "text": "LA REFLEXIÓN FINAL / SOCIEDAD 4.0"
+        },
+        {
+          "line": 95,
+          "reason": "chart_data_rendered_in_component",
+          "text": "No necesitamos solamente máquinas más inteligentes. Necesitamos una sociedad más justa."
+        }
+      ],
+      "placedCharts": [
+        "viz-12-01",
+        "viz-12-02",
+        "viz-12-03"
+      ],
+      "preservedMarkdownCharacters": 5856
+    }
+  ]
+}

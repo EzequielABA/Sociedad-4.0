@@ -1,0 +1,26 @@
+[
+  {
+    "id": "download-01",
+    "title": "UIT — Series estadísticas",
+    "url": "https://www.itu.int/en/ITU-D/Statistics/pages/stat/default.aspx",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "download-02",
+    "title": "World Inequality Database",
+    "url": "https://wid.world/data/",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "download-03",
+    "title": "World Inequality Report 2026",
+    "url": "https://wir2026.wid.world/download/",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "download-04",
+    "title": "Stanford AI Index — Economía",
+    "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy",
+    "linkStatus": "recuperado_no_reverificado"
+  }
+]

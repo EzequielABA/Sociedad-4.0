@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "viz-01-01",
+    "articleId": "article-01",
+    "title": "Acceso mundial a internet",
+    "kind": "donut",
+    "placementAnchor": "ACCESO MUNDIAL A INTERNET · 2026",
+    "sourceIds": [
+      "src-001"
+    ],
+    "data": [
+      {
+        "label": "Personas conectadas",
+        "value": 76,
+        "populationMillions": 6300
+      },
+      {
+        "label": "Personas desconectadas",
+        "value": 24,
+        "populationMillions": 2000
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Cifras aproximadas; población en millones. No calcular porcentajes más precisos a partir de cifras redondeadas.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-01-02",
+    "articleId": "article-01",
+    "title": "Trabajadores expuestos a la IA generativa",
+    "kind": "ratio",
+    "placementAnchor": "1 de cada 4",
+    "sourceIds": [
+      "src-002"
+    ],
+    "data": [
+      {
+        "label": "Trabajadores expuestos",
+        "numerator": 1,
+        "denominator": 4
+      }
+    ],
+    "unit": null,
+    "period": 2025,
+    "note": "Exposición no significa pérdida del empleo.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-01-03",
+    "articleId": "article-01",
+    "title": "Distribución de la riqueza mundial en 2025",
+    "kind": "bar",
+    "placementAnchor": "Distribución de la riqueza mundial en 2025",
+    "sourceIds": [
+      "src-003"
+    ],
+    "data": [
+      {
+        "label": "10 % más rico",
+        "value": 75
+      },
+      {
+        "label": "40 % intermedio",
+        "value": 23
+      },
+      {
+        "label": "50 % más pobre",
+        "value": 2
+      }
+    ],
+    "unit": "%",
+    "period": 2025,
+    "note": "Valores redondeados; 40 % intermedio por diferencia.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-02-01",
+    "articleId": "article-02",
+    "title": "La evolución de la revolución",
+    "kind": "timeline",
+    "placementAnchor": "Línea de tiempo para la página web",
+    "sourceIds": [
+      "src-005",
+      "src-006",
+      "src-008",
+      "src-009",
+      "src-010",
+      "src-011",
+      "src-012"
+    ],
+    "data": [
+      {
+        "date": "1760–1840",
+        "label": "La era del vapor",
+        "description": "Mecanización, fábricas y transformación del trabajo."
+      },
+      {
+        "date": "1870–1914",
+        "label": "La era de la electricidad",
+        "description": "Producción masiva, petróleo y expansión industrial."
+      },
+      {
+        "date": "1956",
+        "label": "Nace la IA como disciplina",
+        "description": "Conferencia de Dartmouth."
+      },
+      {
+        "date": "1971",
+        "label": "La revolución del microchip",
+        "description": "Comercialización del Intel 4004."
+      },
+      {
+        "date": "1989",
+        "label": "Un planeta conectado",
+        "description": "Invención de la World Wide Web."
+      },
+      {
+        "date": "2016",
+        "label": "Industria 4.0",
+        "description": "El concepto de Cuarta Revolución Industrial adquiere protagonismo internacional en el Foro Económico Mundial."
+      },
+      {
+        "date": "2022",
+        "label": "La IA generativa llega al público masivo",
+        "description": "Lanzamiento público de ChatGPT."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Primeros dos intervalos aproximados; cronología editorial, no serie estadística.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/02-de-la-maquina-de-vapor-a-la-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-03-01",
+    "articleId": "article-03",
+    "title": "Exposición laboral a la IA generativa",
+    "kind": "ratio",
+    "placementAnchor": "EXPOSICIÓN LABORAL A LA IA GENERATIVA",
+    "sourceIds": [
+      "src-013"
+    ],
+    "data": [
+      {
+        "label": "Trabajadores expuestos",
+        "numerator": 1,
+        "denominator": 4
+      }
+    ],
+    "unit": null,
+    "period": 2025,
+    "note": "Exposición no significa despido.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-03-02",
+    "articleId": "article-03",
+    "title": "Exposición del empleo a la inteligencia artificial",
+    "kind": "bar",
+    "placementAnchor": "Exposición del empleo a la inteligencia artificial",
+    "sourceIds": [
+      "src-014"
+    ],
+    "data": [
+      {
+        "label": "Economías avanzadas",
+        "value": 60
+      },
+      {
+        "label": "Economías emergentes",
+        "value": 40
+      },
+      {
+        "label": "Países de bajos ingresos",
+        "value": 26
+      }
+    ],
+    "unit": "%",
+    "period": 2024,
+    "note": "IA en general, no exclusivamente generativa.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-04-01",
+    "articleId": "article-04",
+    "title": "Conectividad mundial",
+    "kind": "donut",
+    "placementAnchor": "CONECTIVIDAD MUNDIAL / 2026",
+    "sourceIds": [
+      "src-017"
+    ],
+    "data": [
+      {
+        "label": "Personas conectadas",
+        "value": 76,
+        "populationMillions": 6300
+      },
+      {
+        "label": "Personas desconectadas",
+        "value": 24,
+        "populationMillions": 2000
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Estimaciones redondeadas.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-04-02",
+    "articleId": "article-04",
+    "title": "Uso de internet según zona de residencia",
+    "kind": "bar",
+    "placementAnchor": "Uso de internet según zona de residencia",
+    "sourceIds": [
+      "src-018",
+      "src-017"
+    ],
+    "data": [
+      {
+        "label": "Zonas urbanas",
+        "value": 82
+      },
+      {
+        "label": "Zonas rurales",
+        "value": 63
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Diferencia de 19 puntos porcentuales.",
+    "verificationStatus": "values_checked_against_opened_official_source",
+    "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-04-03",
+    "articleId": "article-04",
+    "title": "Uso de internet según nivel de ingresos de los países",
+    "kind": "bar",
+    "placementAnchor": "Uso de internet según nivel de ingresos de los países",
+    "sourceIds": [
+      "src-017"
+    ],
+    "data": [
+      {
+        "label": "Países de ingresos altos",
+        "value": 93
+      },
+      {
+        "label": "Países de ingresos bajos",
+        "value": 32
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Diferencia de 61 puntos porcentuales.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-05-01",
+    "articleId": "article-05",
+    "title": "¿Quién posee la riqueza mundial?",
+    "kind": "bar",
+    "placementAnchor": "SOCIEDAD 4.0 / ECONOMÍA EN CIFRAS",
+    "sourceIds": [
+      "src-003"
+    ],
+    "data": [
+      {
+        "label": "10 % más rico",
+        "value": 75
+      },
+      {
+        "label": "40 % intermedio",
+        "value": 23
+      },
+      {
+        "label": "50 % más pobre",
+        "value": 2
+      }
+    ],
+    "unit": "%",
+    "period": 2025,
+    "note": "Datos redondeados.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-05-02",
+    "articleId": "article-05",
+    "title": "Ingresos frente a riqueza",
+    "kind": "grouped-bar",
+    "placementAnchor": "DISTRIBUCIÓN ECONÓMICA / 2025",
+    "sourceIds": [
+      "src-003",
+      "src-021"
+    ],
+    "data": [
+      {
+        "label": "10 % más rico",
+        "income": 53,
+        "wealth": 75
+      },
+      {
+        "label": "40 % intermedio",
+        "income": 39,
+        "wealth": 23
+      },
+      {
+        "label": "50 % más pobre",
+        "income": 8,
+        "wealth": 2
+      }
+    ],
+    "unit": "%",
+    "period": 2025,
+    "note": "Grupos intermedios calculados por diferencia.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+    "series": [
+      {
+        "key": "income",
+        "label": "Ingresos"
+      },
+      {
+        "key": "wealth",
+        "label": "Riqueza"
+      }
+    ],
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-05-03",
+    "articleId": "article-05",
+    "title": "Concentración económica",
+    "kind": "kpi",
+    "placementAnchor": "CONCENTRACIÓN ECONÓMICA",
+    "sourceIds": [
+      "src-022"
+    ],
+    "data": [
+      {
+        "label": "Empresas",
+        "value": 100,
+        "unit": "empresas"
+      },
+      {
+        "label": "Gasto empresarial mundial en I+D",
+        "value": 40,
+        "unit": "%"
+      }
+    ],
+    "unit": null,
+    "period": 2022,
+    "note": "Gasto empresarial mundial en investigación y desarrollo; informe de 2025.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-05-04",
+    "articleId": "article-05",
+    "title": "Un mercado en expansión",
+    "kind": "bar",
+    "placementAnchor": "EL VALOR ECONÓMICO DE LA IA",
+    "sourceIds": [
+      "src-023",
+      "src-022"
+    ],
+    "data": [
+      {
+        "label": "2023",
+        "value": 189,
+        "status": "observed"
+      },
+      {
+        "label": "2033",
+        "value": 4800,
+        "status": "projection"
+      }
+    ],
+    "unit": "miles de millones de USD",
+    "period": "2023–2033",
+    "note": "4.8 billones de USD = 4800 miles de millones. Aproximadamente 25 veces; proyección, no crecimiento confirmado.",
+    "verificationStatus": "values_checked_against_official_search_excerpt_only",
+    "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-06-01",
+    "articleId": "article-06",
+    "title": "Modelos destacados de IA de frontera desarrollados por la industria",
+    "kind": "threshold",
+    "placementAnchor": "SOCIEDAD 4.0 / PODER TECNOLÓGICO",
+    "sourceIds": [
+      "src-025"
+    ],
+    "data": [
+      {
+        "label": "Industria",
+        "value": 90,
+        "operator": ">"
+      }
+    ],
+    "unit": "%",
+    "period": 2025,
+    "note": "Umbral mínimo; no mostrar 90 % como valor exacto.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-06-02",
+    "articleId": "article-06",
+    "title": "Inversión privada en inteligencia artificial",
+    "kind": "bar",
+    "placementAnchor": "LA CARRERA POR LA IA / 2025",
+    "sourceIds": [
+      "src-026",
+      "src-025"
+    ],
+    "data": [
+      {
+        "label": "Estados Unidos",
+        "value": 285.88
+      },
+      {
+        "label": "Europa",
+        "value": 20.92
+      },
+      {
+        "label": "China",
+        "value": 12.41
+      }
+    ],
+    "unit": "miles de millones de USD",
+    "period": 2025,
+    "note": "No incluye toda la inversión gubernamental; Europa es una región. EE. UU. aproximadamente 23 veces China.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-06-03",
+    "articleId": "article-06",
+    "title": "¿Quién controla la IA?",
+    "kind": "steps",
+    "placementAnchor": "ANATOMÍA DEL PODER TECNOLÓGICO",
+    "sourceIds": [
+      "src-024"
+    ],
+    "data": [
+      {
+        "label": "Semiconductores",
+        "description": "Procesadores especializados para ejecutar cálculos complejos."
+      },
+      {
+        "label": "Infraestructura digital",
+        "description": "Centros de datos y servicios de computación en la nube."
+      },
+      {
+        "label": "Datos",
+        "description": "Información utilizada para desarrollar y evaluar sistemas."
+      },
+      {
+        "label": "Modelos de IA",
+        "description": "Sistemas capaces de generar contenido y procesar información."
+      },
+      {
+        "label": "Aplicaciones",
+        "description": "Herramientas y plataformas que utilizan los consumidores."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Esquema editorial, no una medición de poder.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-06-04",
+    "articleId": "article-06",
+    "title": "Desigualdad tecnológica",
+    "kind": "kpi",
+    "placementAnchor": "DESIGUALDAD TECNOLÓGICA",
+    "sourceIds": [
+      "src-028"
+    ],
+    "data": [
+      {
+        "label": "Economías emergentes: zonas de disponibilidad mencionadas",
+        "value": 17
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "No equivale al porcentaje de capacidad informática mundial.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-07-01",
+    "articleId": "article-07",
+    "title": "¿Dónde nos informamos?",
+    "kind": "bar",
+    "placementAnchor": "SOCIEDAD 4.0 / CONSUMO INFORMATIVO",
+    "sourceIds": [
+      "src-029"
+    ],
+    "data": [
+      {
+        "label": "Redes sociales",
+        "value": 56
+      },
+      {
+        "label": "Televisión",
+        "value": 44
+      }
+    ],
+    "unit": "%",
+    "period": 2023,
+    "note": "Encuesta en 16 países; categorías no necesariamente excluyentes, no usar gráfico circular.",
+    "verificationStatus": "values_checked_against_opened_official_source",
+    "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-07-02",
+    "articleId": "article-07",
+    "title": "Detrás de tu pantalla",
+    "kind": "steps",
+    "placementAnchor": "ANATOMÍA DE UN ALGORITMO",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Tu actividad digital",
+        "description": "Búsquedas, reacciones, reproducciones e interacciones."
+      },
+      {
+        "label": "Procesamiento de información",
+        "description": "El sistema analiza señales sobre tus posibles intereses."
+      },
+      {
+        "label": "Selección de contenido",
+        "description": "El algoritmo ordena y recomienda publicaciones."
+      },
+      {
+        "label": "Contenido personalizado",
+        "description": "Cada usuario puede recibir una experiencia informativa diferente."
+      },
+      {
+        "label": "Retroalimentación",
+        "description": "Las nuevas interacciones ayudan a ajustar las recomendaciones."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Esquema conceptual simplificado; varía según plataforma.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-07-03",
+    "articleId": "article-07",
+    "title": "Desinformación y democracia",
+    "kind": "kpi",
+    "placementAnchor": "DESINFORMACIÓN Y DEMOCRACIA",
+    "sourceIds": [
+      "src-029"
+    ],
+    "data": [
+      {
+        "label": "Encuestados preocupados por la influencia sobre sus conciudadanos",
+        "value": 85
+      }
+    ],
+    "unit": "%",
+    "period": 2023,
+    "note": "Internautas encuestados en 16 países; no población mundial.",
+    "verificationStatus": "values_checked_against_opened_official_source",
+    "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-07-04",
+    "articleId": "article-07",
+    "title": "El futuro de la democracia digital",
+    "kind": "cards",
+    "placementAnchor": "EL FUTURO DE LA DEMOCRACIA DIGITAL",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Transparencia",
+        "description": "Comprender cómo funcionan los sistemas de recomendación."
+      },
+      {
+        "label": "Educación digital",
+        "description": "Desarrollar capacidades para identificar información engañosa."
+      },
+      {
+        "label": "Privacidad",
+        "description": "Proteger los datos personales y los derechos ciudadanos."
+      },
+      {
+        "label": "Responsabilidad",
+        "description": "Establecer mecanismos de supervisión y rendición de cuentas."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Síntesis editorial.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-08-01",
+    "articleId": "article-08",
+    "title": "Siglos de transformación económica",
+    "kind": "timeline",
+    "placementAnchor": "SOCIEDAD 4.0 / ARCHIVO HISTÓRICO",
+    "sourceIds": [
+      "src-005",
+      "src-007"
+    ],
+    "data": [
+      {
+        "date": "1776",
+        "label": "La riqueza de las naciones",
+        "description": "Adam Smith publica una obra fundamental del pensamiento económico clásico."
+      },
+      {
+        "date": "1848",
+        "label": "El Manifiesto Comunista",
+        "description": "Karl Marx y Friedrich Engels presentan su crítica al capitalismo."
+      },
+      {
+        "date": "1917",
+        "label": "Revolución rusa",
+        "description": "Transformación política que daría origen posteriormente a la Unión Soviética."
+      },
+      {
+        "date": "1947–1991",
+        "label": "Guerra Fría",
+        "description": "Confrontación política, económica e ideológica entre Estados Unidos y la Unión Soviética y sus respectivos aliados."
+      },
+      {
+        "date": "Siglo XXI",
+        "label": "La economía digital",
+        "description": "La tecnología, los datos y la inteligencia artificial transforman la generación de riqueza."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Cronología editorial; referencias generales del artículo.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-08-02",
+    "articleId": "article-08",
+    "title": "Comparación de sistemas económicos",
+    "kind": "comparison",
+    "placementAnchor": "COMPARACIÓN DE SISTEMAS ECONÓMICOS",
+    "sourceIds": [
+      "src-035",
+      "src-036"
+    ],
+    "data": [
+      {
+        "label": "Propiedad",
+        "capitalism": "Predominio de empresas y propietarios privados.",
+        "socialism": "Control colectivo de los recursos productivos."
+      },
+      {
+        "label": "Organización económica",
+        "capitalism": "Competencia, oferta y demanda.",
+        "socialism": "Planificación o mercados, dependiendo del modelo."
+      },
+      {
+        "label": "Fortalezas potenciales",
+        "capitalism": "Innovación, inversión y emprendimiento.",
+        "socialism": "Igualdad económica y participación colectiva."
+      },
+      {
+        "label": "Desafíos",
+        "capitalism": "Desigualdad, concentración económica y fallos del mercado.",
+        "socialism": "Incentivos, eficiencia y riesgos de centralización del poder."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Comparación conceptual; resultados dependen de instituciones y aplicación.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-08-03",
+    "articleId": "article-08",
+    "title": "Pobreza relativa antes y después de la redistribución",
+    "kind": "bar",
+    "placementAnchor": "ECONOMÍA EN CIFRAS / OCDE",
+    "sourceIds": [
+      "src-037"
+    ],
+    "data": [
+      {
+        "label": "Antes de impuestos y transferencias",
+        "value": 27
+      },
+      {
+        "label": "Después de impuestos y transferencias",
+        "value": 11
+      }
+    ],
+    "unit": "%",
+    "period": 2021,
+    "note": "Datos principalmente de 2021, publicación 2025. Diferencia promedio 16 puntos porcentuales; no comparación entre sistemas económicos.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-08-04",
+    "articleId": "article-08",
+    "title": "Protección social mundial",
+    "kind": "donut",
+    "placementAnchor": "PROTECCIÓN SOCIAL MUNDIAL",
+    "sourceIds": [
+      "src-038"
+    ],
+    "data": [
+      {
+        "label": "Con al menos una prestación",
+        "value": 52.4
+      },
+      {
+        "label": "Sin cobertura",
+        "value": 47.6
+      }
+    ],
+    "unit": "%",
+    "period": "Informe 2024–26",
+    "note": "No equivale a cobertura integral; no inferir el año de medición a partir del título del informe.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-09-01",
+    "articleId": "article-09",
+    "title": "Una nueva manera de acceder al conocimiento",
+    "kind": "cards",
+    "placementAnchor": "SOCIEDAD 4.0 / EL AULA DEL FUTURO",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Aprendizaje personalizado",
+        "description": "Explicaciones adaptadas a las necesidades del estudiante."
+      },
+      {
+        "label": "Disponibilidad continua",
+        "description": "Posibilidad de consultar recursos fuera del horario de clases."
+      },
+      {
+        "label": "Accesibilidad lingüística",
+        "description": "Traducción y comprensión de materiales en diferentes idiomas."
+      },
+      {
+        "label": "Apoyo académico",
+        "description": "Prácticas, simulaciones y asistencia durante el aprendizaje."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Síntesis editorial.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-09-02",
+    "articleId": "article-09",
+    "title": "Escuelas con acceso a internet",
+    "kind": "bar",
+    "placementAnchor": "CONECTIVIDAD EDUCATIVA MUNDIAL",
+    "sourceIds": [
+      "src-040"
+    ],
+    "data": [
+      {
+        "label": "Educación primaria",
+        "value": 40
+      },
+      {
+        "label": "Educación secundaria inferior",
+        "value": 50
+      },
+      {
+        "label": "Educación secundaria superior",
+        "value": 65
+      }
+    ],
+    "unit": "%",
+    "period": "Publicado en 2023",
+    "note": "Datos históricos del informe, no situación actual.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-09-03",
+    "articleId": "article-09",
+    "title": "El impacto de aprender con IA",
+    "kind": "diverging-bar",
+    "placementAnchor": "INTELIGENCIA ARTIFICIAL Y RENDIMIENTO ACADÉMICO",
+    "sourceIds": [
+      "src-045"
+    ],
+    "data": [
+      {
+        "label": "Prácticas con GPT-4 convencional",
+        "value": 48
+      },
+      {
+        "label": "Prácticas con tutor de IA educativo",
+        "value": 127
+      },
+      {
+        "label": "Evaluación sin IA tras utilizar GPT-4 convencional",
+        "value": -17
+      }
+    ],
+    "unit": "% de variación relativa",
+    "period": 2025,
+    "note": "Comparación con grupo de control en experimento de matemáticas; no generalizar. Eje con cero y valores negativos.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-09-04",
+    "articleId": "article-09",
+    "title": "Preparación de las instituciones educativas",
+    "kind": "threshold",
+    "placementAnchor": "PREPARACIÓN DE LAS INSTITUCIONES EDUCATIVAS",
+    "sourceIds": [
+      "src-042"
+    ],
+    "data": [
+      {
+        "label": "Instituciones con orientaciones formales",
+        "value": 10,
+        "operator": "<"
+      }
+    ],
+    "unit": "%",
+    "period": 2023,
+    "note": "Límite superior, no valor exacto; encuesta de más de 450 instituciones.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-09-05",
+    "articleId": "article-09",
+    "title": "Hacia una educación más equitativa",
+    "kind": "cards",
+    "placementAnchor": "HACIA UNA EDUCACIÓN MÁS EQUITATIVA",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Acceso universal",
+        "description": "Conectividad y dispositivos para comunidades con recursos limitados."
+      },
+      {
+        "label": "Capacitación docente",
+        "description": "Formación para integrar la inteligencia artificial en las actividades educativas."
+      },
+      {
+        "label": "Pensamiento crítico",
+        "description": "Evaluar las respuestas de la IA y desarrollar conocimientos propios."
+      },
+      {
+        "label": "Ética y privacidad",
+        "description": "Proteger los datos y fomentar el uso responsable de las herramientas."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Síntesis editorial.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-01",
+    "articleId": "article-10",
+    "title": "Un país conectado",
+    "kind": "donut",
+    "placementAnchor": "SOCIEDAD 4.0 / REPÚBLICA DOMINICANA",
+    "sourceIds": [
+      "src-047"
+    ],
+    "data": [
+      {
+        "label": "Utilizó internet",
+        "value": 91
+      },
+      {
+        "label": "No utilizó internet",
+        "value": 9
+      }
+    ],
+    "unit": "%",
+    "period": 2024,
+    "note": "ENHOGAR, población de cinco años o más.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-02",
+    "articleId": "article-10",
+    "title": "Uso de internet por zona geográfica",
+    "kind": "bar",
+    "placementAnchor": "BRECHA DIGITAL DOMINICANA / 2024",
+    "sourceIds": [
+      "src-047"
+    ],
+    "data": [
+      {
+        "label": "Ciudad de Santo Domingo",
+        "value": 93.7
+      },
+      {
+        "label": "Grandes ciudades",
+        "value": 92.8
+      },
+      {
+        "label": "Resto urbano",
+        "value": 89.7
+      },
+      {
+        "label": "Zonas rurales",
+        "value": 85.1
+      }
+    ],
+    "unit": "%",
+    "period": 2024,
+    "note": "Cuadro 68; diferencia 8.6 puntos porcentuales.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-03",
+    "articleId": "article-10",
+    "title": "Uso de tecnología en República Dominicana",
+    "kind": "bar",
+    "placementAnchor": "USO DE TECNOLOGÍA EN REPÚBLICA DOMINICANA",
+    "sourceIds": [
+      "src-047"
+    ],
+    "data": [
+      {
+        "label": "Teléfono celular",
+        "value": 91.8
+      },
+      {
+        "label": "Internet",
+        "value": 91
+      },
+      {
+        "label": "Computadora o tableta",
+        "value": 34.8
+      }
+    ],
+    "unit": "%",
+    "period": 2024,
+    "note": "Uso durante los tres meses anteriores a la encuesta; población de cinco años o más. Categorías no excluyentes.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-04",
+    "articleId": "article-10",
+    "title": "Una apuesta por el futuro",
+    "kind": "cards",
+    "placementAnchor": "ESTRATEGIA NACIONAL DE INTELIGENCIA ARTIFICIAL",
+    "sourceIds": [
+      "src-049"
+    ],
+    "data": [
+      {
+        "label": "Gobierno inteligente",
+        "description": "Modernización de los servicios públicos."
+      },
+      {
+        "label": "Talento humano",
+        "description": "Formación de profesionales especializados en tecnología."
+      },
+      {
+        "label": "Innovación",
+        "description": "Impulso de la investigación y el desarrollo tecnológico."
+      },
+      {
+        "label": "Competitividad",
+        "description": "Posicionamiento del país en la economía digital regional."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Objetivos resumidos de la estrategia presentada en octubre de 2023.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-05",
+    "articleId": "article-10",
+    "title": "República Dominicana / ILIA 2026",
+    "kind": "scorecard",
+    "placementAnchor": "REPÚBLICA DOMINICANA / ILIA 2026",
+    "sourceIds": [
+      "src-051",
+      "src-052",
+      "src-056"
+    ],
+    "data": [
+      {
+        "label": "Gobernanza",
+        "value": 73.2
+      },
+      {
+        "label": "Factores habilitantes",
+        "value": 43.3
+      },
+      {
+        "label": "Investigación, desarrollo y adopción",
+        "value": 27.1
+      }
+    ],
+    "unit": "puntos sobre 100",
+    "period": 2026,
+    "note": "No porcentajes de adopción. Puntuaciones detalladas contrastadas mediante publicaciones secundarias según nota original; verificar fuente exacta.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "summary": {
+      "rank": 10,
+      "countries": 20,
+      "overallScore": 45.1
+    },
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-10-06",
+    "articleId": "article-10",
+    "title": "Los grandes desafíos del país",
+    "kind": "cards",
+    "placementAnchor": "EL CAMINO HACIA 2030",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Reducir la brecha digital",
+        "description": "Ampliar el acceso a internet asequible y de calidad."
+      },
+      {
+        "label": "Fortalecer la educación tecnológica",
+        "description": "Desarrollar competencias digitales y profesionales."
+      },
+      {
+        "label": "Impulsar la investigación",
+        "description": "Promover el desarrollo de soluciones tecnológicas dominicanas."
+      },
+      {
+        "label": "Modernizar los servicios públicos",
+        "description": "Facilitar el acceso ciudadano a servicios digitales."
+      },
+      {
+        "label": "Democratizar las oportunidades",
+        "description": "Evitar que el desarrollo tecnológico beneficie exclusivamente a determinados sectores."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Síntesis editorial; no representa objetivos alcanzados.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-11-01",
+    "articleId": "article-11",
+    "title": "La carrera tecnológica latinoamericana",
+    "kind": "ranking",
+    "placementAnchor": "SOCIEDAD 4.0 / ILIA 2026",
+    "sourceIds": [
+      "src-053",
+      "src-056"
+    ],
+    "data": [
+      {
+        "rank": 1,
+        "label": "Chile",
+        "value": 71.4
+      },
+      {
+        "rank": 2,
+        "label": "Brasil",
+        "value": 68.4
+      },
+      {
+        "rank": 3,
+        "label": "Uruguay",
+        "value": 67.0
+      },
+      {
+        "rank": 4,
+        "label": "Colombia",
+        "value": 56.8
+      },
+      {
+        "rank": 5,
+        "label": "Costa Rica",
+        "value": 56.0
+      },
+      {
+        "rank": 6,
+        "label": "Argentina",
+        "value": 55.6
+      },
+      {
+        "rank": 7,
+        "label": "Perú",
+        "value": 52.7
+      },
+      {
+        "rank": 8,
+        "label": "México",
+        "value": 52.0
+      },
+      {
+        "rank": 9,
+        "label": "Ecuador",
+        "value": 51.8
+      },
+      {
+        "rank": 10,
+        "label": "República Dominicana",
+        "value": 45.1
+      },
+      {
+        "rank": 11,
+        "label": "Panamá",
+        "value": 39.3
+      },
+      {
+        "rank": 12,
+        "label": "El Salvador",
+        "value": 37.9
+      },
+      {
+        "rank": 13,
+        "label": "Trinidad y Tobago",
+        "value": 35.5
+      },
+      {
+        "rank": 14,
+        "label": "Paraguay",
+        "value": 32.6
+      },
+      {
+        "rank": 15,
+        "label": "Jamaica",
+        "value": 32.4
+      },
+      {
+        "rank": 16,
+        "label": "Cuba",
+        "value": 30.9
+      },
+      {
+        "rank": 17,
+        "label": "Guatemala",
+        "value": 29.0
+      },
+      {
+        "rank": 18,
+        "label": "Bolivia",
+        "value": 26.4
+      },
+      {
+        "rank": 19,
+        "label": "Honduras",
+        "value": 26.2
+      },
+      {
+        "rank": 20,
+        "label": "Venezuela",
+        "value": 23.2
+      }
+    ],
+    "unit": "puntos sobre 100",
+    "period": 2026,
+    "note": "Puntuaciones reproducidas por Bloomberg Línea el 22 de octubre de 2026. No porcentaje de adopción; no asignar categorías de madurez por inferencia.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-11-02",
+    "articleId": "article-11",
+    "title": "Brasil frente al resto de la región",
+    "kind": "stacked-bar",
+    "placementAnchor": "CONCENTRACIÓN TECNOLÓGICA / 2026",
+    "sourceIds": [
+      "src-053",
+      "src-056"
+    ],
+    "data": [
+      {
+        "label": "GPU identificadas",
+        "brazil": 87.7,
+        "rest": 12.3
+      },
+      {
+        "label": "Capacidad de procesamiento identificada",
+        "brazil": 92,
+        "rest": 8
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Recursos identificados por el estudio.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "series": [
+      {
+        "key": "brazil",
+        "label": "Brasil"
+      },
+      {
+        "key": "rest",
+        "label": "Resto"
+      }
+    ],
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-11-03",
+    "articleId": "article-11",
+    "title": "El tamaño de una empresa importa",
+    "kind": "bar",
+    "placementAnchor": "ADOPCIÓN EMPRESARIAL DE IA / 2026",
+    "sourceIds": [
+      "src-053",
+      "src-054"
+    ],
+    "data": [
+      {
+        "label": "Grandes empresas",
+        "value": 27.6
+      },
+      {
+        "label": "Medianas empresas",
+        "value": 12.8
+      },
+      {
+        "label": "Pequeñas empresas",
+        "value": 6.8
+      }
+    ],
+    "unit": "%",
+    "period": 2026,
+    "note": "Estimaciones de adopción; grandes aproximadamente 4 veces pequeñas.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-11-04",
+    "articleId": "article-11",
+    "title": "El futuro laboral latinoamericano",
+    "kind": "range-kpi",
+    "placementAnchor": "EL FUTURO LABORAL LATINOAMERICANO",
+    "sourceIds": [
+      "src-057"
+    ],
+    "data": [
+      {
+        "label": "Empleos potencialmente expuestos",
+        "min": 26,
+        "max": 38,
+        "unit": "%"
+      },
+      {
+        "label": "Empleos con potencial de aumentar productividad",
+        "min": 8,
+        "max": 14,
+        "unit": "%"
+      },
+      {
+        "label": "Empleos con riesgo de automatización completa",
+        "min": 2,
+        "max": 5,
+        "unit": "%"
+      },
+      {
+        "label": "Empleos cuyos beneficios potenciales están limitados por brecha digital",
+        "value": 17,
+        "unit": "millones"
+      }
+    ],
+    "unit": null,
+    "period": 2024,
+    "note": "Rangos de estimaciones, no sumar ni usar valores medios inventados; no pérdidas de empleo confirmadas.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-11-05",
+    "articleId": "article-11",
+    "title": "De consumidores a creadores",
+    "kind": "cards",
+    "placementAnchor": "AMÉRICA LATINA / AGENDA DEL FUTURO",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Infraestructura compartida",
+        "description": "Facilitar el acceso regional a centros de datos y capacidad de procesamiento."
+      },
+      {
+        "label": "Educación tecnológica",
+        "description": "Formar profesionales especializados en inteligencia artificial y desarrollo de software."
+      },
+      {
+        "label": "Investigación regional",
+        "description": "Desarrollar soluciones adaptadas a las necesidades latinoamericanas."
+      },
+      {
+        "label": "Apoyo a pequeñas empresas",
+        "description": "Facilitar la incorporación de herramientas digitales en los negocios locales."
+      },
+      {
+        "label": "Gobernanza responsable",
+        "description": "Promover la innovación respetando los derechos humanos y la protección de datos."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Propuestas editoriales.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-12-01",
+    "articleId": "article-12",
+    "title": "El mismo talento. Diferentes oportunidades",
+    "kind": "comparison",
+    "placementAnchor": "SOCIEDAD 4.0 / DOS REALIDADES",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Con acceso",
+        "items": [
+          "Internet de calidad",
+          "Computadora personal",
+          "Herramientas de IA",
+          "Formación especializada",
+          "Oportunidades laborales"
+        ]
+      },
+      {
+        "label": "Acceso limitado",
+        "items": [
+          "Conexión inestable",
+          "Equipos insuficientes",
+          "Recursos restringidos",
+          "Menor acceso a formación",
+          "Barreras laborales"
+        ]
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Comparación conceptual, no representa datos de estudiantes específicos.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-12-02",
+    "articleId": "article-12",
+    "title": "El futuro que debemos construir",
+    "kind": "cards",
+    "placementAnchor": "SOCIEDAD 4.0 / MANIFIESTO EDITORIAL",
+    "sourceIds": [],
+    "data": [
+      {
+        "label": "Democratizar la tecnología",
+        "description": "Facilitar el acceso a internet, dispositivos y herramientas digitales."
+      },
+      {
+        "label": "Transformar la educación",
+        "description": "Preparar a las nuevas generaciones para comprender, utilizar y desarrollar tecnologías."
+      },
+      {
+        "label": "Proteger a los trabajadores",
+        "description": "Promover la capacitación y la protección social frente a la automatización."
+      },
+      {
+        "label": "Garantizar una IA responsable",
+        "description": "Defender la privacidad, la transparencia y los derechos humanos."
+      },
+      {
+        "label": "Distribuir las oportunidades",
+        "description": "Impulsar una economía innovadora cuyos beneficios puedan alcanzar a diferentes sectores sociales."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Propuestas editoriales, no indicadores medidos.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
+    "sourceLinksPending": []
+  },
+  {
+    "id": "viz-12-03",
+    "articleId": "article-12",
+    "title": "La reflexión final",
+    "kind": "quote",
+    "placementAnchor": "LA REFLEXIÓN FINAL / SOCIEDAD 4.0",
+    "sourceIds": [],
+    "data": [
+      {
+        "text": "No necesitamos solamente máquinas más inteligentes. Necesitamos una sociedad más justa."
+      }
+    ],
+    "unit": null,
+    "period": null,
+    "note": "Editorial de cierre.",
+    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
+    "sourceLinksPending": []
+  }
+]

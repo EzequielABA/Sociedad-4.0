@@ -1,0 +1,16 @@
+{
+  "status": "pendiente_datos_reales_del_equipo",
+  "authors": [],
+  "requiredFields": [
+    "name",
+    "photo",
+    "articleIds",
+    "responsibilities"
+  ],
+  "optionalFields": [
+    "studentId",
+    "career",
+    "bio",
+    "role"
+  ]
+}

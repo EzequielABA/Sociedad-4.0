@@ -1,0 +1,516 @@
+[
+  {
+    "id": "article-01",
+    "slug": "el-futuro-no-sera-igual-para-todos",
+    "title": "El futuro no será igual para todos.",
+    "subtitle": "La inteligencia artificial promete transformar el mundo, pero las desigualdades económicas y digitales podrían determinar quiénes disfrutarán de sus beneficios y quiénes quedarán atrás.",
+    "category": "Sociedad",
+    "kicker": "SOCIEDAD / INTELIGENCIA ARTIFICIAL / REPORTAJE ESPECIAL",
+    "type": "Reportaje especial",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "Inteligencia artificial",
+      "desigualdad",
+      "tecnología",
+      "economía",
+      "empleo"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": true,
+    "route": "/articulos/el-futuro-no-sera-igual-para-todos",
+    "coverImage": "/images/articles/01-el-futuro.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/01-el-futuro-no-sera-igual-para-todos.md",
+    "sourceIds": [
+      "src-001",
+      "src-002",
+      "src-003",
+      "src-004"
+    ],
+    "multimedia": "Ilustración editorial y tres gráficas estadísticas",
+    "notes": [],
+    "chartIds": [
+      "viz-01-01",
+      "viz-01-02",
+      "viz-01-03"
+    ]
+  },
+  {
+    "id": "article-02",
+    "slug": "de-la-maquina-de-vapor-a-la-inteligencia-artificial",
+    "title": "De la máquina de vapor a la inteligencia artificial",
+    "subtitle": "Cuatro revoluciones industriales, más de dos siglos de transformación y una pregunta que permanece: ¿hasta qué punto la tecnología mejora la vida de todos?",
+    "category": "Historia",
+    "kicker": "HISTORIA / TECNOLOGÍA / EVOLUCIÓN HUMANA",
+    "type": "Reportaje histórico",
+    "readingTimeMinutes": 4,
+    "tags": [
+      "Industrialización",
+      "historia",
+      "tecnología",
+      "inteligencia artificial"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/de-la-maquina-de-vapor-a-la-inteligencia-artificial",
+    "coverImage": "/images/articles/02-revolucion-industrial.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/02-de-la-maquina-de-vapor-a-la-inteligencia-artificial.md",
+    "sourceIds": [
+      "src-005",
+      "src-006",
+      "src-007",
+      "src-008",
+      "src-009",
+      "src-010",
+      "src-011",
+      "src-012"
+    ],
+    "multimedia": null,
+    "notes": [
+      "Las fechas de inicio y final de las revoluciones industriales son aproximadas, puesto que estos procesos no ocurrieron simultáneamente en todos los países."
+    ],
+    "chartIds": [
+      "viz-02-01"
+    ]
+  },
+  {
+    "id": "article-03",
+    "slug": "tu-trabajo-frente-a-un-algoritmo",
+    "title": "Tu trabajo frente a un algoritmo",
+    "subtitle": "La inteligencia artificial está cambiando el mercado laboral. El verdadero desafío no es competir contra las máquinas, sino evitar que esta transformación deje atrás a millones de trabajadores.",
+    "category": "Inteligencia artificial",
+    "kicker": "INTELIGENCIA ARTIFICIAL / EMPLEO / ECONOMÍA",
+    "type": "Análisis",
+    "readingTimeMinutes": 4,
+    "tags": [
+      "Empleo",
+      "automatización",
+      "IA",
+      "desigualdad",
+      "economía"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/tu-trabajo-frente-a-un-algoritmo",
+    "coverImage": "/images/articles/03-trabajo-algoritmo.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
+    "sourceIds": [
+      "src-013",
+      "src-014",
+      "src-015",
+      "src-016"
+    ],
+    "multimedia": null,
+    "notes": [],
+    "chartIds": [
+      "viz-03-01",
+      "viz-03-02"
+    ]
+  },
+  {
+    "id": "article-04",
+    "slug": "el-precio-de-estar-desconectado",
+    "title": "El precio de estar desconectado.",
+    "subtitle": "En un mundo donde estudiar, trabajar y acceder al conocimiento depende cada vez más de internet, permanecer desconectado puede significar quedarse fuera del futuro.",
+    "category": "Sociedad",
+    "kicker": "SOCIEDAD / DESIGUALDAD / CONECTIVIDAD",
+    "type": "Reportaje informativo",
+    "readingTimeMinutes": 4,
+    "tags": [
+      "Brecha digital",
+      "internet",
+      "desigualdad",
+      "IA",
+      "conectividad"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/el-precio-de-estar-desconectado",
+    "coverImage": "/images/articles/04-brecha-digital.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/04-el-precio-de-estar-desconectado.md",
+    "sourceIds": [
+      "src-017",
+      "src-018",
+      "src-019",
+      "src-020"
+    ],
+    "multimedia": "Ilustración editorial y tres gráficas estadísticas",
+    "notes": [
+      "Las estadísticas utilizadas corresponden a estimaciones oficiales. Los posibles efectos laborales de la inteligencia artificial son proyecciones, no pérdidas de empleo confirmadas."
+    ],
+    "chartIds": [
+      "viz-04-01",
+      "viz-04-02",
+      "viz-04-03"
+    ]
+  },
+  {
+    "id": "article-05",
+    "slug": "la-riqueza-tiene-nuevos-duenos",
+    "title": "La riqueza tiene nuevos dueños.",
+    "subtitle": "Mientras la tecnología genera fortunas extraordinarias, una gran parte de la población mundial continúa enfrentando dificultades económicas. ¿Quiénes se benefician realmente del progreso?",
+    "category": "Economía",
+    "kicker": "ECONOMÍA / RIQUEZA / DESIGUALDAD SOCIAL",
+    "type": "Reportaje económico",
+    "readingTimeMinutes": 4,
+    "tags": [
+      "Riqueza",
+      "desigualdad",
+      "economía",
+      "capitalismo",
+      "tecnología"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/la-riqueza-tiene-nuevos-duenos",
+    "coverImage": "/images/articles/05-desigualdad-riqueza.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
+    "sourceIds": [
+      "src-003",
+      "src-021",
+      "src-022",
+      "src-023",
+      "src-024"
+    ],
+    "multimedia": "Portada editorial y cuatro gráficas",
+    "notes": [
+      "Nota de rigor académico: las estadísticas sobre la distribución de la riqueza no demuestran que la inteligencia artificial sea la causa directa de la desigualdad mundial. El artículo analiza la relación entre ambos fenómenos."
+    ],
+    "chartIds": [
+      "viz-05-01",
+      "viz-05-02",
+      "viz-05-03",
+      "viz-05-04"
+    ]
+  },
+  {
+    "id": "article-06",
+    "slug": "el-negocio-de-controlar-el-futuro",
+    "title": "El negocio de controlar el futuro.",
+    "subtitle": "La carrera por dominar la inteligencia artificial no es solamente una competencia tecnológica. También es una disputa por el poder económico y la influencia sobre el futuro de la humanidad.",
+    "category": "Economía y tecnología",
+    "kicker": "TECNOLOGÍA / ECONOMÍA / PODER GLOBAL",
+    "type": "Análisis económico",
+    "readingTimeMinutes": 4,
+    "tags": [
+      "IA",
+      "poder económico",
+      "grandes empresas",
+      "inversión",
+      "competencia"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/el-negocio-de-controlar-el-futuro",
+    "coverImage": "/images/articles/06-poder-tecnologico.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/06-el-negocio-de-controlar-el-futuro.md",
+    "sourceIds": [
+      "src-025",
+      "src-026",
+      "src-024",
+      "src-027",
+      "src-028",
+      "src-022"
+    ],
+    "multimedia": "Ilustración editorial y cuatro recursos gráficos",
+    "notes": [
+      "Nota académica: este artículo analiza la concentración del poder tecnológico y sus posibles consecuencias, sin afirmar que todas las grandes empresas ejerzan prácticas monopolísticas."
+    ],
+    "chartIds": [
+      "viz-06-01",
+      "viz-06-02",
+      "viz-06-03",
+      "viz-06-04"
+    ]
+  },
+  {
+    "id": "article-07",
+    "slug": "democracia-en-manos-de-algoritmos",
+    "title": "Democracia en manos de algoritmos.",
+    "subtitle": "En una sociedad donde las redes sociales determinan gran parte de la información que consumimos, surge una pregunta inquietante: ¿hasta qué punto nuestras opiniones son realmente nuestras?",
+    "category": "Democracia y poder",
+    "kicker": "DEMOCRACIA / INTELIGENCIA ARTIFICIAL / POLÍTICA",
+    "type": "Análisis sociopolítico",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "Democracia",
+      "algoritmos",
+      "inteligencia artificial",
+      "desinformación",
+      "libertad"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/democracia-en-manos-de-algoritmos",
+    "coverImage": "/images/articles/07-democracia-algoritmos.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/07-democracia-en-manos-de-algoritmos.md",
+    "sourceIds": [
+      "src-029",
+      "src-030",
+      "src-031",
+      "src-032",
+      "src-033",
+      "src-034"
+    ],
+    "multimedia": "Portada editorial, dos gráficas y dos infografías",
+    "notes": [
+      "Nota académica: el artículo analiza la influencia potencial de los algoritmos sobre la formación de opiniones, sin afirmar que estos determinen completamente las decisiones políticas de los ciudadanos. Las cifras de UNESCO e Ipsos corresponden a los países encuestados en 2023, no a toda la población mundial."
+    ],
+    "chartIds": [
+      "viz-07-01",
+      "viz-07-02",
+      "viz-07-03",
+      "viz-07-04"
+    ]
+  },
+  {
+    "id": "article-08",
+    "slug": "capitalismo-y-socialismo",
+    "title": "Capitalismo y socialismo: la batalla por la igualdad.",
+    "subtitle": "Dos formas de entender la economía, siglos de confrontaciones ideológicas y un desafío que permanece vigente: encontrar el equilibrio entre el crecimiento económico, la libertad y la justicia social.",
+    "category": "Economía y democracia",
+    "kicker": "HISTORIA / ECONOMÍA / CAPITALISMO / SOCIALISMO",
+    "type": "Análisis histórico y económico",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "Capitalismo",
+      "socialismo",
+      "democracia",
+      "economía",
+      "desigualdad"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/capitalismo-y-socialismo",
+    "coverImage": "/images/articles/08-capitalismo-socialismo.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/08-capitalismo-y-socialismo.md",
+    "sourceIds": [
+      "src-035",
+      "src-036",
+      "src-005",
+      "src-007",
+      "src-037",
+      "src-038",
+      "src-039"
+    ],
+    "multimedia": "Portada, línea de tiempo, comparación visual y dos gráficas",
+    "notes": [
+      "Nota académica: el artículo mantiene una perspectiva equilibrada, sin defender una ideología política particular. Las estadísticas de redistribución económica no constituyen una comparación directa entre capitalismo y socialismo."
+    ],
+    "chartIds": [
+      "viz-08-01",
+      "viz-08-02",
+      "viz-08-03",
+      "viz-08-04"
+    ]
+  },
+  {
+    "id": "article-09",
+    "slug": "el-privilegio-de-aprender-con-inteligencia-artificial",
+    "title": "El privilegio de aprender con inteligencia artificial.",
+    "subtitle": "La inteligencia artificial promete transformar la educación, pero el acceso desigual a estas herramientas podría ampliar la distancia entre quienes tienen más oportunidades y quienes todavía luchan por acceder al conocimiento.",
+    "category": "Educación y sociedad",
+    "kicker": "EDUCACIÓN / INTELIGENCIA ARTIFICIAL / DESIGUALDAD",
+    "type": "Reportaje informativo",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "Educación",
+      "IA",
+      "aprendizaje",
+      "desigualdad",
+      "brecha digital"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/el-privilegio-de-aprender-con-inteligencia-artificial",
+    "coverImage": "/images/articles/09-educacion-ia.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
+    "sourceIds": [
+      "src-040",
+      "src-041",
+      "src-042",
+      "src-043",
+      "src-044",
+      "src-045",
+      "src-046"
+    ],
+    "multimedia": "Portada editorial, tres gráficas y dos infografías",
+    "notes": [
+      "Nota académica: los resultados del experimento de matemáticas corresponden a un contexto educativo específico y no pueden generalizarse automáticamente a todos los estudiantes. Las estadísticas de conectividad y preparación institucional conservan sus fechas originales."
+    ],
+    "chartIds": [
+      "viz-09-01",
+      "viz-09-02",
+      "viz-09-03",
+      "viz-09-04",
+      "viz-09-05"
+    ]
+  },
+  {
+    "id": "article-10",
+    "slug": "republica-dominicana-ante-la-revolucion-digital",
+    "title": "República Dominicana ante la revolución digital.",
+    "subtitle": "Nuestro país busca posicionarse en la nueva economía tecnológica, pero todavía enfrenta un desafío fundamental: conseguir que la innovación llegue a todos los dominicanos.",
+    "category": "República Dominicana",
+    "kicker": "REPÚBLICA DOMINICANA / TECNOLOGÍA / INTELIGENCIA ARTIFICIAL",
+    "type": "Reportaje nacional",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "República Dominicana",
+      "IA",
+      "tecnología",
+      "brecha digital",
+      "innovación"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/republica-dominicana-ante-la-revolucion-digital",
+    "coverImage": "/images/articles/10-republica-dominicana.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
+    "sourceIds": [
+      "src-047",
+      "src-048",
+      "src-049",
+      "src-050",
+      "src-051",
+      "src-052"
+    ],
+    "multimedia": "Portada editorial, cuatro gráficas y dos infografías",
+    "notes": [
+      "Nota académica: las estadísticas de conectividad utilizadas corresponden a ENHOGAR-2024. Aunque existe una publicación de ENHOGAR-MICS 2025, no he confirmado sus cifras equivalentes, por lo que he conservado los datos de 2024. Las puntuaciones detalladas del ILIA 2026 se contrastaron mediante publicaciones secundarias que reproducen el índice."
+    ],
+    "chartIds": [
+      "viz-10-01",
+      "viz-10-02",
+      "viz-10-03",
+      "viz-10-04",
+      "viz-10-05",
+      "viz-10-06"
+    ]
+  },
+  {
+    "id": "article-11",
+    "slug": "america-latina-y-el-futuro-tecnologico",
+    "title": "América Latina: ¿participante o espectadora del futuro?",
+    "subtitle": "Mientras las grandes potencias compiten por dominar la inteligencia artificial, América Latina enfrenta el desafío de convertirse en protagonista de la revolución tecnológica y no limitarse a consumir las innovaciones desarrolladas en otros países.",
+    "category": "América Latina",
+    "kicker": "AMÉRICA LATINA / INTELIGENCIA ARTIFICIAL / DESARROLLO ECONÓMICO",
+    "type": "Análisis regional",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "América Latina",
+      "IA",
+      "desarrollo",
+      "economía",
+      "innovación"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/america-latina-y-el-futuro-tecnologico",
+    "coverImage": "/images/articles/11-america-latina.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/11-america-latina-y-el-futuro-tecnologico.md",
+    "sourceIds": [
+      "src-053",
+      "src-054",
+      "src-055",
+      "src-056",
+      "src-057",
+      "src-058"
+    ],
+    "multimedia": "Portada editorial, cuatro gráficas y una infografía",
+    "notes": [
+      "Nota académica: las puntuaciones del ILIA miden la madurez de los ecosistemas de inteligencia artificial, no el porcentaje de población que utiliza estas herramientas. Para la clasificación completa se utilizó también una fuente periodística que reproduce los resultados oficiales. Las estadísticas laborales corresponden a estimaciones de 2024."
+    ],
+    "chartIds": [
+      "viz-11-01",
+      "viz-11-02",
+      "viz-11-03",
+      "viz-11-04",
+      "viz-11-05"
+    ]
+  },
+  {
+    "id": "article-12",
+    "slug": "la-tecnologia-no-garantiza-la-igualdad",
+    "title": "La tecnología no garantiza la igualdad.",
+    "subtitle": "Hemos construido máquinas capaces de responder preguntas complejas, automatizar procesos y transformar industrias enteras. Sin embargo, todavía no hemos conseguido que todas las personas tengan las mismas oportunidades.",
+    "category": "Opinión",
+    "kicker": "OPINIÓN / SOCIEDAD / FUTURO / IGUALDAD",
+    "type": "Editorial",
+    "readingTimeMinutes": 5,
+    "tags": [
+      "Futuro",
+      "igualdad",
+      "ética",
+      "sociedad",
+      "tecnología"
+    ],
+    "authorIds": [],
+    "authorStatus": "pendiente",
+    "publishedAt": null,
+    "edition": "2026-12",
+    "featured": false,
+    "route": "/articulos/la-tecnologia-no-garantiza-la-igualdad",
+    "coverImage": "/images/articles/12-tecnologia-igualdad.webp",
+    "coverCredit": "Ilustración editorial generada con IA",
+    "bodyFile": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
+    "sourceIds": [
+      "src-059",
+      "src-060",
+      "src-061",
+      "src-013"
+    ],
+    "multimedia": "Portada editorial y dos infografías",
+    "notes": [
+      "Nota académica: este artículo es una propuesta de opinión editorial fundamentada en las investigaciones anteriores. Debe ser revisado por los integrantes antes de atribuirles su autoría."
+    ],
+    "chartIds": [
+      "viz-12-01",
+      "viz-12-02",
+      "viz-12-03"
+    ]
+  }
+]

@@ -1,0 +1,212 @@
+{
+  "title": "¿Sabías que?",
+  "subtitle": "El pasado tiene mucho que decir sobre el futuro.",
+  "intro": "Esta sección presentará curiosidades históricas, científicas, económicas y tecnológicas mediante pequeñas publicaciones de lectura rápida. Su propósito será despertar el interés del lector y conectar los acontecimientos históricos con los desafíos de la sociedad actual.",
+  "items": [
+    {
+      "id": "curiosity-01",
+      "title": "La inteligencia artificial nació como disciplina en 1956",
+      "category": "INTELIGENCIA ARTIFICIAL",
+      "year": "1956",
+      "body": [
+        "Aunque actualmente parece una tecnología reciente, la inteligencia artificial se consolidó como campo de investigación durante una reunión científica celebrada en Dartmouth College, Estados Unidos, en 1956.",
+        "John McCarthy fue uno de los principales responsables de introducir el término «inteligencia artificial»."
+      ],
+      "sourceIds": [
+        "src-070"
+      ],
+      "image": "/images/curiosities/curiosity-01.webp",
+      "authorIds": [],
+      "sourceUrl": "https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-02",
+      "title": "Los chatbots ya existían en la década de 1960",
+      "category": "TECNOLOGÍA",
+      "year": "1966",
+      "body": [
+        "Mucho antes de ChatGPT, el científico Joseph Weizenbaum desarrolló ELIZA, un programa informático capaz de simular conversaciones humanas mediante patrones de texto.",
+        "Aunque su funcionamiento era sencillo, algunos usuarios llegaron a atribuirle capacidades de comprensión que realmente no poseía."
+      ],
+      "sourceIds": [
+        "src-071"
+      ],
+      "image": "/images/curiosities/curiosity-02.webp",
+      "authorIds": [],
+      "sourceUrl": "https://computerhistory.org/stories/chatbots-decoded/",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-03",
+      "title": "La tecnología de la web fue liberada para todo el mundo",
+      "category": "INTERNET",
+      "year": "1993",
+      "body": [
+        "Tim Berners-Lee inventó la World Wide Web en 1989 mientras trabajaba en el CERN.",
+        "El 30 de abril de 1993, esta institución puso el software de la web en el dominio público, una decisión que favoreció su expansión mundial."
+      ],
+      "sourceIds": [
+        "src-072"
+      ],
+      "image": "/images/curiosities/curiosity-03.webp",
+      "authorIds": [],
+      "sourceUrl": "https://home.cern/science/computing/the-birth-of-the-web",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-04",
+      "title": "La jornada laboral de ocho horas fue una conquista histórica",
+      "category": "TRABAJO Y DERECHOS SOCIALES",
+      "year": "1919",
+      "body": [
+        "Durante la industrialización, los movimientos obreros lucharon por reducir las extensas jornadas laborales.",
+        "En 1919, el primer convenio de la Organización Internacional del Trabajo estableció el principio de ocho horas diarias y 48 horas semanales de trabajo en la industria, con determinadas excepciones."
+      ],
+      "sourceIds": [
+        "src-073"
+      ],
+      "image": "/images/curiosities/curiosity-04.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.ilo.org/resource/article/convention-no-1-landmark-workers-rights",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-05",
+      "title": "La programación informática comenzó antes de las computadoras modernas",
+      "category": "INFORMÁTICA",
+      "year": "1843",
+      "body": [
+        "Ada Lovelace publicó una serie de anotaciones sobre la máquina analítica diseñada por Charles Babbage, incluyendo un algoritmo para calcular números de Bernoulli.",
+        "Por esta contribución, es considerada una de las figuras pioneras de la programación informática."
+      ],
+      "sourceIds": [
+        "src-074"
+      ],
+      "image": "/images/curiosities/curiosity-05.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.computerhistory.org/babbage/adalovelace",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-06",
+      "title": "La democracia no siempre significó que todos pudieran votar",
+      "category": "DEMOCRACIA",
+      "year": "1832–1928",
+      "body": [
+        "En Reino Unido, la reforma electoral de 1832 excluía formalmente a las mujeres del voto parlamentario.",
+        "En 1918, algunas mujeres consiguieron el derecho al voto, pero no fue hasta 1928 cuando obtuvieron condiciones electorales iguales a las de los hombres."
+      ],
+      "sourceIds": [
+        "src-075"
+      ],
+      "image": "/images/curiosities/curiosity-06.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-07",
+      "title": "Las mujeres dominicanas conquistaron el derecho al voto en 1942",
+      "category": "REPÚBLICA DOMINICANA",
+      "year": "1942",
+      "body": [
+        "Gracias a las luchas de movimientos feministas dominicanos, las mujeres obtuvieron el reconocimiento constitucional de sus derechos políticos en 1942.",
+        "El 16 de mayo de ese año ejercieron por primera vez su derecho al voto en unas elecciones nacionales, aunque bajo la dictadura de Rafael Leónidas Trujillo."
+      ],
+      "sourceIds": [
+        "src-076"
+      ],
+      "image": "/images/curiosities/curiosity-07.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.tribunalconstitucional.gob.do/sala-de-prensa/noticias/tc-conmemora-77-aniversario-del-sufragio-de-la-mujer-dominicana/",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-08",
+      "title": "Una computadora derrotó al campeón mundial de ajedrez en 1997",
+      "category": "INTELIGENCIA ARTIFICIAL",
+      "year": "1997",
+      "body": [
+        "El 11 de mayo de 1997, Deep Blue, una computadora desarrollada por IBM, derrotó al campeón mundial de ajedrez Garry Kasparov en un encuentro de seis partidas.",
+        "El sistema podía evaluar aproximadamente 200 millones de posiciones por segundo."
+      ],
+      "sourceIds": [
+        "src-077"
+      ],
+      "image": "/images/curiosities/curiosity-08.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.computerhistory.org/timeline/1997/",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-09",
+      "title": "La imprenta protagonizó una revolución del conocimiento",
+      "category": "HISTORIA Y EDUCACIÓN",
+      "year": "1455",
+      "body": [
+        "La Biblia de Gutenberg, cuya impresión se completó aproximadamente en 1455, fue una de las primeras grandes obras producidas mediante tipos metálicos móviles en Europa occidental.",
+        "La expansión de esta tecnología transformó la reproducción de libros y facilitó la circulación del conocimiento."
+      ],
+      "sourceIds": [
+        "src-078"
+      ],
+      "image": "/images/curiosities/curiosity-09.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.loc.gov/exhibits/bibles/the-gutenberg-bible.html",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-10",
+      "title": "Un grupo de trabajadores impulsó el cooperativismo moderno",
+      "category": "ECONOMÍA Y ORGANIZACIÓN SOCIAL",
+      "year": "1844",
+      "body": [
+        "En Rochdale, Inglaterra, 28 trabajadores de la industria textil establecieron una cooperativa para acceder a productos de mejor calidad y precios asequibles.",
+        "Su experiencia se convirtió en una referencia para el movimiento cooperativo moderno, basado en la propiedad conjunta y la participación democrática."
+      ],
+      "sourceIds": [
+        "src-079"
+      ],
+      "image": "/images/curiosities/curiosity-10.webp",
+      "authorIds": [],
+      "sourceUrl": "https://ica.coop/en/rochdale-pioneers",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-11",
+      "title": "La educación fue reconocida internacionalmente como un derecho humano en 1948",
+      "category": "EDUCACIÓN E IGUALDAD",
+      "year": "1948",
+      "body": [
+        "El 10 de diciembre de 1948, las Naciones Unidas proclamaron la Declaración Universal de los Derechos Humanos.",
+        "Su artículo 26 reconoce el derecho de toda persona a la educación, un principio especialmente relevante ante las desigualdades tecnológicas actuales."
+      ],
+      "sourceIds": [
+        "src-080"
+      ],
+      "image": "/images/curiosities/curiosity-11.webp",
+      "authorIds": [],
+      "sourceUrl": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/",
+      "sourceLinkStatus": "recuperado_del_markdown"
+    },
+    {
+      "id": "curiosity-12",
+      "title": "Alaska distribuye parte de su riqueza pública entre sus habitantes",
+      "category": "ECONOMÍA Y DISTRIBUCIÓN DE LA RIQUEZA",
+      "year": "1982",
+      "body": [
+        "Desde 1982, Alaska distribuye dividendos entre los residentes que cumplen los requisitos de su programa Permanent Fund Dividend.",
+        "Esta iniciativa constituye un ejemplo de cómo los recursos económicos administrados colectivamente pueden generar beneficios directos para la población."
+      ],
+      "sourceIds": [
+        "src-081"
+      ],
+      "image": "/images/curiosities/curiosity-12.webp",
+      "authorIds": [],
+      "sourceUrl": null,
+      "sourceLinkStatus": "enlace_especifico_pendiente",
+      "candidateSourceUrl": "https://pfd.alaska.gov/FAQ"
+    }
+  ]
+}

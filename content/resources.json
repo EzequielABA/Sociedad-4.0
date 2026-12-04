@@ -1,0 +1,44 @@
+[
+  {
+    "id": "resource-01",
+    "title": "World Inequality Database",
+    "description": "Explora la distribución de los ingresos y la riqueza entre países mediante mapas y gráficas.",
+    "url": "https://wid.world/data/",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "resource-02",
+    "title": "UIT — Facts and Figures 2026",
+    "description": "Estadísticas interactivas sobre conectividad, acceso a internet y brecha digital mundial.",
+    "url": "https://www.itu.int/itu-d/reports/statistics/facts-figures-2026/",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "resource-03",
+    "title": "Our World in Data — Internet",
+    "description": "Permite comparar la evolución del acceso a internet entre diferentes países.",
+    "url": "https://ourworldindata.org/internet",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "resource-04",
+    "title": "Democracy Data Explorer",
+    "description": "Mapas y estadísticas sobre la evolución histórica de la democracia y las libertades políticas.",
+    "url": "https://ourworldindata.org/explorers/democracy",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "resource-05",
+    "title": "Explorador del ILIA 2026",
+    "description": "Herramienta externa para comparar los resultados de los 20 países evaluados por la CEPAL y CENIA.",
+    "url": "https://observatorioialatam.com/explora-el-ilia-2026/",
+    "linkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "resource-06",
+    "title": "CORE Econ — Visualización de la desigualdad",
+    "description": "Simulaciones y representaciones interactivas de la distribución mundial de la riqueza y los ingresos.",
+    "url": "https://www.core-econ.org/visualisations/",
+    "linkStatus": "recuperado_no_reverificado"
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "title": "Revolución tecnológica",
+    "path": "/tecnologia"
+  },
+  {
+    "title": "Economía y desigualdad",
+    "path": "/economia"
+  },
+  {
+    "title": "Democracia y sociedad",
+    "path": "/democracia"
+  },
+  {
+    "title": "Educación",
+    "path": "/educacion"
+  },
+  {
+    "title": "República Dominicana",
+    "path": "/republica-dominicana"
+  },
+  {
+    "title": "América Latina",
+    "path": "/america-latina"
+  },
+  {
+    "title": "Opinión",
+    "path": "/opinion"
+  },
+  {
+    "title": "Noticias",
+    "path": "/noticias"
+  },
+  {
+    "title": "Curiosidades",
+    "path": "/curiosidades"
+  },
+  {
+    "title": "Videos",
+    "path": "/videos"
+  },
+  {
+    "title": "Explorador de datos",
+    "path": "/datos"
+  },
+  {
+    "title": "Sobre la revista",
+    "path": "/sobre-nosotros"
+  },
+  {
+    "title": "Equipo editorial",
+    "path": "/equipo"
+  },
+  {
+    "title": "Bibliografía",
+    "path": "/fuentes"
+  },
+  {
+    "title": "Buscar",
+    "path": "/buscar"
+  },
+  {
+    "title": "Artículo",
+    "path": "/articulos/[slug]"
+  },
+  {
+    "title": "Perfil de integrante",
+    "path": "/equipo/[slug]"
+  }
+]

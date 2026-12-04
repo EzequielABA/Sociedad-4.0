@@ -1,0 +1,152 @@
+{
+  "title": "En video",
+  "subtitle": "El mundo está cambiando. Míralo de cerca.",
+  "intro": "La sección se llamará Sociedad 4.0 | En video y reunirá reportajes, documentales, explicaciones históricas y recursos interactivos directamente relacionados con los artículos de la revista.",
+  "items": [
+    {
+      "id": "video-01",
+      "title": "La inteligencia artificial está creando una nueva desigualdad tecnológica",
+      "descriptionOriginal": "DW Tecnología y mundo digital · 1 de agosto de 2026 · EspañolExplica cómo las diferencias en infraestructura y capacidad tecnológica pueden generar nuevas formas de desigualdad alrededor de la inteligencia artificial.",
+      "youtubeId": "g7x1cBiK8aA",
+      "url": "https://www.youtube.com/watch?v=g7x1cBiK8aA",
+      "articleIds": [
+        "article-04",
+        "article-06"
+      ],
+      "selectionStatus": "aprobado_por_usuario",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-02",
+      "title": "Lanzamiento del Plan de Alfabetización en Inteligencia Artificial «RD Inteligente»",
+      "descriptionOriginal": "10 de septiembre de 2026 · Español · Presentación del programa RD Inteligente.",
+      "youtubeId": "uoK_oM6utJ8",
+      "url": "https://www.youtube.com/watch?v=uoK_oM6utJ8",
+      "articleIds": [
+        "article-10",
+        "article-09",
+        "article-04"
+      ],
+      "selectionStatus": "aprobado_por_usuario",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-03",
+      "title": "¿Por qué los ricos se vuelven más ricos y los pobres más pobres?",
+      "descriptionOriginal": "DW Documental · 15 de septiembre de 2024 · EspañolDocumental que presenta las consecuencias de la desigualdad económica mediante experiencias de personas con diferentes condiciones sociales en Reino Unido y Sudáfrica.",
+      "youtubeId": "sNjI8SPAD0Y",
+      "url": "https://www.youtube.com/watch?v=sNjI8SPAD0Y",
+      "articleIds": [
+        "article-05",
+        "article-08"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-04",
+      "title": "La Revolución Industrial en 7 minutos",
+      "descriptionOriginal": "Academia Play · 2019 · Español · Animación educativaExplica los antecedentes de la Revolución Industrial, el desarrollo de las máquinas, el crecimiento de las fábricas y las transformaciones económicas y sociales.",
+      "youtubeId": "3LQAnFEADl4",
+      "url": "https://www.youtube.com/watch?v=3LQAnFEADl4",
+      "articleIds": [
+        "article-02"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-05",
+      "title": "¿Capitalismo o socialismo?",
+      "descriptionOriginal": "CuriosaMente · 2019 · EspañolExplicación animada sobre los orígenes históricos de ambos sistemas económicos, sus diferencias y su evolución.",
+      "youtubeId": "vSsJQ1UsIpE",
+      "url": "https://www.youtube.com/watch?v=vSsJQ1UsIpE",
+      "articleIds": [
+        "article-08"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-06",
+      "title": "Cómo usar (bien) la IA en la escuela: riesgos, reglas y oportunidades",
+      "descriptionOriginal": "DW Tecnología y mundo digital · 17 de enero de 2026 · EspañolAnaliza experiencias educativas en Estonia, Estados Unidos e India, abordando el aprendizaje personalizado, el pensamiento crítico y los riesgos de dependencia tecnológica.",
+      "youtubeId": "NOSBak2scO8",
+      "url": "https://www.youtube.com/watch?v=NOSBak2scO8",
+      "articleIds": [
+        "article-09"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-07",
+      "title": "Lanzamiento del Índice Latinoamericano de Inteligencia Artificial 2026",
+      "descriptionOriginal": "CENIA y CEPAL · 20 de octubre de 2026 · EspañolPresentación de los resultados oficiales sobre el desarrollo de los ecosistemas de inteligencia artificial en 20 países latinoamericanos y caribeños.",
+      "youtubeId": "aWOodImDj9Y",
+      "url": "https://www.youtube.com/watch?v=aWOodImDj9Y",
+      "articleIds": [
+        "article-10",
+        "article-11"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-08",
+      "title": "Los deepfakes inundan tus redes: Por qué los videos de IA son peligrosos y cómo detectarlos",
+      "descriptionOriginal": "DW Tecnología y mundo digital · 2 de enero de 2026 · EspañolExplica cómo los videos manipulados mediante inteligencia artificial pueden influir sobre las opiniones y facilitar la circulación de información falsa.",
+      "youtubeId": "S2IUl50Fb60",
+      "url": "https://www.youtube.com/watch?v=S2IUl50Fb60",
+      "articleIds": [
+        "article-07"
+      ],
+      "selectionStatus": "pendiente_confirmacion",
+      "embedPlaybackStatus": "pendiente"
+    },
+    {
+      "id": "video-09",
+      "title": "Cómo la inteligencia artificial potencia la desinformación en las elecciones de Brasil",
+      "descriptionOriginal": "DW Español · 24 de octubre de 2026 · EspañolPresenta un caso real de la utilización de contenidos manipulados mediante inteligencia artificial durante un proceso electoral latinoamericano.",
+      "youtubeId": "X8332_wJsTU",
+      "url": "https://www.youtube.com/watch?v=X8332_wJsTU",
+      "articleIds": [
+        "article-07",
+        "article-11"
+      ],
+      "selectionStatus": "aprobado_por_usuario",
+      "embedPlaybackStatus": "pendiente"
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "¿Cómo afecta la inteligencia artificial a los mercados laborales de América Latina?",
+      "descriptionOriginal": "OIT · 27 de enero de 2025 · 13 min 38 s · EspañolConversación con un economista del Banco Mundial sobre las oportunidades laborales, la automatización y las barreras de acceso a la IA.",
+      "articleIds": [
+        "article-03"
+      ],
+      "url": "https://podcast.ilo.org/es-es/episode/como-afecta-la-inteligencia-artificial-a-los-mercados-laborales-de-america-latina",
+      "linkStatus": "recuperado_no_reverificado"
+    }
+  ],
+  "institutional": [
+    {
+      "title": "Detectar la desinformación: seis tácticas utilizadas para engañarnos",
+      "descriptionOriginal": "Parlamento Europeo · Marzo de 2025Serie de seis videos educativos sobre manipulación informativa, polarización y pensamiento crítico.",
+      "url": "https://www.europarl.europa.eu/topics/es/article/20250227STO27081/rozpoznawanie-dezinformacji-szesc-taktyk-stosowanych-do-wprowadzania-nas-w-blad",
+      "linkStatus": "recuperado_no_reverificado"
+    },
+    {
+      "title": "Desinformación y procesos electorales en América Latina y el Caribe",
+      "descriptionOriginal": "UNESCO · Octubre de 2024Charlas educativas sobre verificación de información y participación democrática.",
+      "url": "https://www.unesco.org/es/fieldoffice/montevideo/expertise/desinfolac/masterclass",
+      "linkStatus": "recuperado_no_reverificado"
+    },
+    {
+      "title": "Cumbre Mundial de IA y Tecnologías Digitales 2026",
+      "descriptionOriginal": "Banco Mundial · Octubre de 2026Conferencias sobre el desarrollo tecnológico, la conectividad y las oportunidades de la inteligencia artificial en países en desarrollo. Algunas sesiones cuentan con interpretación al español.",
+      "url": "https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026",
+      "linkStatus": "recuperado_no_reverificado"
+    }
+  ]
+}

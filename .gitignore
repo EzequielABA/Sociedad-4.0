@@ -1,0 +1,22 @@
+references/
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+playwright-report/
+test-results/
+.playwright-browsers/
+
+assets-review/
+
+# Respaldo privado y evidencias locales
+content/originals/
+qa-artifacts/
+*.local.log
+
+# Notas de revisión y arranque locales
+docs/IMPLEMENTATION-REPORT.md
+docs/REVISION-IMAGENES.html
+INICIO-CODEX.md
+tsconfig.tsbuildinfo

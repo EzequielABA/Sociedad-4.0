@@ -1,0 +1,155 @@
+[
+  {
+    "id": "news-01",
+    "title": "Dos mil millones de personas siguen sin acceso a internet",
+    "slug": "dos-mil-millones-de-personas-siguen-sin-acceso-a-internet",
+    "category": "BRECHA DIGITAL",
+    "date": "2026-11-03",
+    "body": [
+      "La Unión Internacional de Telecomunicaciones publicó su informe anual Facts and Figures 2026, revelando que aproximadamente 6,300 millones de personas utilizan internet, mientras alrededor de 2,000 millones permanecen desconectadas.",
+      "La organización destaca que la conectividad asequible y las competencias digitales serán fundamentales para garantizar una participación inclusiva en la era de la inteligencia artificial."
+    ],
+    "whyItMatters": "La falta de acceso a internet continúa limitando las oportunidades educativas y económicas de una parte importante de la humanidad. ITU+1",
+    "sourceIds": [
+      "src-062"
+    ],
+    "image": "/images/news/news-01.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.itu.int/es/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-02",
+    "title": "República Dominicana establece límites éticos al uso de inteligencia artificial",
+    "slug": "republica-dominicana-establece-limites-eticos-al-uso-de-inteligencia-artificial",
+    "category": "REPÚBLICA DOMINICANA",
+    "date": "2026-11-03",
+    "body": [
+      "El Gobierno dominicano anunció la aprobación del Decreto 787-26, que establece el Código de Ética de la Inteligencia Artificial para los Servicios Públicos.",
+      "La normativa promueve la transparencia, la supervisión humana y la protección de los derechos fundamentales en la utilización de estas tecnologías por parte del Estado."
+    ],
+    "whyItMatters": "Representa un avance hacia una administración pública digital que busca proteger los derechos de los ciudadanos. Presidencia de la República Dominicana+2",
+    "sourceIds": [
+      "src-063"
+    ],
+    "image": "/images/news/news-02.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.presidencia.gob.do/noticias/el-gobierno-aprueba-el-codigo-de-etica-de-la-inteligencia-artificial-para-garantizar-un",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-03",
+    "title": "UNESCO impulsa nuevas medidas para el uso responsable de IA en los medios",
+    "slug": "unesco-impulsa-nuevas-medidas-para-el-uso-responsable-de-ia-en-los-medios",
+    "category": "DEMOCRACIA Y COMUNICACIÓN",
+    "date": "2026-11-26",
+    "body": [
+      "La UNESCO y la Asociación Mundial de Editores de Noticias (WAN-IFRA) trabajan en un marco internacional para orientar la incorporación responsable de inteligencia artificial en los medios de comunicación.",
+      "La iniciativa aborda desafíos relacionados con la desinformación, la fiabilidad del contenido generado artificialmente y la dependencia de los proveedores tecnológicos."
+    ],
+    "whyItMatters": "La calidad de la información es fundamental para el debate público y el funcionamiento de las sociedades democráticas. unesco.org",
+    "sourceIds": [
+      "src-064"
+    ],
+    "image": "/images/news/news-03.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.unesco.org/en/articles/unesco-and-wan-ifra-partner-global-blueprint-responsible-ai-media",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-04",
+    "title": "La inteligencia artificial podría impulsar la economía latinoamericana un 5.1 %",
+    "slug": "la-inteligencia-artificial-podria-impulsar-la-economia-latinoamericana-un-5-1",
+    "category": "ECONOMÍA",
+    "date": "2026-12-01",
+    "body": [
+      "El Banco Interamericano de Desarrollo (BID) estima que una adopción generalizada de la inteligencia artificial podría aumentar el PIB de América Latina y el Caribe un 5.1 % en una década respecto al escenario de referencia.",
+      "Para alcanzar este resultado, la región necesitaría mejorar sus capacidades digitales, fortalecer sus instituciones y aumentar la productividad."
+    ],
+    "whyItMatters": "La inteligencia artificial representa una oportunidad de crecimiento económico, aunque sus beneficios dependerán de las políticas públicas y las condiciones de acceso. Inter-American Development Bank+1",
+    "sourceIds": [
+      "src-065"
+    ],
+    "image": "/images/news/news-04.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada",
+    "sourceLinkStatus": "recuperado_no_reverificado",
+    "editorialReviewNote": "El Markdown indica posible discrepancia de fecha (16/11/2026 frente a 01/12/2026). Verificar publicación y fecha del evento antes de cambiar la fecha original."
+  },
+  {
+    "id": "news-05",
+    "title": "La OIT advierte sobre los riesgos de una transformación tecnológica desigual",
+    "slug": "la-oit-advierte-sobre-los-riesgos-de-una-transformacion-tecnologica-desigual",
+    "category": "EMPLEO",
+    "date": "2026-11-04",
+    "body": [
+      "La Organización Internacional del Trabajo publicó un informe sobre las consecuencias de la inteligencia artificial en las economías en desarrollo.",
+      "El documento advierte que las limitaciones de infraestructura y formación podrían provocar cambios laborales antes de que los trabajadores puedan beneficiarse plenamente del aumento de la productividad."
+    ],
+    "whyItMatters": "Los países en desarrollo necesitan preparar a sus trabajadores para evitar que la automatización profundice las desigualdades laborales. International Labour Organization",
+    "sourceIds": [
+      "src-066"
+    ],
+    "image": "/images/news/news-05.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.ilo.org/publications/ai-and-developing-economies-promoting-decent-work-time-rapid-technological",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-06",
+    "title": "República Dominicana busca capacitar a un millón de personas en inteligencia artificial",
+    "slug": "republica-dominicana-busca-capacitar-a-un-millon-de-personas-en-inteligencia-artificial",
+    "category": "EDUCACIÓN",
+    "date": "2026-09-10",
+    "body": [
+      "El Gobierno dominicano presentó el programa nacional de alfabetización en inteligencia artificial «RD Inteligente», cuyo objetivo es capacitar a un millón de dominicanos.",
+      "La iniciativa busca fortalecer las competencias digitales de la población y promover una economía basada en el conocimiento."
+    ],
+    "whyItMatters": "La formación tecnológica puede facilitar el acceso a nuevas oportunidades académicas y profesionales. La cifra de un millón corresponde a la meta del programa, no a personas ya capacitadas. minpre.gob.do",
+    "sourceIds": [
+      "src-067"
+    ],
+    "image": "/images/news/news-06.webp",
+    "authorIds": [],
+    "sourceUrl": "https://minpre.gob.do/comunicacion/notas-de-prensa/gobierno-lanza-programa-rd-inteligente-para-capacitar-a-un-millon-de-dominicanos-en-inteligencia-artificial/",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-07",
+    "title": "La CEPAL reclama una protección social más sostenible para América Latina",
+    "slug": "la-cepal-reclama-una-proteccion-social-mas-sostenible-para-america-latina",
+    "category": "DESIGUALDAD SOCIAL",
+    "date": "2026-11-18",
+    "body": [
+      "La CEPAL presentó su Panorama Social de América Latina y el Caribe 2026, centrado en los desafíos de los sistemas de pensiones y la protección social.",
+      "El informe analiza problemas como la informalidad laboral, el envejecimiento de la población y la persistencia de las desigualdades económicas."
+    ],
+    "whyItMatters": "El crecimiento económico necesita estar acompañado de mecanismos que protejan a las poblaciones más vulnerables. dds.cepal.org+1",
+    "sourceIds": [
+      "src-068"
+    ],
+    "image": "/images/news/news-07.webp",
+    "authorIds": [],
+    "sourceUrl": "https://dds.cepal.org/redesoc/publicacion?id=6457",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  },
+  {
+    "id": "news-08",
+    "title": "República Dominicana prepara una regulación general de inteligencia artificial",
+    "slug": "republica-dominicana-prepara-una-regulacion-general-de-inteligencia-artificial",
+    "category": "GOBERNANZA",
+    "date": "2026-11-06",
+    "body": [
+      "El Ministerio de Administración Pública anunció que elaborará un Reglamento General de Inteligencia Artificial durante 2027.",
+      "La iniciativa busca continuar fortaleciendo el marco regulatorio nacional y promover una utilización responsable de las tecnologías en la administración pública."
+    ],
+    "whyItMatters": "La regulación puede contribuir a garantizar que la transformación digital respete los derechos de los ciudadanos. Presidencia de la República Dominicana",
+    "sourceIds": [
+      "src-069"
+    ],
+    "image": "/images/news/news-08.webp",
+    "authorIds": [],
+    "sourceUrl": "https://www.presidencia.gob.do/noticias/ministerio-de-administracion-publica-elaborara-reglamento-general-de-inteligencia",
+    "sourceLinkStatus": "recuperado_no_reverificado"
+  }
+]

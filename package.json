@@ -1,0 +1,43 @@
+{
+  "name": "sociedad-4-revista",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=24 <27"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "start": "next start",
+    "build": "next build --webpack",
+    "lint": "eslint src scripts tests e2e next.config.ts playwright.config.ts eslint.config.mjs",
+    "typecheck": "tsc --noEmit",
+    "validate:content": "node scripts/validate-content.mjs",
+    "normalize:content": "tsx scripts/normalize-content.ts",
+    "test": "tsx --test tests/*.test.ts",
+    "install:browsers": "node scripts/install-playwright-browser.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "fuse.js": "7.5.0",
+    "lucide-react": "1.87.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0",
+    "recharts": "3.11.3",
+    "rehype-slug": "6.0.0",
+    "remark-gfm": "4.0.1",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.0",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3"
+  }
+}
