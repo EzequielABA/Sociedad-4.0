@@ -130,6 +130,11 @@
         "article-03"
       ],
       "url": "https://podcast.ilo.org/es-es/episode/como-afecta-la-inteligencia-artificial-a-los-mercados-laborales-de-america-latina",
+      "previewImage": "/images/multimedia/oit-podcast.webp",
+      "previewImageAlt": "Profesional sanitario frente a monitores durante un examen de tomografía.",
+      "previewImageCredit": "Imagen del episodio: OIT / iStock",
+      "previewImageSourcePage": "https://podcast.ilo.org/es-es/episode/como-afecta-la-inteligencia-artificial-a-los-mercados-laborales-de-america-latina",
+      "previewImageSourceUrl": "https://images.prismic.io/ilo-voices/Zvqnw7VsGrYSwJEG_iStock-1500926689.jpg?auto=format%2Ccompress&h=640&rect=0%2C1136%2C7275%2C2425&w=1920",
       "linkStatus": "recuperado_no_reverificado"
     }
   ],
@@ -138,18 +143,33 @@
       "title": "Detectar la desinformación: seis tácticas utilizadas para engañarnos",
       "descriptionOriginal": "Parlamento Europeo · Marzo de 2025Serie de seis videos educativos sobre manipulación informativa, polarización y pensamiento crítico.",
       "url": "https://www.europarl.europa.eu/topics/es/article/20250227STO27081/rozpoznawanie-dezinformacji-szesc-taktyk-stosowanych-do-wprowadzania-nas-w-blad",
+      "previewImage": "/images/multimedia/parlamento-europeo-desinformacion.webp",
+      "previewImageAlt": "Ilustración de un rostro parcialmente cubierto por trazos de colores, con el logotipo del Parlamento Europeo.",
+      "previewImageCredit": "Miniatura oficial: Parlamento Europeo · deagreez / Adobe Stock",
+      "previewImageSourcePage": "https://www.europarl.europa.eu/topics/es/article/20250227STO27081/rozpoznawanie-dezinformacji-szesc-taktyk-stosowanych-do-wprowadzania-nas-w-blad",
+      "previewImageSourceUrl": "https://www.europarl.europa.eu/pdfs/news/expert/2025/3/story/20250227STO27081/20250227STO27081_es.pdf",
       "linkStatus": "recuperado_no_reverificado"
     },
     {
       "title": "Desinformación y procesos electorales en América Latina y el Caribe",
       "descriptionOriginal": "UNESCO · Octubre de 2024Charlas educativas sobre verificación de información y participación democrática.",
       "url": "https://www.unesco.org/es/fieldoffice/montevideo/expertise/desinfolac/masterclass",
+      "previewImage": "/images/multimedia/unesco-masterclass.webp",
+      "previewImageAlt": "Teclado con una tecla verde Master Class y un símbolo de graduación.",
+      "previewImageCredit": "Imagen de la página de UNESCO · Adobe Stock",
+      "previewImageSourcePage": "https://www.unesco.org/es/fieldoffice/montevideo/expertise/desinfolac/masterclass",
+      "previewImageSourceUrl": "https://www.unesco.org/sites/default/files/styles/paragraph_medium_desktop/public/2024-10/Conceptual%20keyboard%20-%20Master%20Class%20%28green%20key%29%20AdobeStock_244347634-web.jpg.webp?itok=1er2ijnF",
       "linkStatus": "recuperado_no_reverificado"
     },
     {
       "title": "Cumbre Mundial de IA y Tecnologías Digitales 2026",
       "descriptionOriginal": "Banco Mundial · Octubre de 2026Conferencias sobre el desarrollo tecnológico, la conectividad y las oportunidades de la inteligencia artificial en países en desarrollo. Algunas sesiones cuentan con interpretación al español.",
       "url": "https://www.worldbank.org/en/events/2026/10/19/global-ai-and-digital-summit-2026",
+      "previewImage": "/images/multimedia/banco-mundial-cumbre-ia.webp",
+      "previewImageAlt": "Panelistas conversan en un escenario durante un encuentro internacional sobre inteligencia artificial.",
+      "previewImageCredit": "Imagen de la cumbre · World Bank Group Live",
+      "previewImageSourcePage": "https://live.worldbank.org/en/series/2026/global-ai-and-digital-summit-livestream",
+      "previewImageSourceUrl": "https://live.worldbank.org/content/dam/sites/wblive/events/2026/GADS-global-ai-digital-summit-small-ai-v3-landscape.jpg",
       "linkStatus": "recuperado_no_reverificado"
     }
   ]

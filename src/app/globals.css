@@ -239,8 +239,19 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
 .video-page { padding-block: 30px 76px; }
 .video-page > .editorial-intro { margin-bottom: 25px; }
 .video-entry { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr); gap: clamp(20px, 4vw, 50px); padding: 24px 0; border-top: 1px solid var(--line); }
+.video-entry__media { min-width: 0; }
 .video-entry__frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #090909; }
 .video-entry__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-entry__preview { position: absolute; inset: 0; display: block; overflow: hidden; color: var(--text); text-decoration: none; }
+.video-entry__preview img { object-fit: cover; transition: transform .35s ease, filter .35s ease; }
+.video-entry__preview::after { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgb(0 0 0 / .72)); content: ""; opacity: .72; transition: opacity .25s ease; }
+.video-entry__preview span { position: absolute; z-index: 1; right: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 7px; padding: 9px 12px; border: 1px solid rgb(255 255 255 / .52); background: rgb(12 12 12 / .78); font: 11px var(--mono); text-transform: uppercase; }
+.video-entry__preview:hover img, .video-entry__preview:focus-visible img { transform: scale(1.04); filter: saturate(1.14); }
+.video-entry__preview:hover::after, .video-entry__preview:focus-visible::after { opacity: 1; }
+.video-entry__preview:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; }
+.video-entry__credit { display: flex; flex-wrap: wrap; gap: 4px 10px; margin: 7px 0 0; color: var(--quiet); font: 11px/1.45 var(--mono); }
+.video-entry__credit a { display: inline-flex; align-items: center; gap: 4px; color: var(--mint); text-decoration: none; }
+.video-entry__credit a:hover { text-decoration: underline; }
 .video-entry__fallback { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; height: 100%; padding: 20px; color: var(--mint); background: linear-gradient(120deg, #251c44, #111 68%); font: 12px var(--mono); }
 .video-entry__fallback strong { font: 30px var(--display); }
 .video-entry__copy .eyebrow { color: var(--mint); }
