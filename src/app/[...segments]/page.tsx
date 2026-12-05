@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArticlePage, CategoryPage, CuriositiesPage, DataPage, NewsPage, SearchPage, SourcesPage, TeamPage, VideosPage, AboutPage } from "@/components/editorial/PageViews";
+import { ArticlePage, AuthorPage, CategoryPage, CuriositiesPage, DataPage, NewsPage, SearchPage, SourcesPage, TeamPage, VideosPage, AboutPage } from "@/components/editorial/PageViews";
 import { categoryByPath } from "@/lib/categories";
 import { authorData, getArticleBySlug, rawArticles, routes } from "@/lib/content.server";
 
@@ -25,9 +25,10 @@ export async function generateMetadata({ params }: RouteProps): Promise<Metadata
   const pathname = `/${segments.join("/")}`;
   const articleSlug = segments[0] === "articulos" ? segments[1] : undefined;
   const article = articleSlug ? getArticleBySlug(articleSlug) : undefined;
+  const author = segments[0] === "equipo" && segments[1] ? authorData.authors.find((item) => item.slug === segments[1]) : undefined;
   const route = routes.find((item) => item.path === pathname);
-  const title = article?.title ?? route?.title ?? (segments[0] === "equipo" ? "Equipo editorial" : "Sociedad 4.0");
-  const description = article?.subtitle ?? (pathname === "/buscar" ? "Busca artículos, noticias y recursos de Sociedad 4.0." : "Revista académica de Historia Universal 101 del ITLA, edición diciembre de 2026.");
+  const title = article?.title ?? author?.name ?? route?.title ?? (segments[0] === "equipo" ? "Equipo editorial" : "Sociedad 4.0");
+  const description = article?.subtitle ?? (author ? `Artículos y responsabilidades editoriales de ${author.name}.` : pathname === "/buscar" ? "Busca artículos, noticias y recursos de Sociedad 4.0." : "Revista académica de Historia Universal 101 del ITLA, edición diciembre de 2026.");
   const urlBase = process.env.NEXT_PUBLIC_SITE_URL;
   return {
     title,
@@ -49,7 +50,7 @@ export default async function EditorialRoute({ params, searchParams }: RouteProp
   if (segments[0] === "equipo" && segments[1] && segments.length === 2) {
     const author = authorData.authors.find((item) => item.slug === segments[1]);
     if (!author) notFound();
-    notFound();
+    return <AuthorPage author={author} />;
   }
   if (categoryByPath.has(pathname)) return <CategoryPage pathname={pathname} />;
   if (pathname === "/noticias") return <NewsPage />;

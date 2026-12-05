@@ -5,6 +5,7 @@ import type { Page } from "@playwright/test";
 
 const root = process.cwd();
 const articles = JSON.parse(fs.readFileSync(path.join(root, "content/articles.json"), "utf8")) as Array<{ id: string; route: string; title: string }>;
+const authors = JSON.parse(fs.readFileSync(path.join(root, "content/authors.json"), "utf8")).authors as Array<{ id: string; slug: string; name: string; articleIds: string[] }>;
 const routes = JSON.parse(fs.readFileSync(path.join(root, "content/routes.json"), "utf8")) as Array<{ path: string; title: string }>;
 const visit = (page: Page, url: string) => page.goto(url, { waitUntil: "domcontentloaded" });
 const waitForHydration = (page: Page) => page.waitForLoadState("load");
@@ -38,6 +39,21 @@ test("los doce artículos conservan título y página editorial", async ({ page 
     expect(response?.status(), article.id).toBe(200);
     await expect(page.locator("main#main h1")).toHaveText(article.title);
     await expect(page.getByTestId("article-body")).toBeVisible();
+  }
+});
+
+test("equipo y perfiles muestran el reparto aprobado de artículos", async ({ page }) => {
+  const response = await visit(page, "/equipo");
+  expect(response?.status()).toBe(200);
+  await expect(page.locator(".team-card")).toHaveCount(4);
+  await expect(page.locator(".team-card__articles li")).toHaveCount(12);
+  await expect(page.getByText(/falta confirmar el consentimiento individual/i)).toBeVisible();
+
+  for (const author of authors) {
+    const profileResponse = await visit(page, `/equipo/${author.slug}`);
+    expect(profileResponse?.status(), author.slug).toBe(200);
+    await expect(page.locator("main#main h1")).toHaveText(author.name);
+    await expect(page.locator(".author-articles__list .article-card")).toHaveCount(author.articleIds.length);
   }
 });
 
