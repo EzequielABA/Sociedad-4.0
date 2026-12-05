@@ -31,6 +31,8 @@ Los cinco enlaces antes pendientes se localizaron. Los registros src-018, src-02
 
 ## Actualización V4 (4 de diciembre de 2026)
 
+Esta sección es un registro histórico; la actualización V5 posterior contiene el resultado vigente.
+
 ### Disponibilidad de las 81 referencias
 
 Se realizó una comprobación GET de las 81 filas bibliográficas, agrupadas por URL exacta para evitar llamadas duplicadas: 72 URL únicas. El informe local por URL está en `assets-review/source-link-audit.json` (excluido de Git). El método sigue redirecciones y captura el código HTTP y, para HTML, `<title>` y `<h1>`; no comprueba que cada publicación respalde todas las afirmaciones de los artículos.
@@ -53,6 +55,19 @@ El resultado actualiza la comprobación de disponibilidad, no transforma los 81 
 
 También se completó el título bibliográfico de src-076 y src-078 desde los encabezados/títulos de sus páginas. El nombre de src-068 se corrigió para que corresponda a la publicación enlazada.
 
-### Lo que sigue pendiente
+### Pendiente al cierre de V4
 
-La comprobación de los 72 URL es de disponibilidad y metadatos. Aún se debe revisar la relación entre el contenido y las afirmaciones para los registros no incluidos en los contrastes anteriores, y reintentar manualmente los 16 sitios con HTTP 403 y src-044.
+La comprobación de V4 medía disponibilidad y metadatos. V5 reintentó la auditoría y contrastó las referencias sin acceso directo con fuentes oficiales alternativas; sigue pendiente la revisión exhaustiva de las afirmaciones y cifras citadas en los artículos.
+
+## Actualización V5 (4 de diciembre de 2026)
+
+Se repitió la consulta de disponibilidad de las 72 URL únicas que agrupan los 81 registros:
+
+- 53 URL respondieron con HTTP 2xx.
+- 16 respondieron con HTTP 403; la mayoría presenta protección anti-bot. Esto no se tomó como prueba de enlace roto.
+- 3 URL de UNESCO fallaron por conexión en esta ejecución.
+- No se observaron respuestas 404.
+
+Las 19 URL sin acceso directo se cotejaron con fichas o publicaciones institucionales alternativas. Las evidencias alternativas y la fecha de revisión (4 de diciembre, hora local de Santo Domingo) están asociadas a cada registro en `content/sources.json`; se conservaron sus URLs originales. La ficha visible ahora informa “Ficha bibliográfica cotejada” y muestra el resultado de acceso de cada enlace.
+
+El cotejo confirma identidad bibliográfica (institución, título y pertinencia temática) y disponibilidad o procedencia de la referencia. **No certifica de forma exhaustiva las 81 afirmaciones ni todos los valores de las visualizaciones.** Los datos numéricos requieren revisión claim-by-claim; las notas V4 anteriores sobre BID, MAP, RD Inteligente, CEPAL y UNCTAD conservan su alcance específico.

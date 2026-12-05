@@ -41,6 +41,12 @@ Las 20 fichas (8 noticias y 12 curiosidades) tienen un WebP en su destino corres
 
 ## Pruebas
 
-Pendientes de registrar al terminar las ejecuciones de validación, lint, tipos, pruebas unitarias, build y navegador.
+En la revisión del 4 de diciembre de 2026 pasaron la validación de contenido, TypeScript, ESLint completo y las 6 pruebas unitarias. El renderizado Markdown estático confirmó los 8 IDs de encabezado, los 7 vínculos académicos internos y los 12 enlaces a artículos del índice. No se ejecutaron build ni E2E del navegador en esta actualización; la comprobación HTTP local fue denegada por los permisos de sockets del entorno.
 
 La página de preview permanece en `http://localhost:3000/videos`. No se publicó ni desplegó el proyecto.
+
+## Actualización de fuentes e índice — 4 de diciembre de 2026
+
+Se actualizaron las 81 fichas bibliográficas tras consultar sus 72 URL únicas: 53 dieron HTTP 2xx, 16 respondieron 403 y 3 URL de UNESCO fallaron por conexión. Los bloqueos y errores de red se cotejaron con referencias institucionales alternativas y se enlazó esa evidencia en cada registro afectado. La etiqueta “Ficha bibliográfica cotejada” indica que se comprobó institución, título y tema; no afirma que se hayan verificado exhaustivamente todas las cifras de los artículos. Detalle: [Auditoría de enlaces](AUDITORIA-ENLACES.md).
+
+En “Sobre el proyecto”, los ocho enlaces de “En esta página” comparten ahora anclajes ASCII explícitos con el índice lateral. El índice general enlaza los 12 artículos, las secciones multimedia y las secciones académicas. Se corrigió el nombre citado del documento para eliminar “(2)”; el PDF no está incluido en el repositorio.

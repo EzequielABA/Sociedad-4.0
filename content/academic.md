@@ -14,7 +14,7 @@ Docente: Alexis Batista
 
 Cuatrimestre: C3-2026
 ## 02. Temas seleccionados
-Los temas centrales corresponden a los números 2 y 7 del documento de instrucciones del proyecto final. TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO (2).pdf
+Los temas centrales corresponden a los números 2 y 7 del documento de instrucciones del proyecto final. TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO.pdf
 
 
 Tema 2: La desigualdad social de las riquezas y el desarrollo de la democracia y el socialismo en el mundo de hoy.
@@ -47,35 +47,46 @@ Analizar el impacto de la revolución tecnológica y la inteligencia artificial 
 6. Reflexionar sobre la importancia de garantizar un acceso equitativo y responsable a las nuevas tecnologías.
 7. Utilizar herramientas digitales y fuentes confiables para comunicar los resultados de la investigación de manera clara, creativa y profesional.
 ## 07. Índice general
-El índice estará integrado en la revista mediante navegación interactiva.
-En esta edición.
-01 / REVOLUCIÓN TECNOLÓGICA
-El futuro no será igual para todos.
-De la máquina de vapor a la inteligencia artificial.
-Tu trabajo frente a un algoritmo.
-El precio de estar desconectado.
-02 / ECONOMÍA Y PODER
-La riqueza tiene nuevos dueños.
-El negocio de controlar el futuro.
-Democracia en manos de algoritmos.
-Capitalismo y socialismo: la batalla por la igualdad.
-03 / EDUCACIÓN Y DESARROLLO
-El privilegio de aprender con inteligencia artificial.
-República Dominicana ante la revolución digital.
-América Latina: ¿participante o espectadora del futuro?
-04 / OPINIÓN
-La tecnología no garantiza la igualdad.
-05 / CONTENIDO MULTIMEDIA
-Lo último: noticias de actualidad.
-¿Sabías que? Curiosidades históricas.
-En video: documentales y reportajes.
-Explorador de datos y recursos interactivos.
-06 / INFORMACIÓN ACADÉMICA
-Presentación e introducción.
-Objetivos de la investigación.
-Equipo editorial.
-Conclusión general.
-Fuentes bibliográficas.
+
+### 01 · Revolución tecnológica
+- [El futuro no será igual para todos](/articulos/el-futuro-no-sera-igual-para-todos)
+- [De la máquina de vapor a la inteligencia artificial](/articulos/de-la-maquina-de-vapor-a-la-inteligencia-artificial)
+- [Tu trabajo frente a un algoritmo](/articulos/tu-trabajo-frente-a-un-algoritmo)
+- [El precio de estar desconectado](/articulos/el-precio-de-estar-desconectado)
+- [Explorar la sección de tecnología](/tecnologia)
+
+### 02 · Economía, poder y democracia
+- [La riqueza tiene nuevos dueños](/articulos/la-riqueza-tiene-nuevos-duenos)
+- [El negocio de controlar el futuro](/articulos/el-negocio-de-controlar-el-futuro)
+- [Democracia en manos de algoritmos](/articulos/democracia-en-manos-de-algoritmos)
+- [Capitalismo y socialismo: la batalla por la igualdad](/articulos/capitalismo-y-socialismo)
+- [Explorar economía](/economia) · [Explorar democracia](/democracia)
+
+### 03 · Educación y desarrollo
+- [El privilegio de aprender con inteligencia artificial](/articulos/el-privilegio-de-aprender-con-inteligencia-artificial)
+- [República Dominicana ante la revolución digital](/articulos/republica-dominicana-ante-la-revolucion-digital)
+- [América Latina: ¿participante o espectadora del futuro?](/articulos/america-latina-y-el-futuro-tecnologico)
+- [Explorar educación](/educacion) · [República Dominicana](/republica-dominicana) · [América Latina](/america-latina)
+
+### 04 · Opinión
+- [La tecnología no garantiza la igualdad](/articulos/la-tecnologia-no-garantiza-la-igualdad)
+- [Leer la sección de opinión](/opinion)
+
+### 05 · Contenido multimedia
+- [Noticias de actualidad](/noticias)
+- [Curiosidades históricas](/curiosidades)
+- [Videos y reportajes](/videos)
+- [Datos y visualizaciones](/datos)
+
+### 06 · Información académica
+- [Temas seleccionados](#02-temas-seleccionados)
+- [Introducción general](#03-introduccion-general)
+- [Justificación](#04-justificacion)
+- [Objetivo general](#05-objetivo-general)
+- [Objetivos específicos](#06-objetivos-especificos)
+- [Metodología de investigación](#08-metodologia-de-investigacion)
+- [Conclusión general](#09-conclusion-general)
+- [Equipo editorial](/equipo) · [Fuentes bibliográficas](/fuentes)
 ## 08. Metodología de investigación
 Para la elaboración de Sociedad 4.0 se emplea una metodología de investigación documental, basada en la recopilación, comparación y análisis de información procedente de organismos internacionales, instituciones gubernamentales, publicaciones académicas y medios de comunicación.
 

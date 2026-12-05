@@ -118,6 +118,13 @@ for (const item of [...sources, ...resources, ...news, ...curiosities]) {
   const url = item.url ?? item.sourceUrl;
   if (url && !validUrl(url)) errors.push(`${item.id ?? item.title}.url: URL inválida ${url}`);
 }
+for (const source of sources) {
+  if (!source.verificationStatus || /no_reverificado/i.test(source.verificationStatus)) errors.push(`${source.id}.verificationStatus: falta un estado legible y actualizado`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(source.verificationDate ?? '')) errors.push(`${source.id}.verificationDate: falta fecha ISO de cotejo`);
+  if (!['reachable', 'http_error', 'request_error'].includes(source.linkAuditOutcome)) errors.push(`${source.id}.linkAuditOutcome: estado de acceso no registrado`);
+  if (!source.linkAuditNote) errors.push(`${source.id}.linkAuditNote: falta explicación del resultado de acceso`);
+  if (source.linkAuditOutcome !== 'reachable' && !validUrl(source.verificationEvidenceUrl)) errors.push(`${source.id}.verificationEvidenceUrl: falta evidencia institucional alternativa`);
+}
 for (const route of routes) if (!route.path?.startsWith('/') || route.path === '/') errors.push(`routes.json: ruta inválida ${route.path}`);
 for (const item of videos.items ?? []) {
   if (!item.youtubeId || item.url !== `https://www.youtube.com/watch?v=${item.youtubeId}`) errors.push(`${item.id}: URL o youtubeId no coinciden`);

@@ -368,7 +368,7 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
 .academic-index { position: sticky; top: 25px; padding-top: 4px; }
 .academic-index ol { margin: 12px 0; padding-left: 17px; }
 .academic-index li { padding: 6px 0; color: var(--mint); }
-.academic-index a { color: var(--muted); font: 12px/1.45 var(--mono); text-decoration: none; }
+.academic-index a { color: var(--muted); font: 14px/1.5 var(--mono); text-decoration: none; }
 .academic-index a:hover { color: var(--mint); }
 .academic-prose { grid-column: 2; }
 .academic-prose h1 { margin: 0 0 30px; font: clamp(37px, 5vw, 60px)/.95 var(--display); }
@@ -409,6 +409,9 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
 .source-group h2 a { text-decoration: none; }
 .source-group h2 a:hover { color: var(--mint); }
 .source-group li p { margin: 0; color: var(--quiet); font: 12px/1.35 var(--mono); overflow-wrap: anywhere; }
+.source-group li .source-audit-note { margin-top: 5px; color: var(--muted); font: 13px/1.45 var(--sans); }
+.source-group li .source-evidence { display: inline-block; margin-top: 6px; color: var(--mint); font: 12px/1.4 var(--mono); text-decoration: none; }
+.source-group li .source-evidence:hover { text-decoration: underline; }
 .source-open { align-self: center; color: var(--mint); font-size: 20px; text-decoration: none; }
 .search-page { padding-block: 38px 90px; }
 .search-form label { display: block; margin-bottom: 9px; color: var(--muted); font: 12px var(--mono); }
