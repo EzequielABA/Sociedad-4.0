@@ -13,9 +13,11 @@ export function ArticleCard({ article, cover, variant = "standard" }: { article:
             alt={cover?.alt ?? article.title}
             fill
             sizes={variant === "feature" ? "(max-width: 768px) 100vw, 65vw" : "(max-width: 768px) 42vw, 32vw"}
+            quality={90}
             priority={variant === "feature"}
           />
           <span className="article-card__image-label">{cover?.type === "editorial-illustration" ? "ILUSTRACIÓN EDITORIAL" : article.category}</span>
+          <span className="article-card__open" aria-hidden="true">Leer artículo ↗</span>
         </div>
       </Link>
       <div className="article-card__copy">

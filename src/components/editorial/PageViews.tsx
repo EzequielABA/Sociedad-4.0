@@ -24,7 +24,9 @@ const academicComponents: Components = {
 function CoverImage({ article, priority = false }: { article: ArticleView; priority?: boolean }) {
   const cover = getCover(article.coverImage);
   return <>
-    <div className="article-cover__image"><Image src={article.coverImage} alt={`${article.title} — ilustración editorial`} fill priority={priority} sizes="(max-width: 900px) 100vw, 760px" style={{ objectPosition: cover?.imagePosition ?? "center" }} /></div>
+    <a className="article-cover__link" href={article.coverImage} target="_blank" rel="noreferrer" aria-label={`Abrir imagen completa: ${article.title}`}>
+      <div className="article-cover__image"><Image src={article.coverImage} alt={`${article.title} — ilustración editorial`} fill priority={priority} quality={90} sizes="(max-width: 900px) 100vw, 760px" style={{ objectPosition: cover?.imagePosition ?? "center" }} /><span className="article-cover__open" aria-hidden="true">Ver imagen completa ↗</span></div>
+    </a>
     <figcaption className="cover-credit">{article.coverCredit ?? cover?.imageCredit ?? "Ilustración editorial."}{cover?.type === "editorial-illustration" && <span> · Ilustración editorial generada con IA.</span>}</figcaption>
   </>;
 }
@@ -42,7 +44,7 @@ export function HomePage() {
 
     <section className="home-hero page-shell" aria-labelledby="hero-title">
       <div className="home-hero__lead"><p className="eyebrow">REPORTAJE ESPECIAL <span>·</span> {hero.category}</p><h2 id="hero-title"><Link href={hero.route}>{hero.title}</Link></h2><p>{hero.subtitle}</p><Link className="button button--mint" href={hero.route}>Leer reportaje <span aria-hidden="true">↗</span></Link><div className="home-hero__byline">{hero.readingTimeMinutes} min de lectura <span>·</span> Autoría pendiente de confirmación</div></div>
-      <Link className="home-hero__image" href={hero.route} aria-label={`Leer reportaje: ${hero.title}`}><Image src={hero.coverImage} alt={`${hero.title} — ilustración editorial`} fill priority sizes="(max-width: 768px) 100vw, 66vw" style={{ objectPosition: getCover(hero.coverImage)?.imagePosition ?? "center" }} /><span className="home-hero__image-label">HISTORIA · TECNOLOGÍA · SOCIEDAD</span></Link>
+      <Link className="home-hero__image" href={hero.route} aria-label={`Leer reportaje: ${hero.title}`}><Image src={hero.coverImage} alt={`${hero.title} — ilustración editorial`} fill priority quality={90} sizes="(max-width: 768px) 100vw, 66vw" style={{ objectPosition: getCover(hero.coverImage)?.imagePosition ?? "center" }} /><span className="home-hero__image-label">HISTORIA · TECNOLOGÍA · SOCIEDAD</span><span className="home-hero__open" aria-hidden="true">Leer reportaje ↗</span></Link>
       <aside className="home-top-stories" aria-label="Historias seleccionadas"><div className="section-rule"><span>EN ESTA EDICIÓN</span><span>01—04</span></div>{top.map((article, index) => <article key={article.id}><span className="home-top-stories__number">0{index + 1}</span><div><p className="eyebrow">{article.category}</p><h3><Link href={article.route}>{article.title}</Link></h3><Link className="text-link" href={article.route}>Leer historia</Link></div></article>)}<Link className="home-top-stories__all" href="/tecnologia">Explorar todos los artículos <span aria-hidden="true">→</span></Link></aside>
     </section>
 
@@ -78,11 +80,13 @@ export function ArticlePage({ article }: { article: ArticleView }) {
   const articleCategory = categoryDefinitions.find((category) => category.mainArticleIds.includes(article.id)) ?? categoryDefinitions[0];
   const relatedIds = categoryDefinitions.flatMap((category) => category.mainArticleIds.includes(article.id) ? category.relatedArticleIds : []).slice(0, 3);
   const related = relatedIds.map(getArticleById).filter((item): item is ArticleView => item !== undefined && item.id !== article.id);
+  const relatedVideos = videos.items.filter((item: RawRecord) => Array.isArray(item.articleIds) && item.articleIds.includes(article.id));
   return <main id="main" className="article-page"><ArticleProgress /><div className="page-shell article-shell">
     <div className="article-crumb"><Link href={articleCategory.path}>{articleCategory.title}</Link><span aria-hidden="true">/</span><span>{article.edition ?? "Edición diciembre 2026"}</span></div>
     <header className="article-heading"><p className="eyebrow">{opinion ? "OPINIÓN EDITORIAL" : article.kicker ?? article.category}</p><h1>{article.title}</h1>{article.subtitle && <p className="article-dek">{article.subtitle}</p>}<div className="article-tags">{tags.map((tag: string) => <span key={tag}>{tag}</span>)}</div></header>
     <div className="article-cover-row"><figure className="article-cover"><CoverImage article={article} priority /></figure><aside className="article-byline"><div className="article-byline__label">{article.authorIds.length ? "AUTORÍA" : "CRÉDITO EDITORIAL"}</div>{article.authorIds.length ? article.authorIds.map((id: string) => { const author = authorData.authors.find((entry) => entry.id === id); return author ? <p key={id}>{author.name}</p> : null; }) : <p>Integrantes y responsabilidades pendientes de confirmación.</p>}<dl><div><dt>Edición</dt><dd>{article.publishedAt ? new Intl.DateTimeFormat("es-DO", { dateStyle: "long" }).format(new Date(`${article.publishedAt}T12:00:00`)) : "Diciembre de 2026"}</dd></div><div><dt>Lectura</dt><dd>{article.readingTimeMinutes} minutos</dd></div><div><dt>Tipo</dt><dd>{opinion ? "Opinión editorial" : article.type}</dd></div></dl><ShareButton title={article.title} /></aside></div>
     <div className="article-reading-grid"><aside className="article-reading-aside"><span className="eyebrow">SOCIEDAD 4.0</span><p>Una publicación de Historia Universal 101 · ITLA.</p><Link href="/fuentes">Fuentes de la edición →</Link></aside><ArticleBody article={article} /></div>
+    {relatedVideos.length > 0 && <section className="article-videos" aria-label="Videos relacionados"><div className="section-rule"><span>VIDEOS RELACIONADOS</span><Link href="/videos">Ver sección audiovisual →</Link></div>{relatedVideos.map((item: RawRecord) => <VideoFrame item={item} key={item.id} />)}</section>}
     {related.length > 0 && <section className="article-related"><div className="section-rule"><span>PARA SEGUIR LEYENDO</span><Link href={articleCategory.path}>Más en {articleCategory.title} →</Link></div><div>{related.map((item) => <ArticleCard key={item.id} article={item} cover={getCover(item.coverImage)} variant="compact" />)}</div></section>}
   </div></main>;
 }

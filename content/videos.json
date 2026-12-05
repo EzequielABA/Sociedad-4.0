@@ -10,8 +10,11 @@
       "youtubeId": "g7x1cBiK8aA",
       "url": "https://www.youtube.com/watch?v=g7x1cBiK8aA",
       "articleIds": [
+        "article-01",
+        "article-03",
         "article-04",
-        "article-06"
+        "article-06",
+        "article-12"
       ],
       "selectionStatus": "aprobado_por_usuario",
       "embedPlaybackStatus": "reproduccion_verificada_en_navegador"
