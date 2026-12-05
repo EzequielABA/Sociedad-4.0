@@ -46,13 +46,14 @@ test("equipo y perfiles muestran el reparto aprobado de artículos", async ({ pa
   const response = await visit(page, "/equipo");
   expect(response?.status()).toBe(200);
   await expect(page.locator(".team-card")).toHaveCount(4);
+  await expect(page.locator(".team-card__portrait img")).toHaveCount(4);
   await expect(page.locator(".team-card__articles li")).toHaveCount(12);
-  await expect(page.getByText(/falta confirmar el consentimiento individual/i)).toBeVisible();
 
   for (const author of authors) {
     const profileResponse = await visit(page, `/equipo/${author.slug}`);
     expect(profileResponse?.status(), author.slug).toBe(200);
     await expect(page.locator("main#main h1")).toHaveText(author.name);
+    await expect(page.locator(".author-profile__portrait img")).toHaveCount(1);
     await expect(page.locator(".author-articles__list .article-card")).toHaveCount(author.articleIds.length);
   }
 });

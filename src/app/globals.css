@@ -379,7 +379,7 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
 .team-card__articles a { color: var(--text); font: 14px/1.35 var(--serif); text-decoration: none; }
 .team-card__articles a:hover { color: var(--mint); }
 .team-consent-note { margin: 20px 0 0; color: var(--muted); font: 14px/1.5 var(--serif); }
-.author-profile { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 35px; align-items: start; padding-block: 36px 44px; }
+.author-profile { display: grid; grid-template-columns: minmax(140px, 190px) 1fr; gap: 35px; align-items: start; padding-block: 36px 44px; }
 .author-profile__copy { max-width: 760px; }
 .author-profile__copy ul { padding-left: 19px; color: var(--muted); font: 18px/1.55 var(--serif); }
 .author-profile__copy li { padding-block: 3px; }

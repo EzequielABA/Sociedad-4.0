@@ -36,7 +36,7 @@ Las 20 fichas (8 noticias y 12 curiosidades) tienen un WebP en su destino corres
 
 - Se revisaron los seis recursos gráficos y se aprobaron **para la vista previa local**. La aprobación final de marca por parte del grupo queda pendiente.
 - Se aumentó el cuerpo base a 18 px, se elevaron etiquetas pequeñas a 12 px y los avisos de reproducción a 14 px. La comprobación visual y de desbordamientos a tamaños de laptop y móvil forma parte de E2E.
-- La documentación académica ya incluye presentación, introducción, objetivos, índice, metodología y conclusión. El equipo entregó cuatro nombres y fotos; el reparto de los 12 artículos fue aprobado por Ezequiel y quedó equilibrado en tres por persona (2,587–2,613 palabras aproximadas). Las autorías y responsabilidades están registradas. Las fotos siguen fuera del sitio hasta confirmar el permiso individual de cada participante; las matrículas no se publican. La aprobación editorial completa del grupo sigue pendiente.
+- La documentación académica ya incluye presentación, introducción, objetivos, índice, metodología y conclusión. El equipo entregó cuatro nombres y fotos, y Ezequiel confirma que todos autorizaron su uso. El reparto de los 12 artículos quedó aprobado y equilibrado en tres por persona (2,587–2,613 palabras aproximadas). Las autorías y responsabilidades están registradas; las matrículas no se publican. La aprobación editorial completa del grupo sigue pendiente.
 - En `content/academic.md` queda la línea “Organización de las páginas web” al final, sin encabezado. Se conserva hasta que el grupo confirme si es contenido que debe incorporarse o un apunte de trabajo.
 
 ## Pruebas
