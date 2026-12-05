@@ -1,6 +1,67 @@
 {
-  "status": "pendiente_datos_reales_del_equipo",
-  "authors": [],
+  "status": "reparto_aprobado_fotos_pendientes_de_consentimiento",
+  "authors": [
+    {
+      "id": "author-ezequiel",
+      "slug": "ezequiel-abad-de-la-cruz",
+      "name": "Ezequiel Abad de la Cruz",
+      "photo": null,
+      "photoConsentStatus": "pendiente_confirmacion",
+      "career": "Desarrollo de Software",
+      "role": "Integrante del equipo editorial",
+      "articleIds": ["article-04", "article-06", "article-10"],
+      "responsibilities": [
+        "Brecha digital y acceso a la tecnología",
+        "Concentración del poder tecnológico",
+        "Transformación digital de República Dominicana"
+      ]
+    },
+    {
+      "id": "author-freddy",
+      "slug": "freddy-alexander-antigua-ventura",
+      "name": "Freddy Alexander Antigua Ventura",
+      "photo": null,
+      "photoConsentStatus": "pendiente_confirmacion",
+      "career": "Desarrollo de Software",
+      "role": "Integrante del equipo editorial",
+      "articleIds": ["article-03", "article-05", "article-11"],
+      "responsibilities": [
+        "Trabajo y automatización algorítmica",
+        "Distribución de la riqueza y poder económico",
+        "Desarrollo tecnológico de América Latina"
+      ]
+    },
+    {
+      "id": "author-oscar",
+      "slug": "oscar-david-eduardo-hungria",
+      "name": "Óscar David Eduardo Hungria",
+      "photo": null,
+      "photoConsentStatus": "pendiente_confirmacion",
+      "career": "Desarrollo de Software",
+      "role": "Integrante del equipo editorial",
+      "articleIds": ["article-02", "article-07", "article-09"],
+      "responsibilities": [
+        "Historia de las revoluciones tecnológicas",
+        "Algoritmos, información y democracia",
+        "Inteligencia artificial y desigualdad educativa"
+      ]
+    },
+    {
+      "id": "author-elixander",
+      "slug": "elixander-antonio-gomez-cuello",
+      "name": "Elixander Antonio Gomez Cuello",
+      "photo": null,
+      "photoConsentStatus": "pendiente_confirmacion",
+      "career": "Desarrollo de Software",
+      "role": "Integrante del equipo editorial",
+      "articleIds": ["article-01", "article-08", "article-12"],
+      "responsibilities": [
+        "Desigualdad social ante la transformación tecnológica",
+        "Sistemas económicos e igualdad",
+        "Tecnología y justicia social"
+      ]
+    }
+  ],
   "requiredFields": [
     "name",
     "photo",

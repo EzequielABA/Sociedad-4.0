@@ -41,7 +41,7 @@ npm run test:e2e
 
 ## Estado editorial
 
-La app incluye las rutas de `content/routes.json`, 12 artículos, 8 noticias, 12 curiosidades, 9 videos, 1 podcast, 3 recursos institucionales, 6 interactivos, 44 figuras y 81 referencias bibliográficas. Las cifras y referencias conservan sus estados de verificación originales. Los datos reales del equipo aún no se han recibido y la página correspondiente lo indica.
+La app incluye las rutas de `content/routes.json`, 12 artículos, 8 noticias, 12 curiosidades, 9 videos, 1 podcast, 3 recursos institucionales, 6 interactivos, 44 figuras y 81 referencias bibliográficas. Las cifras y referencias conservan sus estados de verificación originales. Los cuatro integrantes y sus artículos asignados están registrados; sus fotografías esperan autorización individual.
 
 Las 20 imágenes documentales se descargaron, inspeccionaron visualmente y prepararon como WebP. Cada crédito muestra autor, pie, ficha y archivo original, licencia y nota de transformación. La revisión de vigencia de licencias y derechos de terceros sigue pendiente; las imágenes son contextuales y no acreditan los hechos noticiosos. La marca también es provisional.
 

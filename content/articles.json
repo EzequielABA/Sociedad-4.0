@@ -15,7 +15,9 @@
       "economía",
       "empleo"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-elixander"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -53,7 +55,9 @@
       "tecnología",
       "inteligencia artificial"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-oscar"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -96,7 +100,9 @@
       "desigualdad",
       "economía"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-freddy"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -134,7 +140,9 @@
       "IA",
       "conectividad"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-ezequiel"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -175,7 +183,9 @@
       "capitalismo",
       "tecnología"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-freddy"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -218,7 +228,9 @@
       "inversión",
       "competencia"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-ezequiel"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -262,7 +274,9 @@
       "desinformación",
       "libertad"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-oscar"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -306,7 +320,9 @@
       "economía",
       "desigualdad"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-elixander"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -351,7 +367,9 @@
       "desigualdad",
       "brecha digital"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-oscar"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -397,7 +415,9 @@
       "brecha digital",
       "innovación"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-ezequiel"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -443,7 +463,9 @@
       "economía",
       "innovación"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-freddy"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",
@@ -488,7 +510,9 @@
       "sociedad",
       "tecnología"
     ],
-    "authorIds": [],
+    "authorIds": [
+      "author-elixander"
+    ],
     "authorStatus": "pendiente",
     "publishedAt": null,
     "edition": "2026-12",

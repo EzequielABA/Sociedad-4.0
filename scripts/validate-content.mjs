@@ -76,6 +76,28 @@ for (const article of articles) {
     else if (!normalized(markdown).includes(normalized(chart.placementAnchor))) errors.push(`${article.id}/${chartId}.placementAnchor: no aparece en ${article.bodyFile}`);
   }
 }
+for (const author of authors) {
+  if (!author.name || !author.slug || !Array.isArray(author.articleIds) || !Array.isArray(author.responsibilities)) {
+    errors.push(`${author.id ?? 'authors.json'}: faltan nombre, slug, artículos o responsabilidades`);
+    continue;
+  }
+  for (const articleId of author.articleIds) {
+    const article = articleById.get(articleId);
+    if (!article) errors.push(`${author.id}.articleIds: ${articleId} no existe`);
+    else if (!(article.authorIds ?? []).includes(author.id)) errors.push(`${author.id}.articleIds: ${articleId} no lo registra como autor`);
+  }
+  if (author.photoConsentStatus === 'consentimiento_confirmado') {
+    if (!author.photo || !exists(path.join('public', author.photo).replaceAll('\\', '/'))) errors.push(`${author.id}.photo: consentimiento confirmado pero falta el archivo local`);
+  } else if (author.photo) {
+    errors.push(`${author.id}.photo: no debe exponerse una foto sin consentimiento confirmado`);
+  }
+}
+for (const article of articles) {
+  for (const authorId of article.authorIds ?? []) {
+    const author = authors.find((item) => item.id === authorId);
+    if (author && !(author.articleIds ?? []).includes(article.id)) errors.push(`${article.id}.authorIds: falta relación inversa en ${authorId}.articleIds`);
+  }
+}
 for (const chart of charts) {
   if (!articleById.has(chart.articleId)) errors.push(`${chart.id}.articleId: ${chart.articleId} no existe`);
   else if (!(articleById.get(chart.articleId).chartIds ?? []).includes(chart.id)) errors.push(`${chart.id}: falta en ${chart.articleId}.chartIds`);
@@ -142,5 +164,6 @@ if (errors.length) {
   process.exitCode = 1;
 } else {
   console.log(`Validación correcta: 12 artículos, 8 noticias, 12 curiosidades, ${videos.items.length} videos, 44 visualizaciones, 81 referencias, 17 rutas y 20 fichas documentales.`);
-  console.log(`Autorías confirmadas: ${authors.length}. Estado: pendiente de datos reales del equipo.`);
+  const pendingPhotos = authors.filter((author) => author.photoConsentStatus !== 'consentimiento_confirmado').length;
+  console.log(`Integrantes registrados: ${authors.length}. Fotos con consentimiento pendiente: ${pendingPhotos}.`);
 }
