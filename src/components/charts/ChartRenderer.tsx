@@ -110,6 +110,9 @@ export function ChartRenderer({ chart, sourceRecords = [] }: { chart: Chart; sou
       {accessibleTable(chart, data)}
       <figcaption>
         {chart.unit && <span>Unidad: {chart.unit}. </span>}{chart.period && <span>Período: {chart.period}. </span>}{chart.note && <span>{chart.note} </span>}
+        {chart.verificationStatus && <span className="chart-audit-status">Revisión ({chart.verificationDate ?? "sin fecha"}): {chart.verificationStatus}. </span>}
+        {chart.verificationNote && <span>{chart.verificationNote} </span>}
+        {chart.verificationEvidenceUrl && <span><a href={chart.verificationEvidenceUrl} target="_blank" rel="noreferrer">Abrir evidencia del cotejo ↗</a>. </span>}
         {sources.map((source) => <span key={source.id}>Fuente: <a href={source.url} target="_blank" rel="noreferrer">{source.urlLabel ?? source.title}</a> · {source.verificationStatus ?? "estado de verificación pendiente"}. </span>)}
         {chart.dataOrigin && <span>Procedencia editorial: {chart.dataOrigin}.</span>}
       </figcaption>

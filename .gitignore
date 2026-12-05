@@ -1,6 +1,9 @@
 references/
 node_modules/
 .next/
+/build-verification/
+/build-e2e/
+/build-local/
 out/
 .env*
 !.env.example

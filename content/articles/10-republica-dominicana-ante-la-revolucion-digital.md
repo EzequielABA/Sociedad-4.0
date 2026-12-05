@@ -52,25 +52,22 @@ Un teléfono inteligente permite realizar numerosas actividades digitales, pero 
 
 Por esta razón, la inclusión digital también debe contemplar el acceso a dispositivos adecuados y la formación especializada.
 La apuesta dominicana por la inteligencia artificial
-El 12 de octubre de 2023, el Gobierno dominicano presentó la Estrategia Nacional de Inteligencia Artificial (ENIA), una iniciativa orientada a impulsar la innovación, desarrollar el talento humano y modernizar los servicios públicos mediante estas tecnologías. Presidencia de la República Dominicana+1
-
-
-Esta estrategia representa un paso importante para posicionar al país dentro de la transformación tecnológica de América Latina y el Caribe.
+El 12 de octubre de 2023, el Gobierno dominicano presentó la Estrategia Nacional de Inteligencia Artificial (ENIA). La estrategia se organiza en cuatro pilares: Gobierno Inteligente, Talento Humano e Innovación, Hub de Datos y Escala Regional. [Presidencia de la República Dominicana](https://www.presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-lanzamiento-de-estrategia-nacional-de-inteligencia)
 ESTRATEGIA NACIONAL DE INTELIGENCIA ARTIFICIAL
 Una apuesta por el futuro.
 Gobierno inteligente
 
-Modernización de los servicios públicos.
-Talento humano
+Gobernanza y ética de IA, administración pública y alianzas público-privadas.
+Talento humano e innovación
 
-Formación de profesionales especializados en tecnología.
-Innovación
+Desarrollo de capacidades técnicas, talento humano e investigación e innovación.
+Hub de datos
 
-Impulso de la investigación y el desarrollo tecnológico.
-Competitividad
+Infraestructura para procesar, almacenar y analizar datos, con soberanía tecnológica.
+Escala regional
 
-Posicionamiento del país en la economía digital regional.
-Objetivos resumidos de la estrategia presentada en octubre de 2023.
+Alianzas para desarrollar un ecosistema de IA en Centroamérica, el Caribe y América Latina.
+Resumen de los cuatro pilares de la estrategia presentada en octubre de 2023; describe objetivos, no resultados logrados.
 ¿Dónde estamos frente al resto de América Latina?
 El Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026, elaborado por la CEPAL y el Centro Nacional de Inteligencia Artificial de Chile, evalúa los ecosistemas tecnológicos de 20 países de la región.
 

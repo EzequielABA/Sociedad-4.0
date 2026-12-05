@@ -23,9 +23,12 @@
     "unit": "%",
     "period": 2026,
     "note": "Cifras aproximadas; población en millones. No calcular porcentajes más precisos a partir de cifras redondeadas.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
     "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "La fuente estima 76 % y 6,3 mil millones conectados en 2026; los 24 % y 2 mil millones desconectados son aproximados por redondeo.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
   },
   {
     "id": "viz-01-02",
@@ -46,9 +49,12 @@
     "unit": null,
     "period": 2025,
     "note": "Exposición no significa pérdida del empleo.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (OIT)",
     "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Una de cada cuatro personas ocupadas trabaja en una ocupación con algún grado de exposición a IA generativa; exposición no equivale a despido.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update"
   },
   {
     "id": "viz-01-03",
@@ -76,9 +82,12 @@
     "unit": "%",
     "period": 2025,
     "note": "Valores redondeados; 40 % intermedio por diferencia.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (WIR 2026)",
     "dataOrigin": "articles/01-el-futuro-no-sera-igual-para-todos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Participaciones mundiales de riqueza en 2025: 75 %, 23 % y 2 %; grupos de riqueza, no grupos de ingreso.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://wir2026.wid.world/www-site/uploads/2025/12/WIR26_teaching_slides-1.pdf#page=4"
   },
   {
     "id": "viz-02-01",
@@ -135,9 +144,11 @@
     "unit": null,
     "period": null,
     "note": "Primeros dos intervalos aproximados; cronología editorial, no serie estadística.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Hitos cotejados; intervalos históricos aproximados",
     "dataOrigin": "articles/02-de-la-maquina-de-vapor-a-la-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Cronología editorial, no serie estadística. Las franjas 1760–1840 y 1870–1914 son periodizaciones aproximadas; cada hito conserva sus fuentes enlazadas.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-03-01",
@@ -158,9 +169,12 @@
     "unit": null,
     "period": 2025,
     "note": "Exposición no significa despido.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (OIT)",
     "dataOrigin": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Una de cada cuatro personas ocupadas presenta algún grado de exposición a IA generativa; no representa pérdida de empleo.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update"
   },
   {
     "id": "viz-03-02",
@@ -188,9 +202,12 @@
     "unit": "%",
     "period": 2024,
     "note": "IA en general, no exclusivamente generativa.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (FMI)",
     "dataOrigin": "articles/03-tu-trabajo-frente-a-un-algoritmo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Estimación de empleos potencialmente afectados por IA en 2024: economías avanzadas, emergentes y países de ingreso bajo; no mide despidos observados.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379"
   },
   {
     "id": "viz-04-01",
@@ -216,9 +233,12 @@
     "unit": "%",
     "period": 2026,
     "note": "Estimaciones redondeadas.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
     "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Estimación mundial para 2026; porcentajes y población absoluta están redondeados.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
   },
   {
     "id": "viz-04-02",
@@ -243,9 +263,12 @@
     "unit": "%",
     "period": 2026,
     "note": "Diferencia de 19 puntos porcentuales.",
-    "verificationStatus": "values_checked_against_opened_official_source",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
     "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Uso de internet en 2026: residentes urbanos frente a población rural; diferencia reportada de 19 puntos porcentuales.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use-in-urban-and-rural-areas/"
   },
   {
     "id": "viz-04-03",
@@ -269,9 +292,12 @@
     "unit": "%",
     "period": 2026,
     "note": "Diferencia de 61 puntos porcentuales.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
     "dataOrigin": "articles/04-el-precio-de-estar-desconectado.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Uso de internet en 2026 por grupo de ingresos de los países: 93 % en ingresos altos y 32 % en ingresos bajos.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/"
   },
   {
     "id": "viz-05-01",
@@ -299,9 +325,12 @@
     "unit": "%",
     "period": 2025,
     "note": "Datos redondeados.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (WIR 2026)",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Participaciones mundiales de riqueza en 2025; porcentajes redondeados.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://wir2026.wid.world/www-site/uploads/2025/12/WIR26_teaching_slides-1.pdf#page=4"
   },
   {
     "id": "viz-05-02",
@@ -321,7 +350,7 @@
       },
       {
         "label": "40 % intermedio",
-        "income": 39,
+        "income": 38,
         "wealth": 23
       },
       {
@@ -332,8 +361,8 @@
     ],
     "unit": "%",
     "period": 2025,
-    "note": "Grupos intermedios calculados por diferencia.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "note": "Participaciones redondeadas del ingreso y la riqueza mundial en 2025. La distribución del ingreso suma 99 % por redondeo; no se normalizan los valores.",
+    "verificationStatus": "Cotejada con informe original (WIR 2026)",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
     "series": [
       {
@@ -345,7 +374,10 @@
         "label": "Riqueza"
       }
     ],
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Se corrigió ingreso del 40 % intermedio de 39 % a 38 %. Las participaciones de ingreso suman 99 % por redondeo; no se normalizaron.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://wir2026.wid.world/www-site/uploads/2025/12/WIR26_teaching_slides-1.pdf#page=4"
   },
   {
     "id": "viz-05-03",
@@ -363,17 +395,20 @@
         "unit": "empresas"
       },
       {
-        "label": "Gasto empresarial mundial en I+D",
+        "label": "I+D mundial en inteligencia artificial",
         "value": 40,
         "unit": "%"
       }
     ],
     "unit": null,
     "period": 2022,
-    "note": "Gasto empresarial mundial en investigación y desarrollo; informe de 2025.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "note": "La cifra de 2022 se refiere al gasto en I+D de inteligencia artificial, no a todo el I+D empresarial mundial.",
+    "verificationStatus": "Cotejada con informe primario (UNCTAD)",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Corrección de alcance: el 40 % corresponde a I+D mundial en inteligencia artificial en 2022, no al I+D empresarial de todos los sectores.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
   },
   {
     "id": "viz-05-04",
@@ -400,9 +435,12 @@
     "unit": "miles de millones de USD",
     "period": "2023–2033",
     "note": "Ambas cifras son estimaciones de tamaño de mercado basadas en diversos informes de investigación. El tamaño se refiere a ingresos por ventas de productos y servicios. 4,8 billones de USD = 4800 miles de millones; unas 25 veces el valor estimado para 2023. El dato de 2033 es una proyección, no un resultado observado.",
-    "verificationStatus": "Proyección revisada contra el capítulo oficial; cifra basada en estudios externos de mercado.",
+    "verificationStatus": "Cotejada con informe primario; cifras estimadas/proyectadas",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "UNCTAD reproduce una estimación de mercado de 2023 y la proyección para 2033 basada en estudios de mercado; no son ventas observadas ni una proyección estadística propia.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
   },
   {
     "id": "viz-06-01",
@@ -423,9 +461,12 @@
     "unit": "%",
     "period": 2025,
     "note": "Umbral mínimo; no mostrar 90 % como valor exacto.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (Stanford HAI)",
     "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "La formulación correcta es “más del 90 %” de los modelos notables de frontera producidos en 2025 por la industria; no un valor exacto de 90 %.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
   },
   {
     "id": "viz-06-02",
@@ -454,9 +495,12 @@
     "unit": "miles de millones de USD",
     "period": 2025,
     "note": "No incluye toda la inversión gubernamental; Europa es una región. EE. UU. aproximadamente 23 veces China.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (Stanford HAI)",
     "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Inversión privada en IA por área geográfica durante 2025; las cifras no cubren toda la inversión pública o indirecta.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
   },
   {
     "id": "viz-06-03",
@@ -492,9 +536,11 @@
     "unit": null,
     "period": null,
     "note": "Esquema editorial, no una medición de poder.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "La secuencia representa capas conceptuales del desarrollo de IA; no asigna cuotas de poder ni sustituye análisis de cada empresa o país.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-06-04",
@@ -507,16 +553,19 @@
     ],
     "data": [
       {
-        "label": "Economías emergentes: zonas de disponibilidad mencionadas",
+        "label": "Zonas de disponibilidad de nube pública aptas para IA en economías emergentes",
         "value": 17
       }
     ],
     "unit": "%",
     "period": 2026,
     "note": "No equivale al porcentaje de capacidad informática mundial.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente institucional (OCDE); estimación de disponibilidad",
     "dataOrigin": "articles/06-el-negocio-de-controlar-el-futuro.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "El 17 % refiere a zonas de disponibilidad de nube pública con cómputo apto para IA en economías emergentes; no es su cuota de capacidad informática.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.oecd.org/en/publications/oecd-digital-economy-and-society-outlook-2026_022ed474-en/full-report/powering-ai-progress-the-future-of-compute_b4007d1b.html"
   },
   {
     "id": "viz-07-01",
@@ -540,9 +589,12 @@
     "unit": "%",
     "period": 2023,
     "note": "Encuesta en 16 países; categorías no necesariamente excluyentes, no usar gráfico circular.",
-    "verificationStatus": "values_checked_against_opened_official_source",
+    "verificationStatus": "Cotejada con encuesta primaria UNESCO/Ipsos",
     "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Promedio de 16 países; cada persona podía seleccionar hasta dos respuestas, por lo que 56 % y 44 % no son partes excluyentes.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.unesco.org/sites/default/files/medias/fichiers/2023/11/unesco_ipsos_survey.pdf#page=11"
   },
   {
     "id": "viz-07-02",
@@ -576,9 +628,11 @@
     "unit": null,
     "period": null,
     "note": "Esquema conceptual simplificado; varía según plataforma.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Flujo simplificado de recomendación de contenido; los pasos varían según la plataforma y no describen un algoritmo único.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-07-03",
@@ -598,9 +652,12 @@
     "unit": "%",
     "period": 2023,
     "note": "Internautas encuestados en 16 países; no población mundial.",
-    "verificationStatus": "values_checked_against_opened_official_source",
+    "verificationStatus": "Cotejada con encuesta UNESCO/Ipsos",
     "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "El 85 % expresa preocupación por la influencia de la desinformación en 8 000+ personas encuestadas en 16 países; no es una medida de impacto electoral observado.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.unesco.org/en/articles/online-disinformation-unesco-unveils-action-plan-regulate-social-media-platforms"
   },
   {
     "id": "viz-07-04",
@@ -630,9 +687,11 @@
     "unit": null,
     "period": null,
     "note": "Síntesis editorial.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/07-democracia-en-manos-de-algoritmos.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Principios normativos propuestos para una democracia digital; no son resultados de encuesta ni un marco legal vigente.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-08-01",
@@ -674,9 +733,11 @@
     "unit": null,
     "period": null,
     "note": "Cronología editorial; referencias generales del artículo.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Hitos cotejados; períodos históricos aproximados",
     "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Cronología editorial. La Guerra Fría se presenta como un intervalo de referencia; la descripción distingue la Revolución rusa del posterior establecimiento de la URSS.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-08-02",
@@ -713,9 +774,11 @@
     "unit": null,
     "period": null,
     "note": "Comparación conceptual; resultados dependen de instituciones y aplicación.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Comparación conceptual; no es una medición",
     "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Resume rasgos teóricos generales. Los resultados dependen de instituciones, políticas y variantes históricas de cada sistema.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-08-03",
@@ -739,9 +802,12 @@
     "unit": "%",
     "period": 2021,
     "note": "Datos principalmente de 2021, publicación 2025. Diferencia promedio 16 puntos porcentuales; no comparación entre sistemas económicos.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (OCDE)",
     "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Promedios OCDE: pobreza relativa de 27 % antes y 11 % después de impuestos y transferencias; datos de 2021 y línea del 50 % de la mediana nacional.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/poverty-and-inequality_5f7b56a0.html"
   },
   {
     "id": "viz-08-04",
@@ -765,9 +831,12 @@
     "unit": "%",
     "period": "Informe 2024–26",
     "note": "No equivale a cobertura integral; no inferir el año de medición a partir del título del informe.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (OIT)",
     "dataOrigin": "articles/08-capitalismo-y-socialismo.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "El indicador cuenta a quienes reciben al menos una prestación de protección social; cobertura de una prestación no implica protección integral.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://webapps.ilo.org/static/english/reports/flagship/world_social_protection_report_2024-26/Chapter%2003.html"
   },
   {
     "id": "viz-09-01",
@@ -797,9 +866,11 @@
     "unit": null,
     "period": null,
     "note": "Síntesis editorial.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Posibles usos educativos de herramientas digitales; no afirma que todos los estudiantes obtengan esos beneficios.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-09-02",
@@ -827,9 +898,12 @@
     "unit": "%",
     "period": "Publicado en 2023",
     "note": "Datos históricos del informe, no situación actual.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con informe original (UNESCO GEM)",
     "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "40 %, 50 % y 65 % son cifras globales históricas reproducidas por el informe de 2023; no describen la conectividad escolar actual.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://gem-report-2023.unesco.org/es/tecnologia-en-la-educacion/"
   },
   {
     "id": "viz-09-03",
@@ -857,9 +931,12 @@
     "unit": "% de variación relativa",
     "period": 2025,
     "note": "Comparación con grupo de control en experimento de matemáticas; no generalizar. Eje con cero y valores negativos.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con estudio experimental publicado",
     "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Ensayo de matemáticas en una escuela secundaria de Turquía: variaciones relativas frente al control en práctica asistida y examen sin IA; no generalizar a toda la educación.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
   },
   {
     "id": "viz-09-04",
@@ -880,9 +957,12 @@
     "unit": "%",
     "period": 2023,
     "note": "Límite superior, no valor exacto; encuesta de más de 450 instituciones.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con encuesta primaria (UNESCO)",
     "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Menos del 10 % en una encuesta de algo más de 450 instituciones, realizada en mayo de 2023; no representa la situación actual.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.unesco.org/en/articles/unesco-survey-less-10-schools-and-universities-have-formal-guidance-ai"
   },
   {
     "id": "viz-09-05",
@@ -912,9 +992,11 @@
     "unit": null,
     "period": null,
     "note": "Síntesis editorial.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/09-el-privilegio-de-aprender-con-inteligencia-artificial.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Recomendaciones para equidad educativa; no son indicadores ni programas implementados.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-10-01",
@@ -938,9 +1020,12 @@
     "unit": "%",
     "period": 2024,
     "note": "ENHOGAR, población de cinco años o más.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (ONE)",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "ENHOGAR-2024: población de 5 años o más que usó internet en los tres meses previos a la encuesta.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.one.gob.do/media/3njbmpu5/informe-general-enhogar-2024.pdf#page=111"
   },
   {
     "id": "viz-10-02",
@@ -972,9 +1057,12 @@
     "unit": "%",
     "period": 2024,
     "note": "Cuadro 68; diferencia 8.6 puntos porcentuales.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (ONE)",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Cuadro 68: estratos geográficos, personas de 5 años o más y uso de internet en los tres meses previos a la encuesta.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.one.gob.do/media/3njbmpu5/informe-general-enhogar-2024.pdf#page=112"
   },
   {
     "id": "viz-10-03",
@@ -1002,9 +1090,12 @@
     "unit": "%",
     "period": 2024,
     "note": "Uso durante los tres meses anteriores a la encuesta; población de cinco años o más. Categorías no excluyentes.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (ONE)",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "ENHOGAR-2024: uso de celular, internet y computadora/tableta durante los tres meses anteriores; población de 5 años o más, categorías no excluyentes.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.one.gob.do/media/3njbmpu5/informe-general-enhogar-2024.pdf#page=133"
   },
   {
     "id": "viz-10-04",
@@ -1018,27 +1109,30 @@
     "data": [
       {
         "label": "Gobierno inteligente",
-        "description": "Modernización de los servicios públicos."
+        "description": "Gobernanza y ética de IA, administración pública y alianzas público-privadas."
       },
       {
-        "label": "Talento humano",
-        "description": "Formación de profesionales especializados en tecnología."
+        "label": "Talento humano e innovación",
+        "description": "Desarrollo de capacidades técnicas, talento humano, innovación e investigación."
       },
       {
-        "label": "Innovación",
-        "description": "Impulso de la investigación y el desarrollo tecnológico."
+        "label": "Hub de datos",
+        "description": "Infraestructura para procesar, almacenar y analizar datos, con soberanía tecnológica."
       },
       {
-        "label": "Competitividad",
-        "description": "Posicionamiento del país en la economía digital regional."
+        "label": "Escala regional",
+        "description": "Alianzas para desarrollar un ecosistema de IA en Centroamérica, el Caribe y América Latina."
       }
     ],
     "unit": null,
     "period": null,
-    "note": "Objetivos resumidos de la estrategia presentada en octubre de 2023.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "note": "Resumen editorial de los cuatro pilares de la Estrategia Nacional de Inteligencia Artificial presentada en 2023; describe objetivos, no resultados logrados.",
+    "verificationStatus": "Resumen cotejado con estrategia oficial; no es una medición",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Se corrigieron las tarjetas para reflejar los cuatro pilares oficiales: Gobierno Inteligente, Talento Humano e Innovación, Hub de Datos y Escala Regional.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.presidencia.gob.do/noticias/presidente-luis-abinader-encabeza-lanzamiento-de-estrategia-nacional-de-inteligencia"
   },
   {
     "id": "viz-10-05",
@@ -1067,15 +1161,18 @@
     ],
     "unit": "puntos sobre 100",
     "period": 2026,
-    "note": "No porcentajes de adopción. Puntuaciones detalladas contrastadas mediante publicaciones secundarias según nota original; verificar fuente exacta.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "note": "ILIA 2026: puntajes de las dimensiones de República Dominicana en escala de 0 a 100; no son porcentajes de adopción.",
+    "verificationStatus": "Cotejada con fuente primaria (CEPAL/CENIA ILIA 2026)",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
     "summary": {
       "rank": 10,
       "countries": 20,
       "overallScore": 45.1
     },
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Puntajes de dimensiones sobre 100 para República Dominicana; no son tasas porcentuales de adopción.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=22"
   },
   {
     "id": "viz-10-06",
@@ -1109,9 +1206,11 @@
     "unit": null,
     "period": null,
     "note": "Síntesis editorial; no representa objetivos alcanzados.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Síntesis editorial; no es una medición",
     "dataOrigin": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Desafíos propuestos para el país; no se presentan como metas oficiales o resultados alcanzados.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-11-01",
@@ -1137,7 +1236,7 @@
       {
         "rank": 3,
         "label": "Uruguay",
-        "value": 67.0
+        "value": 67
       },
       {
         "rank": 4,
@@ -1147,7 +1246,7 @@
       {
         "rank": 5,
         "label": "Costa Rica",
-        "value": 56.0
+        "value": 56
       },
       {
         "rank": 6,
@@ -1162,7 +1261,7 @@
       {
         "rank": 8,
         "label": "México",
-        "value": 52.0
+        "value": 52
       },
       {
         "rank": 9,
@@ -1207,7 +1306,7 @@
       {
         "rank": 17,
         "label": "Guatemala",
-        "value": 29.0
+        "value": 29
       },
       {
         "rank": 18,
@@ -1228,9 +1327,12 @@
     "unit": "puntos sobre 100",
     "period": 2026,
     "note": "Puntuaciones reproducidas por Bloomberg Línea el 22 de octubre de 2026. No porcentaje de adopción; no asignar categorías de madurez por inferencia.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con fuente primaria (CEPAL/CENIA ILIA 2026)",
     "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Puntajes totales y posiciones reproducidos desde el ranking oficial de 20 países; escala de 1 a 100, no porcentajes de adopción.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=30"
   },
   {
     "id": "viz-11-02",
@@ -1256,8 +1358,8 @@
     ],
     "unit": "%",
     "period": 2026,
-    "note": "Recursos identificados por el estudio.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "note": "Proporción de GPU y capacidad de procesamiento identificadas por el ILIA en la región; no es un inventario absoluto de todo el cómputo disponible.",
+    "verificationStatus": "Cotejada con fuente primaria (CEPAL/CENIA ILIA 2026)",
     "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
     "series": [
       {
@@ -1269,7 +1371,10 @@
         "label": "Resto"
       }
     ],
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Brasil concentra 87,7 % de GPU y 92 % de la capacidad de procesamiento identificadas; “resto” es el complemento de esas proporciones identificadas.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=22"
   },
   {
     "id": "viz-11-03",
@@ -1298,9 +1403,12 @@
     "unit": "%",
     "period": 2026,
     "note": "Estimaciones de adopción; grandes aproximadamente 4 veces pequeñas.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con estimación modelada del ILIA 2026",
     "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Estimación regional de adopción media/avanzada por tamaño empresarial; no es una encuesta directa observada para todas las empresas.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=150"
   },
   {
     "id": "viz-11-04",
@@ -1339,9 +1447,12 @@
     "unit": null,
     "period": 2024,
     "note": "Rangos de estimaciones, no sumar ni usar valores medios inventados; no pérdidas de empleo confirmadas.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cotejada con estudio original Banco Mundial/OIT (2024)",
     "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Rangos de exposición, potencial de productividad y automatización completa; 17 millones de empleos potencialmente beneficiados se ven limitados por la brecha digital. No son pérdidas observadas.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.worldbank.org/en/topic/poverty/publication/generative-ai-and-jobs-in-lac"
   },
   {
     "id": "viz-11-05",
@@ -1375,9 +1486,11 @@
     "unit": null,
     "period": null,
     "note": "Propuestas editoriales.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Propuestas editoriales; no son resultados medidos",
     "dataOrigin": "articles/11-america-latina-y-el-futuro-tecnologico.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Recomendaciones regionales para acceso, talento, investigación, pymes y gobernanza; no se atribuyen a un programa ya ejecutado.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-12-01",
@@ -1411,9 +1524,11 @@
     "unit": null,
     "period": null,
     "note": "Comparación conceptual, no representa datos de estudiantes específicos.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Comparación conceptual; no es una medición",
     "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Escenarios ilustrativos de diferencias de acceso; no describen estudiantes reales ni un estudio de casos.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-12-02",
@@ -1447,9 +1562,11 @@
     "unit": null,
     "period": null,
     "note": "Propuestas editoriales, no indicadores medidos.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Propuestas editoriales; no son resultados medidos",
     "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Líneas de acción para discusión; no se presentan como políticas aprobadas.",
+    "verificationDate": "2026-12-05"
   },
   {
     "id": "viz-12-03",
@@ -1466,8 +1583,10 @@
     "unit": null,
     "period": null,
     "note": "Editorial de cierre.",
-    "verificationStatus": "extracted_from_original_article_not_reverified",
+    "verificationStatus": "Cita editorial propia; no atribuida a una fuente externa",
     "dataOrigin": "articles/12-la-tecnologia-no-garantiza-la-igualdad.md",
-    "sourceLinksPending": []
+    "sourceLinksPending": [],
+    "verificationNote": "Frase de cierre de la revista.",
+    "verificationDate": "2026-12-05"
   }
 ]

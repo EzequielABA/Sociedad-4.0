@@ -31,7 +31,8 @@
         "article-04"
       ],
       "selectionStatus": "aprobado_por_usuario",
-      "embedPlaybackStatus": "pendiente"
+      "embedPlaybackStatus": "bloqueada_por_derechos_en_insercion",
+      "embedPlaybackCheckedAt": "2026-12-04"
     },
     {
       "id": "video-03",

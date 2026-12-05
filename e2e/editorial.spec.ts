@@ -6,6 +6,8 @@ import type { Page } from "@playwright/test";
 const root = process.cwd();
 const articles = JSON.parse(fs.readFileSync(path.join(root, "content/articles.json"), "utf8")) as Array<{ id: string; route: string; title: string }>;
 const authors = JSON.parse(fs.readFileSync(path.join(root, "content/authors.json"), "utf8")).authors as Array<{ id: string; slug: string; name: string; articleIds: string[] }>;
+const statistics = JSON.parse(fs.readFileSync(path.join(root, "content/statistics.json"), "utf8")) as Array<{ id: string; relatedChartId: string; relatedSourceIds: string[]; verificationStatus: string; verificationNote: string; verificationDate: string; verificationEvidenceUrl: string }>;
+const chartRecords = JSON.parse(fs.readFileSync(path.join(root, "content/charts.json"), "utf8")) as Array<{ id: string; sourceIds: string[]; verificationEvidenceUrl?: string }>;
 const routes = JSON.parse(fs.readFileSync(path.join(root, "content/routes.json"), "utf8")) as Array<{ path: string; title: string }>;
 const visit = (page: Page, url: string) => page.goto(url, { waitUntil: "domcontentloaded" });
 const waitForHydration = (page: Page) => page.waitForLoadState("load");
@@ -26,6 +28,7 @@ async function prepareFullPage(page: Page) {
 test("inicio y rutas editoriales fijas muestran contenido real", async ({ page }) => {
   await visit(page, "/");
   await expect(page.locator("main#main h1")).toContainText("El futuro ya está aquí");
+  await expect(page.locator(".home-hero__byline")).not.toContainText(/pendiente de confirmación/i);
   for (const route of routes.filter((item) => !item.path.includes("["))) {
     const response = await visit(page, route.path);
     expect(response?.status(), route.path).toBe(200);
@@ -61,6 +64,8 @@ test("equipo y perfiles muestran el reparto aprobado de artículos", async ({ pa
 test("figuras, anclas, bibliografía y error 404 están disponibles", async ({ page }) => {
   await visit(page, "/datos");
   await expect(page.locator("[data-chart-id]")).toHaveCount(44);
+  await expect(page.locator("[data-chart-id] .chart-audit-status")).toHaveCount(44);
+  await expect(page.getByText(/extracted_from_original_article_not_reverified/)).toHaveCount(0);
   await visit(page, "/noticias#news-01");
   await expect(page.locator("#news-01")).toBeVisible();
   await visit(page, "/curiosidades#curiosity-12");
@@ -96,13 +101,39 @@ test("tema persistente y navegación de menú por teclado", async ({ page }) => 
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
 });
 
-test("videos muestran la reproducción y restricción de inserción comprobadas", async ({ page }) => {
+test("videos muestran el estado comprobado y conservan enlaces originales", async ({ page }) => {
   await visit(page, "/videos");
   await expect(page.locator(".video-entry")).toHaveCount(13);
+  await expect(page.locator(".video-entry[id^='video-'] iframe")).toHaveCount(9);
   await expect(page.locator("#video-01").getByText(/Reproducción verificada en este navegador/)).toBeVisible();
   await expect(page.locator("#video-02").getByText(/bloquea la inserción.*LatinAutor - UMPG/i)).toBeVisible();
   await expect(page.locator("#video-07").getByText(/no se confirmó que el video avanzara/i)).toBeVisible();
   await expect(page.getByRole("link", { name: /Ver fuente original/ }).first()).toHaveAttribute("href", /youtube\.com\/watch/);
+});
+
+test("las métricas de apoyo enlazan su visualización y evidencia cotejada", () => {
+  expect(statistics).toHaveLength(17);
+  for (const statistic of statistics) {
+    const chart = chartRecords.find((item) => item.id === statistic.relatedChartId);
+    expect(chart, statistic.id).toBeDefined();
+    expect(statistic.relatedSourceIds, statistic.id).toEqual(chart?.sourceIds);
+    expect(statistic.relatedSourceIds.length, statistic.id).toBeGreaterThan(0);
+    expect(statistic.verificationStatus, statistic.id).not.toMatch(/no_reverificado|pendiente/i);
+    expect(statistic.verificationNote, statistic.id).not.toMatch(/no_reverificado|pendiente/i);
+    expect(statistic.verificationDate, statistic.id).toBe("2026-12-05");
+    expect(statistic.verificationEvidenceUrl, statistic.id).toMatch(/^https:\/\//);
+    expect(statistic.verificationEvidenceUrl, statistic.id).toBe(chart?.verificationEvidenceUrl);
+  }
+});
+
+test("el documento de instrucciones enlazado responde como PDF", async ({ page }) => {
+  await visit(page, "/sobre-nosotros");
+  const link = page.getByRole("link", { name: /Descargar documento de instrucciones \(PDF\)/ });
+  await expect(link).toHaveAttribute("href", "/documents/TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO.pdf");
+  const response = await page.request.get("/documents/TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO.pdf");
+  expect(response.status()).toBe(200);
+  expect(response.headers()["content-type"]).toContain("application/pdf");
+  expect((await response.body()).length).toBeGreaterThan(1000);
 });
 
 test("no hay desbordamiento horizontal global en anchos requeridos", async ({ page }) => {
@@ -129,7 +160,23 @@ test("captura inicio, artículo y categoría en móvil, tableta y escritorio", a
       await visit(page, url);
       await expect(page.locator("main#main h1").first()).toBeVisible();
       const documentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
-      expect(documentWidth, `${name} a ${width}px`).toBeLessThanOrEqual(width);
+      const overflowDetails = documentWidth > width ? await page.evaluate(() => Array.from(document.body.querySelectorAll<HTMLElement>("*"))
+        .map((element) => {
+          const rect = element.getBoundingClientRect();
+          return { tag: element.tagName.toLowerCase(), className: String(element.className), right: Math.round(rect.right), width: Math.round(rect.width) };
+        })
+        .filter((element) => element.right > document.documentElement.clientWidth + 1)
+        .sort((left, right) => right.right - left.right)
+        .slice(0, 8)) : [];
+      const layoutDetails = documentWidth > width ? await page.evaluate(() => {
+        const prose = document.querySelector<HTMLElement>(".prose-article");
+        return [prose, prose?.parentElement, prose?.parentElement?.parentElement].filter((element): element is HTMLElement => Boolean(element)).map((element) => {
+          const rect = element.getBoundingClientRect();
+          const style = getComputedStyle(element);
+          return { tag: element.tagName.toLowerCase(), className: String(element.className), left: Math.round(rect.left), right: Math.round(rect.right), width: Math.round(rect.width), cssWidth: style.width, gridColumns: style.gridTemplateColumns, gridColumn: style.gridColumn, viewport: window.innerWidth };
+        });
+      }) : [];
+      expect(documentWidth, `${name} a ${width}px; elementos fuera del viewport: ${JSON.stringify(overflowDetails)}; layout: ${JSON.stringify(layoutDetails)}`).toBeLessThanOrEqual(width);
       await prepareFullPage(page);
       await page.screenshot({ path: path.join(root, "qa-artifacts", `${name}-${width}.png`), fullPage: true });
     }

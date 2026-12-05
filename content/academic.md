@@ -14,7 +14,7 @@ Docente: Alexis Batista
 
 Cuatrimestre: C3-2026
 ## 02. Temas seleccionados
-Los temas centrales corresponden a los números 2 y 7 del documento de instrucciones del proyecto final. TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO.pdf
+Los temas centrales corresponden a los números 2 y 7 del documento de instrucciones del proyecto final. [Descargar documento de instrucciones (PDF)](/documents/TRABAJO_FINAL_ITLA_HIS-UNI_101_MODIFICADO.pdf)
 
 
 Tema 2: La desigualdad social de las riquezas y el desarrollo de la democracia y el socialismo en el mundo de hoy.

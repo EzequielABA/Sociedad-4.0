@@ -570,7 +570,7 @@ html[data-theme="light"] .site-header__logo--light { display: block; }
   .article-byline > p { margin: 8px 0; }
   .article-byline .share-control { grid-column: 1 / -1; }
   .article-reading-grid { padding-top: 27px; }
-  .prose-article { font-size: 18px; line-height: 1.65; }
+  .prose-article { width: 100%; max-width: 100%; margin-inline: 0; font-size: 18px; line-height: 1.65; }
   .prose-article h2 { font-size: 30px; }
   .article-related > div:last-child { grid-template-columns: 1fr; }
   .article-videos .video-entry { grid-template-columns: 1fr; gap: 12px; }

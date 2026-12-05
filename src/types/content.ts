@@ -31,6 +31,9 @@ export interface Chart extends RawRecord {
   period?: string | number;
   note?: string;
   verificationStatus?: string;
+  verificationNote?: string;
+  verificationDate?: string;
+  verificationEvidenceUrl?: string;
 }
 
 export interface ImageAttribution extends RawRecord {

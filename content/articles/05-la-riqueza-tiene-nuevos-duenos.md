@@ -32,7 +32,7 @@ Riqueza
 53%
 75%
 40 % intermedio
-39%
+38%
 23%
 50 % más pobre
 8%
@@ -42,12 +42,12 @@ Las personas que poseen propiedades, empresas y activos financieros tienen oport
 Los nuevos protagonistas de la economía
 Durante la Revolución Industrial, los propietarios de fábricas y grandes industrias adquirieron una posición económica privilegiada. En la era digital, parte de ese poder se encuentra en las empresas que desarrollan tecnologías, administran plataformas y controlan infraestructuras informáticas.
 
-Según el Informe sobre Tecnología e Innovación 2025 de ONU Comercio y Desarrollo (UNCTAD), solo 100 empresas concentraban aproximadamente el 40 % del gasto empresarial mundial en investigación y desarrollo en 2022. ONU Comercio y Desarrollo (UNCTAD)+1
+Según el Informe sobre Tecnología e Innovación 2025 de ONU Comercio y Desarrollo (UNCTAD), en 2022 solo 100 empresas, principalmente de Estados Unidos y China, representaban el 40 % de la investigación y desarrollo mundial en inteligencia artificial. La cifra se refiere a I+D en IA, no al gasto empresarial de todos los sectores.
 
 CONCENTRACIÓN ECONÓMICA
 100 empresas.
 40 %
-Del gasto empresarial mundial en investigación y desarrollo.
+De la investigación y desarrollo mundial en inteligencia artificial.
 Fuente: UNCTAD, Technology and Innovation Report 2025. Datos correspondientes a 2022.
 Esta concentración de recursos puede dificultar la participación de pequeñas empresas y países con menor capacidad económica en el desarrollo de nuevas tecnologías.
 La inteligencia artificial como generadora de riqueza

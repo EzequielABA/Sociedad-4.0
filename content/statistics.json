@@ -3,119 +3,244 @@
     "id": "stat-01",
     "claim": "6,300 millones de usuarios de internet",
     "sourceLabel": "UIT 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
+    "relatedChartId": "viz-01-01",
+    "relatedSourceIds": [
+      "src-001"
+    ],
+    "verificationNote": "La UIT estima 6,3 mil millones de personas conectadas en 2026; la cifra está redondeada.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
   },
   {
     "id": "stat-02",
     "claim": "2,000 millones de personas desconectadas",
     "sourceLabel": "UIT 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
+    "relatedChartId": "viz-01-01",
+    "relatedSourceIds": [
+      "src-001"
+    ],
+    "verificationNote": "La UIT estima alrededor de 2 mil millones de personas desconectadas en 2026; cifra aproximada por redondeo.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
   },
   {
     "id": "stat-03",
-    "claim": "Conectividad urbana del 82 % y rural del 63 %",
+    "claim": "Uso de internet: 82 % en zonas urbanas y 63 % en zonas rurales",
     "sourceLabel": "UIT 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
+    "relatedChartId": "viz-04-02",
+    "relatedSourceIds": [
+      "src-018",
+      "src-017"
+    ],
+    "verificationNote": "Datos de 2026; la diferencia reportada es de 19 puntos porcentuales. El indicador mide uso de internet, no disponibilidad de conexión.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use-in-urban-and-rural-areas/"
   },
   {
     "id": "stat-04",
-    "claim": "Conectividad del 93 % en países ricos frente al 32 % en países de ingresos bajos",
+    "claim": "Uso de internet del 93 % en países de ingresos altos frente al 32 % en países de ingresos bajos",
     "sourceLabel": "UIT 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (UIT)",
+    "relatedChartId": "viz-04-03",
+    "relatedSourceIds": [
+      "src-017"
+    ],
+    "verificationNote": "Comparación por grupos de ingreso de países en 2026; no describe a cada país individual.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.itu.int/itu-d/reports/statistics/2026/10/13/ff26-internet-use/"
   },
   {
     "id": "stat-05",
-    "claim": "Uno de cada cuatro trabajadores expuesto a la IA generativa",
+    "claim": "Una de cada cuatro personas ocupadas trabaja en una ocupación con algún grado de exposición a IA generativa",
     "sourceLabel": "OIT 2025",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe original (OIT)",
+    "relatedChartId": "viz-01-02",
+    "relatedSourceIds": [
+      "src-002"
+    ],
+    "verificationNote": "Estimación de la OIT de 2025; exposición potencial de tareas no equivale a uso efectivo ni a pérdida de empleo.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update"
   },
   {
     "id": "stat-06",
-    "claim": "Entre el 26 % y el 38 % de los empleos latinoamericanos expuestos a IA generativa",
+    "claim": "Entre el 26 % y el 38 % de los empleos latinoamericanos podrían estar expuestos a IA generativa",
     "sourceLabel": "Banco Mundial 2024",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con estudio original Banco Mundial/OIT (2024)",
+    "relatedChartId": "viz-11-04",
+    "relatedSourceIds": [
+      "src-057"
+    ],
+    "verificationNote": "Rango estimado por Banco Mundial/OIT; no es una medición de despidos. El estudio también estima potencial de productividad y señala límites por brecha digital.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.worldbank.org/en/topic/poverty/publication/generative-ai-and-jobs-in-lac"
   },
   {
     "id": "stat-07",
     "claim": "UNCTAD recoge la proyección de que el mercado mundial de IA alcanzaría unos 4,8 billones de dólares en 2033",
     "sourceLabel": "UNCTAD 2025",
-    "priorAuditStatus": "Confirmado como proyección",
-    "verificationStatus": "Proyección contrastada: tamaño de mercado entendido como ingresos por venta de productos y servicios; estimación basada en estudios externos, no resultado observado."
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe primario; cifras estimadas/proyectadas",
+    "relatedChartId": "viz-05-04",
+    "relatedSourceIds": [
+      "src-023",
+      "src-022"
+    ],
+    "verificationNote": "UNCTAD recoge una estimación de mercado para 2023 y una proyección para 2033 basada en estudios externos; representa ingresos por productos y servicios, no ventas observadas ni una previsión propia de UNCTAD.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
   },
   {
     "id": "stat-08",
-    "claim": "100 empresas concentran el 40 % de la inversión empresarial mundial en I+D",
+    "claim": "Unas 100 empresas concentran el 40 % de la I+D mundial en inteligencia artificial (2022)",
     "sourceLabel": "UNCTAD 2025",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe primario (UNCTAD)",
+    "relatedChartId": "viz-05-03",
+    "relatedSourceIds": [
+      "src-022"
+    ],
+    "verificationNote": "Alcance corregido: el 40 % corresponde a investigación y desarrollo mundial en IA, no al I+D empresarial de todos los sectores.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
   },
   {
     "id": "stat-09",
-    "claim": "Inversión privada estadounidense en IA de 285,880 millones de dólares",
+    "claim": "Inversión privada estadounidense en IA: 285,880 millones de dólares (2025)",
     "sourceLabel": "Stanford 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (Stanford HAI)",
+    "relatedChartId": "viz-06-02",
+    "relatedSourceIds": [
+      "src-026",
+      "src-025"
+    ],
+    "verificationNote": "Dato de inversión privada en IA para Estados Unidos durante 2025; no incluye toda la inversión pública o indirecta.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://hai.stanford.edu/ai-index/2026-ai-index-report/economy"
   },
   {
     "id": "stat-10",
-    "claim": "Menos del 10 % de las instituciones educativas encuestadas tenía políticas de IA en 2023",
+    "claim": "Menos del 10 % de las instituciones educativas encuestadas tenía orientaciones formales sobre IA (2023)",
     "sourceLabel": "UNESCO 2023",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con encuesta primaria (UNESCO)",
+    "relatedChartId": "viz-09-04",
+    "relatedSourceIds": [
+      "src-042"
+    ],
+    "verificationNote": "Encuesta UNESCO de más de 450 escuelas y universidades, realizada en mayo de 2023; el indicador mide orientaciones formales, no políticas vigentes de cada institución en la actualidad.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.unesco.org/en/articles/unesco-survey-less-10-schools-and-universities-have-formal-guidance-ai"
   },
   {
     "id": "stat-11",
     "claim": "Experimento educativo de IA: +48 %, +127 % y −17 %",
     "sourceLabel": "PNAS 2025",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con estudio experimental publicado",
+    "relatedChartId": "viz-09-03",
+    "relatedSourceIds": [
+      "src-045"
+    ],
+    "verificationNote": "Variaciones relativas frente al grupo de control en un ensayo de matemáticas de una escuela secundaria de Turquía. Los resultados no se generalizan a toda la educación.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/"
   },
   {
     "id": "stat-12",
     "claim": "El 10 % más rico posee el 75 % de la riqueza mundial",
     "sourceLabel": "World Inequality Report 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe original (WIR 2026)",
+    "relatedChartId": "viz-01-03",
+    "relatedSourceIds": [
+      "src-003"
+    ],
+    "verificationNote": "Participación estimada de la riqueza mundial en 2025; porcentajes redondeados y referidos a riqueza, no a ingreso.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://wir2026.wid.world/www-site/uploads/2025/12/WIR26_teaching_slides-1.pdf#page=4"
   },
   {
     "id": "stat-13",
     "claim": "El 50 % más pobre posee el 2 % de la riqueza mundial",
     "sourceLabel": "World Inequality Report 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe original (WIR 2026)",
+    "relatedChartId": "viz-01-03",
+    "relatedSourceIds": [
+      "src-003"
+    ],
+    "verificationNote": "Participación estimada de la riqueza mundial en 2025; porcentajes redondeados y referidos a riqueza, no a ingreso.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://wir2026.wid.world/www-site/uploads/2025/12/WIR26_teaching_slides-1.pdf#page=4"
   },
   {
     "id": "stat-14",
     "claim": "Pobreza relativa del 27 % antes de impuestos y transferencias frente al 11 % después",
     "sourceLabel": "OCDE 2025",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (OCDE)",
+    "relatedChartId": "viz-08-03",
+    "relatedSourceIds": [
+      "src-037"
+    ],
+    "verificationNote": "Promedios de la OCDE basados principalmente en datos de 2021; pobreza relativa definida con umbral del 50 % de la mediana nacional antes y después de impuestos y transferencias.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/poverty-and-inequality_5f7b56a0.html"
   },
   {
     "id": "stat-15",
-    "claim": "3,800 millones de personas sin protección social",
+    "claim": "Aproximadamente 3,800 millones de personas no reciben ninguna prestación de protección social",
     "sourceLabel": "OIT",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con informe original (OIT)",
+    "relatedChartId": "viz-08-04",
+    "relatedSourceIds": [
+      "src-038"
+    ],
+    "verificationNote": "Estimación global aproximada derivada de la proporción sin cobertura; el indicador considera recibir al menos una prestación y no mide protección integral. El título del informe 2024–2026 no identifica por sí solo el año de medición.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://webapps.ilo.org/static/english/reports/flagship/world_social_protection_report_2024-26/Chapter%2003.html"
   },
   {
     "id": "stat-16",
-    "claim": "República Dominicana ocupa la décima posición en el ILIA 2026, con 45.1 puntos",
+    "claim": "República Dominicana ocupa el décimo lugar de 20 países en el ILIA 2026, con 45.1 puntos sobre 100",
     "sourceLabel": "CEPAL 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con fuente primaria (CEPAL/CENIA ILIA 2026)",
+    "relatedChartId": "viz-10-05",
+    "relatedSourceIds": [
+      "src-051",
+      "src-052",
+      "src-056"
+    ],
+    "verificationNote": "Puntaje total y posición del índice; la escala es de 0 a 100 y no representa una tasa de adopción.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=22"
   },
   {
     "id": "stat-17",
     "claim": "Adopción empresarial de IA: 27.6 % grandes, 12.8 % medianas y 6.8 % pequeñas empresas",
     "sourceLabel": "CEPAL 2026",
-    "priorAuditStatus": "Confirmado",
-    "verificationStatus": "registrado_en_auditoria_anterior_no_reverificado_en_esta_extraccion"
+    "priorAuditStatus": "Cotejado con visualización y fuente indicada",
+    "verificationStatus": "Cotejada con estimación modelada del ILIA 2026",
+    "relatedChartId": "viz-11-03",
+    "relatedSourceIds": [
+      "src-053",
+      "src-054"
+    ],
+    "verificationNote": "Estimaciones modeladas del ILIA 2026 para adopción media o avanzada por tamaño de empresa; no son resultados de una encuesta directa a todas las empresas.",
+    "verificationDate": "2026-12-05",
+    "verificationEvidenceUrl": "https://repositorio.cepal.org/server/api/core/bitstreams/7fa5f56a-cc23-4468-ad32-089c7c5ccbdc/content#page=150"
   }
 ]

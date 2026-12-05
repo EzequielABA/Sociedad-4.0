@@ -404,7 +404,7 @@
     {
       "articleId": "article-05",
       "sourceFile": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
-      "sourceSha256": "6e99898b5ab42fe387bebd914f0cbbd13e62375afa6fb54d4a8dcfb1448f4ad9",
+      "sourceSha256": "3cf8b18525f2c0010a0eb1e43ed5ef576fa185bec74b3960fb0239d0e01ce02b",
       "transformations": [
         {
           "line": 1,
@@ -885,7 +885,7 @@
     {
       "articleId": "article-10",
       "sourceFile": "articles/10-republica-dominicana-ante-la-revolucion-digital.md",
-      "sourceSha256": "73be9986d0d27e95433b911e92534c135cebf82cc876a07ce1f275ccd5a50e0c",
+      "sourceSha256": "d46d08220ae9c2bc443f01a8e8dc721e6691c0421e44fa52b92224ce02ad0d23",
       "transformations": [
         {
           "line": 1,
