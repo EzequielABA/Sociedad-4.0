@@ -95,23 +95,23 @@
       "src-023",
       "src-022"
     ],
-    "verificationNote": "UNCTAD recoge una estimación de mercado para 2023 y una proyección para 2033 basada en estudios externos; representa ingresos por productos y servicios, no ventas observadas ni una previsión propia de UNCTAD.",
+    "verificationNote": "Capítulo I, pp. 5–6: el mercado de IA se estima en 189 mil millones de USD para 2023 y cerca de 4,8 billones para 2033. UNCTAD atribuye las estimaciones a informes externos y define tamaño de mercado como ingresos por ventas de productos y servicios.",
     "verificationDate": "2026-12-05",
-    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
+    "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=19"
   },
   {
     "id": "stat-08",
-    "claim": "Unas 100 empresas concentran el 40 % de la I+D mundial en inteligencia artificial (2022)",
+    "claim": "100 empresas concentran más del 40 % de la inversión empresarial mundial en I+D (2022)",
     "sourceLabel": "UNCTAD 2025",
     "priorAuditStatus": "Cotejado con visualización y fuente indicada",
-    "verificationStatus": "Cotejada con informe primario (UNCTAD)",
+    "verificationStatus": "Cotejada con el informe completo de UNCTAD",
     "relatedChartId": "viz-05-03",
     "relatedSourceIds": [
       "src-022"
     ],
-    "verificationNote": "Alcance corregido: el 40 % corresponde a investigación y desarrollo mundial en IA, no al I+D empresarial de todos los sectores.",
+    "verificationNote": "Capítulo I, sección B: más del 40 % de la inversión empresarial mundial en I+D se concentra en 100 empresas. El capítulo detallado precisa el alcance general del indicador y cita un análisis de European Commission/JRC (2023).",
     "verificationDate": "2026-12-05",
-    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
+    "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=22"
   },
   {
     "id": "stat-09",

@@ -280,12 +280,14 @@
       "title": "Informe sobre Tecnología e Innovación 2025",
       "url": "https://unctad.org/publication/technology-and-innovation-report-2025",
       "linkStatus": "recuperado_del_markdown",
-      "verificationStatus": "Ficha bibliográfica cotejada",
+      "verificationStatus": "Informe institucional consultado",
       "urlLabel": "UNCTAD — Technology and Innovation Report 2025",
-      "verificationDate": "2026-12-04",
+      "verificationDate": "2026-12-05",
       "linkAuditOutcome": "reachable",
       "linkAuditHttpStatus": 200,
-      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación."
+      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación.",
+      "verificationNote": "Se leyó el informe oficial completo en PDF. Capítulo I, pp. 5–6: mercado de IA estimado/proyectado a partir de estudios externos; pp. 8–9: concentración de inversión empresarial general en I+D, citando European Commission/JRC (2023).",
+      "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=22"
     },
     {
       "id": "src-023",
@@ -293,13 +295,14 @@
       "title": "Proyecciones del mercado mundial de IA",
       "url": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology",
       "linkStatus": "opened",
-      "verificationStatus": "Ficha bibliográfica cotejada",
-      "verificationDate": "2026-12-04",
-      "verificationNote": "La página oficial y el informe/overview consultados respaldan $189 mil millones en 2023 y alrededor de $4,8 billones para 2033. El informe define tamaño de mercado como ingresos de ventas de productos y servicios y atribuye la estimación a varios estudios de mercado; es proyección, no resultado observado. El navegador de consulta no permitió abrir la página HTML directamente, aunque el GET registró HTTP 200 y la portada y el capítulo oficiales corroboran la afirmación.",
+      "verificationStatus": "Texto oficial e informe completo cotejados",
+      "verificationDate": "2026-12-05",
+      "verificationNote": "El texto de la noticia oficial se recuperó mediante el índice de búsqueda de UNCTAD y se contrastó con el informe completo. La noticia atribuye 40 % a I+D en IA; el capítulo I, sección B, del informe detallado describe más del 40 % de la inversión empresarial mundial en I+D. Para ese dato se adopta el alcance del informe completo; el mercado 2023–2033 se basa en informes de investigación externos.",
       "previousReviewNote": "Revisado en fuente UNCTAD; proyección basada en investigaciones externas de mercado",
       "linkAuditOutcome": "reachable",
       "linkAuditHttpStatus": 200,
-      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación."
+      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación.",
+      "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=19"
     },
     {
       "id": "src-024",
@@ -804,13 +807,14 @@
       "title": "Inteligencia artificial inclusiva para el desarrollo",
       "url": "https://unctad.org/publication/technology-and-innovation-report-2025",
       "linkStatus": "localizado_en_fuente_oficial",
-      "verificationStatus": "Ficha bibliográfica cotejada",
-      "verificationDate": "2026-12-04",
-      "verificationNote": "GET HTTP 200; el H1 de UNCTAD coincide con Technology and Innovation Report 2025: Inclusive artificial intelligence for development. No se revisó el PDF completo en esta auditoría.",
+      "verificationStatus": "Informe completo consultado mediante PDF oficial",
+      "verificationDate": "2026-12-05",
+      "verificationNote": "El PDF separado tir2025ch1_en.pdf no se pudo abrir directamente desde el extractor; se consultó el mismo capítulo I, pp. 5–8, en el PDF completo oficial tir2025_en.pdf. La cifra de las 100 empresas se interpretó según la sección B del informe, que especifica inversión empresarial general en I+D.",
       "previousReviewNote": "Página oficial verificada; revisión del informe completo pendiente",
       "linkAuditOutcome": "reachable",
       "linkAuditHttpStatus": 200,
-      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación."
+      "linkAuditNote": "Consulta del 4 de diciembre de 2026: la URL respondió HTTP 200; se cotejaron los metadatos de la publicación.",
+      "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=22"
     },
     {
       "id": "src-062",

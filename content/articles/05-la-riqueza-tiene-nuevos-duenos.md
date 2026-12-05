@@ -42,13 +42,13 @@ Las personas que poseen propiedades, empresas y activos financieros tienen oport
 Los nuevos protagonistas de la economía
 Durante la Revolución Industrial, los propietarios de fábricas y grandes industrias adquirieron una posición económica privilegiada. En la era digital, parte de ese poder se encuentra en las empresas que desarrollan tecnologías, administran plataformas y controlan infraestructuras informáticas.
 
-Según el Informe sobre Tecnología e Innovación 2025 de ONU Comercio y Desarrollo (UNCTAD), en 2022 solo 100 empresas, principalmente de Estados Unidos y China, representaban el 40 % de la investigación y desarrollo mundial en inteligencia artificial. La cifra se refiere a I+D en IA, no al gasto empresarial de todos los sectores.
+Según el Informe sobre Tecnología e Innovación 2025 de ONU Comercio y Desarrollo (UNCTAD), en 2022 solo 100 empresas concentraron más del 40 % de la inversión empresarial mundial en investigación y desarrollo. El informe cita un análisis de 2,500 empresas que financiaron más del 80 % del I+D empresarial mundial; el indicador abarca distintos sectores, no solo inteligencia artificial (European Commission, JRC, 2023).
 
 CONCENTRACIÓN ECONÓMICA
 100 empresas.
-40 %
-De la investigación y desarrollo mundial en inteligencia artificial.
-Fuente: UNCTAD, Technology and Innovation Report 2025. Datos correspondientes a 2022.
+Más de 40 %
+De la inversión empresarial mundial en I+D.
+Fuente: UNCTAD, Technology and Innovation Report 2025, cap. I, sección B. Datos de 2022; el informe cita European Commission, JRC (2023).
 Esta concentración de recursos puede dificultar la participación de pequeñas empresas y países con menor capacidad económica en el desarrollo de nuevas tecnologías.
 La inteligencia artificial como generadora de riqueza
 La inteligencia artificial ofrece posibilidades para aumentar la productividad, reducir costos y desarrollar nuevos productos y servicios.

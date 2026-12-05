@@ -395,20 +395,21 @@
         "unit": "empresas"
       },
       {
-        "label": "I+D mundial en inteligencia artificial",
+        "label": "Inversión empresarial mundial en I+D",
         "value": 40,
+        "operator": ">",
         "unit": "%"
       }
     ],
     "unit": null,
     "period": 2022,
-    "note": "La cifra de 2022 se refiere al gasto en I+D de inteligencia artificial, no a todo el I+D empresarial mundial.",
-    "verificationStatus": "Cotejada con informe primario (UNCTAD)",
+    "note": "El informe de UNCTAD indica que 100 empresas concentraron más del 40 % de la inversión empresarial mundial en I+D en 2022; no es una cifra exclusiva de I+D en IA. El capítulo cita European Commission/JRC (2023).",
+    "verificationStatus": "Cotejada con el informe completo de UNCTAD",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
     "sourceLinksPending": [],
-    "verificationNote": "Corrección de alcance: el 40 % corresponde a I+D mundial en inteligencia artificial en 2022, no al I+D empresarial de todos los sectores.",
+    "verificationNote": "Capítulo I, sección B: más del 40 % de la inversión empresarial mundial en I+D se concentra en 100 empresas. El capítulo detallado precisa el alcance general del indicador y cita un análisis de European Commission/JRC (2023).",
     "verificationDate": "2026-12-05",
-    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
+    "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=22"
   },
   {
     "id": "viz-05-04",
@@ -438,9 +439,9 @@
     "verificationStatus": "Cotejada con informe primario; cifras estimadas/proyectadas",
     "dataOrigin": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
     "sourceLinksPending": [],
-    "verificationNote": "UNCTAD reproduce una estimación de mercado de 2023 y la proyección para 2033 basada en estudios de mercado; no son ventas observadas ni una proyección estadística propia.",
+    "verificationNote": "Capítulo I, pp. 5–6: el mercado de IA se estima en 189 mil millones de USD para 2023 y cerca de 4,8 billones para 2033. UNCTAD atribuye las estimaciones a informes externos y define tamaño de mercado como ingresos por ventas de productos y servicios.",
     "verificationDate": "2026-12-05",
-    "verificationEvidenceUrl": "https://unctad.org/news/ai-market-projected-hit-48-trillion-2033-emerging-dominant-frontier-technology"
+    "verificationEvidenceUrl": "https://unctad.org/system/files/official-document/tir2025_en.pdf#page=19"
   },
   {
     "id": "viz-06-01",

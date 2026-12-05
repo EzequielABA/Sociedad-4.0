@@ -404,7 +404,7 @@
     {
       "articleId": "article-05",
       "sourceFile": "articles/05-la-riqueza-tiene-nuevos-duenos.md",
-      "sourceSha256": "3cf8b18525f2c0010a0eb1e43ed5ef576fa185bec74b3960fb0239d0e01ce02b",
+      "sourceSha256": "f131f77a4d905963e4c6c2768f6c8f0000b8740fee4deecac97802969b71c8a7",
       "transformations": [
         {
           "line": 1,
@@ -479,7 +479,7 @@
         {
           "line": 49,
           "reason": "chart_data_rendered_in_component",
-          "text": "40 %"
+          "text": "Más de 40 %"
         },
         {
           "line": 58,
