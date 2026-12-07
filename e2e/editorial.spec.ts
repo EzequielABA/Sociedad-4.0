@@ -9,7 +9,13 @@ const authors = JSON.parse(fs.readFileSync(path.join(root, "content/authors.json
 const statistics = JSON.parse(fs.readFileSync(path.join(root, "content/statistics.json"), "utf8")) as Array<{ id: string; relatedChartId: string; relatedSourceIds: string[]; verificationStatus: string; verificationNote: string; verificationDate: string; verificationEvidenceUrl: string }>;
 const chartRecords = JSON.parse(fs.readFileSync(path.join(root, "content/charts.json"), "utf8")) as Array<{ id: string; sourceIds: string[]; verificationEvidenceUrl?: string }>;
 const routes = JSON.parse(fs.readFileSync(path.join(root, "content/routes.json"), "utf8")) as Array<{ path: string; title: string }>;
-const visit = (page: Page, url: string) => page.goto(url, { waitUntil: "domcontentloaded" });
+const visit = async (page: Page, url: string) => {
+  const response = await page.goto(url, { waitUntil: "domcontentloaded" });
+  const guide = page.getByRole("dialog", { name: "¿Qué quieres encontrar?" });
+  await guide.waitFor({ state: "visible" });
+  await page.getByRole("button", { name: "Cerrar guía" }).click();
+  return response;
+};
 const waitForHydration = (page: Page) => page.waitForLoadState("load");
 
 async function prepareFullPage(page: Page) {
@@ -24,6 +30,16 @@ async function prepareFullPage(page: Page) {
     await new Promise((resolve) => window.setTimeout(resolve, 200));
   });
 }
+
+test("la guía se abre al entrar y ofrece Equipo y Sobre el proyecto", async ({ page }) => {
+  await page.goto("/", { waitUntil: "domcontentloaded" });
+  const guide = page.getByRole("dialog", { name: "¿Qué quieres encontrar?" });
+  await expect(guide).toBeVisible();
+  await expect(guide.getByRole("link", { name: /Ir a Sobre el proyecto/i })).toHaveAttribute("href", "/sobre-nosotros");
+  await expect(guide.getByRole("link", { name: /Ver equipo editorial/i })).toHaveAttribute("href", "/equipo");
+  await page.getByRole("button", { name: "Cerrar guía" }).click();
+  await expect(guide).toHaveCount(0);
+});
 
 test("inicio y rutas editoriales fijas muestran contenido real", async ({ page }) => {
   await visit(page, "/");
@@ -195,6 +211,6 @@ test("copiar enlace informa éxito solo tras copiar", async ({ page, context }) 
   await visit(page, articles[0].route);
   await waitForHydration(page);
   await page.getByRole("button", { name: /Compartir/ }).click();
-  await expect(page.getByRole("status")).toHaveText("Enlace copiado.");
+  await expect(page.getByRole("status")).toHaveText("Enlace copiado al portapapeles.");
   expect(await page.evaluate(() => navigator.clipboard.readText())).toContain(articles[0].route);
 });
